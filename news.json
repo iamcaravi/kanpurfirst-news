@@ -1,6 +1,32 @@
 {
   "stories": [
     {
+      "id": "munindra-shukla-671-vote-jeet-20261129",
+      "headline": "671 वोट की जीत, और फिर दो बार हार: मुनींद्र शुक्ला की कहानी",
+      "category": "राजनीति",
+      "body": "671 वोट की जीत, और फिर दो बार हार: मुनींद्र शुक्ला की कहानी",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgTpTDzqLjk.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgTpTDzqLjk/",
+      "date": "2026-11-29",
+      "hero": true,
+      "views": 17900,
+      "likes": 756,
+      "video": true
+    },
+    {
+      "id": "bejaan-saathi-uthane-ki-koshish-20261129",
+      "headline": "अपने बेजान साथी को उठाने की कोशिश करता रहा... ये दृश्य सचमुच दिल तोड़ देगा",
+      "category": "कानपुर",
+      "body": "अपने बेजान साथी को उठाने की कोशिश करता रहा... ये दृश्य सचमुच दिल तोड़ देगा",
+      "image": null,
+      "sourceUrl": "https://www.instagram.com/reel/DgS901mTDM3/",
+      "date": "2026-11-29",
+      "hero": false,
+      "views": 5639,
+      "likes": 124,
+      "video": true
+    },
+    {
       "id": "sandeep-shukla-bhai-ji-kanpur-20261128",
       "headline": "कानपुर के भाई जी संदीप शुक्ला की कहानी, आज भी चर्चा में रहते हैं उनके किस्से",
       "category": "कानपुर",
@@ -8,9 +34,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgSetYpKDR7.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DgSetYpKDR7/",
       "date": "2026-11-28",
-      "hero": true,
-      "views": 494,
-      "likes": 6,
+      "hero": false,
+      "views": 1386,
+      "likes": 27,
       "video": true
     },
     {
@@ -22,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgSXVs8K11n/",
       "date": "2026-11-28",
       "hero": false,
-      "views": 4159,
-      "likes": 73,
+      "views": 6742,
+      "likes": 108,
       "video": true
     },
     {
@@ -35,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgSBvEeRU4_/",
       "date": "2026-11-28",
       "hero": false,
-      "views": 3601,
-      "likes": 74,
+      "views": 5283,
+      "likes": 101,
       "video": true
     },
     {
@@ -49,7 +75,7 @@
       "date": "2026-11-28",
       "hero": false,
       "views": 0,
-      "likes": 18,
+      "likes": 26,
       "video": false
     },
     {
@@ -61,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgR0xk5KLey/",
       "date": "2026-11-28",
       "hero": false,
-      "views": 9221,
-      "likes": 90,
+      "views": 10900,
+      "likes": 103,
       "video": true
     },
     {
@@ -75,7 +101,7 @@
       "date": "2026-11-28",
       "hero": false,
       "views": 0,
-      "likes": 247,
+      "likes": 415,
       "video": false
     },
     {
@@ -88,7 +114,7 @@
       "date": "2026-11-28",
       "hero": false,
       "views": 0,
-      "likes": 103,
+      "likes": 316,
       "video": false
     },
     {
@@ -101,7 +127,7 @@
       "date": "2026-11-28",
       "hero": false,
       "views": 0,
-      "likes": 212,
+      "likes": 306,
       "video": false
     },
     {
@@ -113,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgRWWI2KuxQ/",
       "date": "2026-11-28",
       "hero": false,
-      "views": 1802,
-      "likes": 32,
+      "views": 2303,
+      "likes": 43,
       "video": true
     },
     {
@@ -126,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgQAY2AKRxU/",
       "date": "2026-11-27",
       "hero": false,
-      "views": 12200,
-      "likes": 157,
+      "views": 13000,
+      "likes": 162,
       "video": true
     },
     {
