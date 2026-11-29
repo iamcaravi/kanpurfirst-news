@@ -1,6 +1,58 @@
 {
   "stories": [
     {
+      "id": "jaaiye-netaji-murde-jaldi-20261129",
+      "headline": "जाइए नेताजी, मुर्दे को कौन सी जल्दी है!",
+      "category": "राजनीति",
+      "body": "जाइए नेताजी, मुर्दे को कौन सी जल्दी है!",
+      "image": null,
+      "sourceUrl": "https://www.instagram.com/reel/DgVHrnSKzMX/",
+      "date": "2026-11-29",
+      "hero": true,
+      "views": 2691,
+      "likes": 32,
+      "video": true
+    },
+    {
+      "id": "akash-anand-basti-bayan-20261129",
+      "headline": "“शहर तो चमक गया, लेकिन हमारी बस्ती नहीं चमकी”, आकाश आनंद ने कानपुर के विकास पर उठाए सवाल",
+      "category": "राजनीति",
+      "body": "“शहर तो चमक गया, लेकिन हमारी बस्ती नहीं चमकी!” कानपुर की बस्तियों, मजदूरों की खोली और बंद पड़ी मिलों का जिक्र करते हुए आकाश आनंद ने शहर के विकास पर सवाल उठाए। उन्होंने मिल मालिकों की कोठियों और मजदूरों की बस्तियों के हालात में अंतर बताते हुए इसके लिए बहनजी की सरकार का जिक्र किया। उनके बयान के बाद कानपुर के औद्योगिक इतिहास और मजदूरों की स्थिति को लेकर चर्चा तेज हो गई है।",
+      "image": null,
+      "sourceUrl": "https://www.instagram.com/reel/DgVFsV8K_Iy/",
+      "date": "2026-11-29",
+      "hero": false,
+      "views": 0,
+      "likes": 21,
+      "video": true
+    },
+    {
+      "id": "kanpur-manchester-kahani-20261129",
+      "headline": "अंग्रेजों की छावनी से मिलों का शहर: जानिए कानपुर की कहानी",
+      "category": "कानपुर",
+      "body": "कानपुर… कभी अंग्रेजों की छावनी, फिर भारत का औद्योगिक powerhouse और 'Manchester of the East'। 1857 की बगावत, Lal Imli और मिल मजदूरों की दुनिया से लेकर उद्योगों के पतन, Leather कारोबार और आज की राजनीति तक—जानिए कानपुर की वो कहानी जिसने इस शहर की पहचान बनाई।",
+      "image": null,
+      "sourceUrl": "https://www.instagram.com/reel/DgUy8AmKFZy/",
+      "date": "2026-11-29",
+      "hero": false,
+      "views": 0,
+      "likes": 25,
+      "video": true
+    },
+    {
+      "id": "pawan-singh-parivar-rishta-20261129",
+      "headline": "पवन सिंह ने परिवार और खानदान से रिश्ता खत्म करने का किया ऐलान",
+      "category": "राजनीति",
+      "body": "भोजपुरी के पावर स्टार और भाजपा एमएलसी पवन सिंह ने सोशल मीडिया पर भावुक पोस्ट करते हुए पूरे परिवार और खानदान से रिश्ता खत्म करने का ऐलान किया है। फेसबुक पर मां और भाई की तस्वीर साझा करते हुए उन्होंने लिखा कि बर्दाश्त की सीमा पार होने के बाद वह बेहद दुखी होकर यह पोस्ट कर रहे हैं। पवन सिंह ने मां और बड़े भाई रानू सिंह के प्रति अपना प्यार जताते हुए बाकी परिवार और खानदान से रिश्ता खत्म करने की बात कही है।",
+      "image": null,
+      "sourceUrl": "https://www.instagram.com/p/DgUvJtwqYLW/",
+      "date": "2026-11-29",
+      "hero": false,
+      "views": 0,
+      "likes": 563,
+      "video": false
+    },
+    {
       "id": "sadak-par-uljhakar-mobile-chori-20261129",
       "headline": "ऐसे चोरों से रहें सावधान! सड़क पर उलझाकर गाड़ी से मोबाइल उड़ाने का तरीका",
       "category": "क्राइम",
@@ -8,9 +60,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgUn3yoK91U.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DgUn3yoK91U/",
       "date": "2026-11-29",
-      "hero": true,
+      "hero": false,
       "views": 1276,
-      "likes": 12,
+      "likes": 29,
       "video": true
     },
     {
@@ -23,7 +75,7 @@
       "date": "2026-11-29",
       "hero": false,
       "views": 24300,
-      "likes": 361,
+      "likes": 481,
       "video": true
     },
     {
@@ -36,7 +88,7 @@
       "date": "2026-11-29",
       "hero": false,
       "views": 4567,
-      "likes": 110,
+      "likes": 147,
       "video": true
     },
     {
@@ -49,7 +101,7 @@
       "date": "2026-11-29",
       "hero": false,
       "views": 64300,
-      "likes": 2100,
+      "likes": 1959,
       "video": true
     },
     {
@@ -62,7 +114,7 @@
       "date": "2026-11-29",
       "hero": false,
       "views": 8753,
-      "likes": 180,
+      "likes": 187,
       "video": true
     },
     {
@@ -75,7 +127,7 @@
       "date": "2026-11-28",
       "hero": false,
       "views": 1933,
-      "likes": 35,
+      "likes": 20,
       "video": true
     },
     {
@@ -88,7 +140,7 @@
       "date": "2026-11-28",
       "hero": false,
       "views": 7988,
-      "likes": 122,
+      "likes": 116,
       "video": true
     },
     {
@@ -101,7 +153,7 @@
       "date": "2026-11-28",
       "hero": false,
       "views": 6235,
-      "likes": 119,
+      "likes": 99,
       "video": true
     },
     {
