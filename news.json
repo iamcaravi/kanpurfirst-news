@@ -1,6 +1,71 @@
 {
   "stories": [
     {
+      "id": "shastrinagar-khel-maidan-durdasha-20261130",
+      "headline": "दो साल में ही खेल मैदान की दुर्दशा, 6 करोड़ की परियोजना पर उठ रहे सवाल",
+      "category": "कानपुर",
+      "body": "कानपुर के शास्त्रीनगर स्थित सेंट्रल पार्क में करीब छह करोड़ रुपये की लागत से तैयार खेल मैदान की बदहाली सामने आई है। रिपोर्ट के मुताबिक, 2024 में खिलाड़ियों को बेहतर सुविधाएं देने के उद्देश्य से तैयार किए गए इस मैदान की क्रिकेट पिच अब खेलने लायक नहीं रह गई है। मैदान में जगह-जगह गड्ढे, बाउंड्री के आसपास मिट्टी के ढेर, ईंटों के टुकड़े, लकड़ियां और खाने-पीने के पैकेट पड़े होने की बात सामने आई है। खिलाड़ियों का अभ्यास भी प्रभावित हो रहा है और मैदान में चोट लगने का खतरा बना हुआ है। मैदान में दो गार्ड तैनात होने के बावजूद इसकी हालत पर सवाल उठ रहे हैं। नगर आयुक्त अर्पित उपाध्याय ने मामले की जांच कराकर संचालक संस्था के खिलाफ वैधानिक कार्रवाई करने का आश्वासन दिया है।\n\nSource: Amar Ujala",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgXSQhhyOuU.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DgXSQhhyOuU/",
+      "date": "2026-11-30",
+      "hero": true,
+      "views": 0,
+      "likes": 2,
+      "video": false
+    },
+    {
+      "id": "kotwali-makan-malik-kirayedar-maarpeet-20261130",
+      "headline": "कहासुनी से मारपीट तक! कानपुर कोतवाली क्षेत्र का वीडियो सोशल मीडिया पर वायरल",
+      "category": "क्राइम",
+      "body": "कानपुर के थाना कोतवाली क्षेत्र से मकान मालिक और किराएदार के बीच मारपीट का एक वीडियो सोशल मीडिया पर तेजी से वायरल हो रहा है। वायरल वीडियो में दोनों पक्षों के बीच कहासुनी और मारपीट होती दिखाई दे रही है। घटना के बाद इलाके में चर्चा का माहौल बना हुआ है। हालांकि, फिलहाल विवाद की असल वजह और वायरल वीडियो की आधिकारिक पुष्टि सामने नहीं आई है। अब इस वायरल वीडियो पर पुलिस क्या संज्ञान लेती है और मामले में क्या कार्रवाई होती है, इस पर नजर बनी हुई है।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgXRdR9K3Wo.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgXRdR9K3Wo/",
+      "date": "2026-11-30",
+      "hero": false,
+      "views": 611,
+      "likes": 14,
+      "video": true
+    },
+    {
+      "id": "akhilesh-parisiman-congress-tanz-20261130",
+      "headline": "'कांग्रेस दोस्ती करना नहीं जानती'... परिसीमन बहस में अखिलेश यादव का तंज",
+      "category": "राजनीति",
+      "body": "संसद में परिसीमन विधेयक को लेकर चर्चा के दौरान समाजवादी पार्टी प्रमुख और सांसद अखिलेश यादव ने सरकार पर निशाना साधते हुए कई सवाल उठाए। अखिलेश ने आरोप लगाया कि सरकार को देश की सीमाओं की चिंता नहीं है। वहीं, कांग्रेस को लेकर भी उन्होंने तंज कसते हुए कहा कि उनके कांग्रेस के दोस्त भी नहीं जानते कि दोस्ती कैसे निभाई जाती है। सदन में परिसीमन के मुद्दे पर चर्चा के बीच अखिलेश यादव के इस बयान ने राजनीतिक बहस को और तेज कर दिया। महिला प्रतिनिधित्व, सीटों में प्रस्तावित बढ़ोतरी और परिसीमन को लेकर सत्ता पक्ष और विपक्ष के बीच सियासी खींचतान जारी है।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgXKY5GyRX1.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DgXKY5GyRX1/",
+      "date": "2026-11-30",
+      "hero": false,
+      "views": 556,
+      "likes": 8,
+      "video": false
+    },
+    {
+      "id": "kanpur-chunavi-mausam-samrat-vikas-20261130",
+      "headline": "कानपुर में चुनावी मौसम आते ही नए नेताओं की भरमार! सम्राट विकास ने पूछा- जनता बताए, कौन परमानेंट और कौन सीजनल?",
+      "category": "राजनीति",
+      "body": "कानपुर में चुनावी मौसम आते ही नेताओं की फसल लहलहाने लगी है! सम्राट विकास ने नए-नवेले नेता बनने वालों पर तंज कसते हुए कहा कि चुनाव आते ही तमाम लोग जनता के बीच नजर आने लगते हैं। उन्होंने सवाल उठाया कि जनता खुद बताए कि कौन परमानेंट नेता है और कौन सिर्फ चुनावी सीजन में दिखाई देने वाला नेता?",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgWucoqq5Tx.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DgWucoqq5Tx/",
+      "date": "2026-11-30",
+      "hero": false,
+      "views": 8953,
+      "likes": 95,
+      "video": false
+    },
+    {
+      "id": "gaadi-maarpeet-bhai-jawab-20261130",
+      "headline": "मारपीट देखकर लोग छुड़ाने पहुंचे, फिर लड़की के जवाब ने सबको चौंका दिया",
+      "category": "क्राइम",
+      "body": "गाड़ी में एक युवक लड़की के साथ मारपीट कर रहा था। यह देखकर कुछ लोग बीच-बचाव करने और लड़की को बचाने पहुंचे, लेकिन लड़की ने उन्हें रोकते हुए कहा कि मारपीट करने वाला उसका सगा भाई है। अब बेचारे मदद करने पहुंचे लोगों की भी क्या गलती… हिंसा देखकर इंसानियत के नाते आगे आए थे! गजब जमाना है, मदद करने जाओ तो कहानी ही कुछ और निकल आती है।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgWni3Aq6GB.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgWni3Aq6GB/",
+      "date": "2026-11-30",
+      "hero": false,
+      "views": 24000,
+      "likes": 658,
+      "video": true
+    },
+    {
       "id": "babupurwa-dabangai-video-20261130",
       "headline": "कानपुर में दबंगई की हद पार! डंडे और बेल्ट से युवक को पीटा, फिर इंस्टाग्राम पर डाल दिया वीडियो !!",
       "category": "क्राइम",
@@ -8,9 +73,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgWd2N7qNY2.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DgWd2N7qNY2/",
       "date": "2026-11-30",
-      "hero": true,
-      "views": 2759,
-      "likes": 65,
+      "hero": false,
+      "views": 35000,
+      "likes": 799,
       "video": true
     },
     {
@@ -22,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgWP50sK--g/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 5210,
-      "likes": 174,
+      "views": 17700,
+      "likes": 787,
       "video": true
     },
     {
@@ -48,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgVb4iezz9Z/",
       "date": "2026-11-29",
       "hero": false,
-      "views": 10100,
-      "likes": 100,
+      "views": 13900,
+      "likes": 140,
       "video": true
     },
     {
@@ -61,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgVYZCDqe6L/",
       "date": "2026-11-29",
       "hero": false,
-      "views": 4574,
-      "likes": 108,
+      "views": 6262,
+      "likes": 149,
       "video": true
     },
     {
@@ -74,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgVHrnSKzMX/",
       "date": "2026-11-29",
       "hero": false,
-      "views": 7901,
-      "likes": 98,
+      "views": 9915,
+      "likes": 129,
       "video": true
     },
     {
@@ -87,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgVFsV8K_Iy/",
       "date": "2026-11-29",
       "hero": false,
-      "views": 1820,
-      "likes": 35,
+      "views": 2154,
+      "likes": 44,
       "video": true
     },
     {
@@ -100,8 +165,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgUy8AmKFZy/",
       "date": "2026-11-29",
       "hero": false,
-      "views": 1701,
-      "likes": 55,
+      "views": 1906,
+      "likes": 59,
       "video": true
     },
     {
