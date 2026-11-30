@@ -1,6 +1,71 @@
 {
   "stories": [
     {
+      "id": "bilhaur-expressway-trailer-hadsa-20261130",
+      "headline": "बिल्हौर में दर्दनाक हादसा, एक्सप्रेसवे से नीचे पलटा ट्रेलर",
+      "category": "हादसा",
+      "body": "कानपुर के बिल्हौर क्षेत्र में आगरा-लखनऊ एक्सप्रेसवे पर सोमवार सुबह एक दर्दनाक हादसा हो गया। अरौल थाना क्षेत्र के रानीपुर गांव के पास तेज रफ्तार ट्रेलर अनियंत्रित होकर एक्सप्रेसवे से नीचे पलट गया। हादसे में ट्रेलर चालक की मौके पर ही मौत हो गई, जबकि परिचालक गंभीर रूप से घायल हो गया। सूचना पर पहुंची पुलिस ने घायल को अस्पताल भिजवाया और शव को पोस्टमार्टम के लिए भेजा। ट्रेलर में प्याज लदा था, जो हादसे के बाद सड़क किनारे बिखर गया। पुलिस मामले की जांच कर रही है।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgXnn89yBHt.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DgXnn89yBHt/",
+      "date": "2026-11-30",
+      "hero": true,
+      "views": 1883,
+      "likes": 10,
+      "video": false
+    },
+    {
+      "id": "kidwai-nagar-bhaiya-ji-kahani-20261130",
+      "headline": "ईंट उठाकर ठेकेदार की पोल खोलने वाले किदवई नगर के भैया जी की कहानी",
+      "category": "राजनीति",
+      "body": "ईंट उठाकर ठेकेदार की पोल खोलने वाले किदवई नगर के भैया जी की कहानी",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgXm989KWoW.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgXm989KWoW/",
+      "date": "2026-11-30",
+      "hero": false,
+      "views": 6274,
+      "likes": 184,
+      "video": true
+    },
+    {
+      "id": "kanpur-charas-ajmer-connection-20261130",
+      "headline": "कानपुर के चरस तस्करी मामले में अजमेर कनेक्शन, पुलिस तलाश रही निक्की के मुंहबोले चाचा को",
+      "category": "क्राइम",
+      "body": "कानपुर में करीब 10 करोड़ रुपये की चरस बरामदगी के मामले में पुलिस की जांच आगे बढ़ रही है। गुमटी क्रॉसिंग के पास पकड़ी गई निक्की के मुंहबोले चाचा की तलाश तेज हो गई है। पुलिस को इस मामले में अजमेर कनेक्शन के सुराग मिले हैं। आरोप है कि चरस की खेप अजमेर से कानपुर लाई गई थी। पुलिस अब नेटवर्क से जुड़े अन्य लोगों की पहचान कर रही है।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgXhSrTS7zR.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DgXhSrTS7zR/",
+      "date": "2026-11-30",
+      "hero": false,
+      "views": 5693,
+      "likes": 75,
+      "video": false
+    },
+    {
+      "id": "owaisi-abdul-bayan-sansad-20261130",
+      "headline": "'अब्दुल' वाले बयान पर ओवैसी ने ऐसा जवाब दिया कि संसद में हंसी छूट गई",
+      "category": "राजनीति",
+      "body": "'अब्दुल' वाले बयान पर ओवैसी ने ऐसा जवाब दिया कि संसद में हंसी छूट गई",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgXcuodqNoE.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgXcuodqNoE/",
+      "date": "2026-11-30",
+      "hero": false,
+      "views": 4761,
+      "likes": 68,
+      "video": true
+    },
+    {
+      "id": "panki-biogas-plant-20261130",
+      "headline": "कानपुर के कूड़े से बनेगी गैस और खाद, 15 दिसंबर से प्लांट की तैयारी",
+      "category": "कानपुर",
+      "body": "कानपुर के पनकी क्षेत्र में वर्षों से जमा कूड़े के पहाड़ों से निजात दिलाने के लिए करीब 300 करोड़ रुपये की लागत से बायोगैस प्लांट तैयार किया जा रहा है। 15 दिसंबर से प्लांट शुरू होने की तैयारी है। इससे कूड़े से गैस और खाद बनेगी। नगर निगम का दावा है कि इससे शहर की सफाई व्यवस्था में सुधार होगा और कूड़े के पहाड़ धीरे-धीरे खत्म होंगे।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgXZSyKyL5T.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DgXZSyKyL5T/",
+      "date": "2026-11-30",
+      "hero": false,
+      "views": 6154,
+      "likes": 33,
+      "video": false
+    },
+    {
       "id": "shastrinagar-khel-maidan-durdasha-20261130",
       "headline": "दो साल में ही खेल मैदान की दुर्दशा, 6 करोड़ की परियोजना पर उठ रहे सवाल",
       "category": "कानपुर",
@@ -8,9 +73,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgXSQhhyOuU.jpg",
       "sourceUrl": "https://www.instagram.com/p/DgXSQhhyOuU/",
       "date": "2026-11-30",
-      "hero": true,
-      "views": 0,
-      "likes": 2,
+      "hero": false,
+      "views": 2816,
+      "likes": 23,
       "video": false
     },
     {
@@ -22,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgXRdR9K3Wo/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 611,
-      "likes": 14,
+      "views": 6814,
+      "likes": 76,
       "video": true
     },
     {
@@ -35,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgXKY5GyRX1/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 556,
-      "likes": 8,
+      "views": 1328,
+      "likes": 23,
       "video": false
     },
     {
@@ -48,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgWucoqq5Tx/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 8953,
-      "likes": 95,
+      "views": 35780,
+      "likes": 297,
       "video": false
     },
     {
@@ -61,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgWni3Aq6GB/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 24000,
-      "likes": 658,
+      "views": 35500,
+      "likes": 874,
       "video": true
     },
     {
@@ -74,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgWd2N7qNY2/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 35000,
-      "likes": 799,
+      "views": 62400,
+      "likes": 1297,
       "video": true
     },
     {
@@ -87,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgWP50sK--g/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 17700,
-      "likes": 787,
+      "views": 24300,
+      "likes": 1093,
       "video": true
     },
     {
