@@ -1,6 +1,71 @@
 {
   "stories": [
     {
+      "id": "babupurwa-dabangai-video-20261130",
+      "headline": "कानपुर में दबंगई की हद पार! डंडे और बेल्ट से युवक को पीटा, फिर इंस्टाग्राम पर डाल दिया वीडियो !!",
+      "category": "क्राइम",
+      "body": "कानपुर से एक ऐसा वीडियो सामने आया है, जिसे देखकर किसी का भी खून खौल उठे! वायरल वीडियो में विष्णु ठाकुर नाम का युवक हाथ में डंडा लेकर और बेल्ट से एक दूसरे युवक को बेरहमी से पीटता नजर आ रहा है।\n\nबताया जा रहा है कि यह वीडियो बाबूपुरवा इलाके का है। हैरानी और शर्मिंदगी की बात तो यह है कि मारपीट करने के बाद इस वीडियो को खुद इंस्टाग्राम पर अपलोड किया गया, मानो किसी को पीटना कोई बहादुरी का काम हो!\n\nसवाल पुलिस प्रशासन से भी है कि आखिर ऐसे लोगों में कानून का खौफ कब पैदा होगा? क्या सोशल मीडिया पर दबंगई दिखाने वालों पर सख्त कार्रवाई होगी?",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgWd2N7qNY2.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgWd2N7qNY2/",
+      "date": "2026-11-30",
+      "hero": true,
+      "views": 2759,
+      "likes": 65,
+      "video": true
+    },
+    {
+      "id": "revolver-dadi-kanpur-20261130",
+      "headline": "दो बार महापौर, तीन फ़ैसले पलटे: कानपुर की रिवॉल्वर दादी की पूरी कहानी",
+      "category": "राजनीति",
+      "body": "दो बार महापौर, तीन फ़ैसले पलटे: कानपुर की रिवॉल्वर दादी की पूरी कहानी",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgWP50sK--g.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgWP50sK--g/",
+      "date": "2026-11-30",
+      "hero": false,
+      "views": 5210,
+      "likes": 174,
+      "video": true
+    },
+    {
+      "id": "lal-aalu-bazaar-hakikat-20261129",
+      "headline": "बाजार में बिक रहे लाल आलू की हकीकत आई सामने, खरीदने से पहले जरूर देखें ये वीडियो !!",
+      "category": "व्यापार",
+      "body": "बाजार में बिक रहे लाल आलू की हकीकत आई सामने, खरीदने से पहले जरूर देखें ये वीडियो !!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgVdhETTLhA.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgVdhETTLhA/",
+      "date": "2026-11-29",
+      "hero": false,
+      "views": 3847,
+      "likes": 43,
+      "video": true
+    },
+    {
+      "id": "shadi-gas-cylinder-20261129",
+      "headline": "जान की कीमत है या सिलेंडर की? शादी में भैया जी ने गैस पर ही चढ़ा दिया सिलेंडर !!",
+      "category": "कानपुर",
+      "body": "जान की कीमत है या सिलेंडर की? शादी में भैया जी ने गैस पर ही चढ़ा दिया सिलेंडर !!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgVb4iezz9Z.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgVb4iezz9Z/",
+      "date": "2026-11-29",
+      "hero": false,
+      "views": 10100,
+      "likes": 100,
+      "video": true
+    },
+    {
+      "id": "chhedilal-jal-nigam-plant-20261129",
+      "headline": "मेरा नाम छेदीलाल है, जल निगम प्लांट में कौन सा नंबर है?",
+      "category": "कानपुर",
+      "body": "मेरा नाम छेदीलाल है, जल निगम प्लांट में कौन सा नंबर है?",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgVYZCDqe6L.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgVYZCDqe6L/",
+      "date": "2026-11-29",
+      "hero": false,
+      "views": 4574,
+      "likes": 108,
+      "video": true
+    },
+    {
       "id": "jaaiye-netaji-murde-jaldi-20261129",
       "headline": "जाइए नेताजी, मुर्दे को कौन सी जल्दी है!",
       "category": "राजनीति",
@@ -8,9 +73,9 @@
       "image": null,
       "sourceUrl": "https://www.instagram.com/reel/DgVHrnSKzMX/",
       "date": "2026-11-29",
-      "hero": true,
-      "views": 2691,
-      "likes": 32,
+      "hero": false,
+      "views": 7901,
+      "likes": 98,
       "video": true
     },
     {
@@ -22,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgVFsV8K_Iy/",
       "date": "2026-11-29",
       "hero": false,
-      "views": 0,
-      "likes": 21,
+      "views": 1820,
+      "likes": 35,
       "video": true
     },
     {
@@ -35,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgUy8AmKFZy/",
       "date": "2026-11-29",
       "hero": false,
-      "views": 0,
-      "likes": 25,
+      "views": 1701,
+      "likes": 55,
       "video": true
     },
     {
@@ -49,7 +114,7 @@
       "date": "2026-11-29",
       "hero": false,
       "views": 0,
-      "likes": 563,
+      "likes": 722,
       "video": false
     },
     {
@@ -61,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgUn3yoK91U/",
       "date": "2026-11-29",
       "hero": false,
-      "views": 1276,
-      "likes": 29,
+      "views": 4118,
+      "likes": 40,
       "video": true
     },
     {
@@ -74,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgUUoR1qfD4/",
       "date": "2026-11-29",
       "hero": false,
-      "views": 24300,
-      "likes": 481,
+      "views": 37500,
+      "likes": 529,
       "video": true
     },
     {
@@ -87,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgUPHS1KKZi/",
       "date": "2026-11-29",
       "hero": false,
-      "views": 4567,
-      "likes": 147,
+      "views": 6966,
+      "likes": 163,
       "video": true
     },
     {
