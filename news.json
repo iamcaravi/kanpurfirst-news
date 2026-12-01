@@ -1,6 +1,32 @@
 {
   "stories": [
     {
+      "id": "premanand-ji-maharaj-ashram-20261201",
+      "headline": "क्या प्रेमानंद जी महाराज को अपने ही आश्रम से दूर होना पड़ा? भक्तों में गहरी नाराजगी",
+      "category": "कानपुर",
+      "body": "क्या प्रेमानंद जी महाराज को अपने ही आश्रम से दूर होना पड़ा? भक्तों में गहरी नाराजगी",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgZFHvUq7IY.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgZFHvUq7IY/",
+      "date": "2026-12-01",
+      "hero": true,
+      "views": 811,
+      "likes": 25,
+      "video": true
+    },
+    {
+      "id": "bjp-neta-farm-house-loot-maafinama-20261201",
+      "headline": "भाजपा नेता के फार्म हाउस लूट मामले में नया मोड़, आरोप लगाने वाले युवक का माफीनामा वायरल",
+      "category": "क्राइम",
+      "body": "कानपुर के सेन पश्चिम पारा थाना क्षेत्र में भाजपा नेता रमेश यादव के फार्म हाउस पर कथित तौर पर बंधक बनाकर 12 लाख रुपये की लूट के मामले में एक नया मोड़ सामने आया है। मामले को लेकर पहले एक गांव के युवक ने वीडियो जारी कर फार्म हाउस के केयरटेकर पर आरोप लगाए थे और लूट की घटना को फर्जी बताते हुए उसे झूठे मामले में फंसाने की बात कही थी। अब उसी युवक ने एक नया वीडियो जारी कर माफी मांगी है। वहीं, घटना के करीब डेढ़ महीने बाद भी पुलिस लूट के मामले का खुलासा नहीं कर पाई है। इस पूरे मामले में आरोपों, वायरल वीडियो और पुलिस जांच को लेकर सवाल बने हुए हैं।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgZBBYPqQpC.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgZBBYPqQpC/",
+      "date": "2026-12-01",
+      "hero": false,
+      "views": 1249,
+      "likes": 16,
+      "video": true
+    },
+    {
       "id": "bilhaur-expressway-trailer-hadsa-20261130",
       "headline": "बिल्हौर में दर्दनाक हादसा, एक्सप्रेसवे से नीचे पलटा ट्रेलर",
       "category": "हादसा",
@@ -8,9 +34,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgXnn89yBHt.jpg",
       "sourceUrl": "https://www.instagram.com/p/DgXnn89yBHt/",
       "date": "2026-11-30",
-      "hero": true,
+      "hero": false,
       "views": 1883,
-      "likes": 10,
+      "likes": 16,
       "video": false
     },
     {
@@ -22,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgXm989KWoW/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 6274,
-      "likes": 184,
+      "views": 10600,
+      "likes": 296,
       "video": true
     },
     {
@@ -36,7 +62,7 @@
       "date": "2026-11-30",
       "hero": false,
       "views": 5693,
-      "likes": 75,
+      "likes": 177,
       "video": false
     },
     {
@@ -48,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgXcuodqNoE/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 4761,
-      "likes": 68,
+      "views": 7244,
+      "likes": 104,
       "video": true
     },
     {
@@ -62,7 +88,7 @@
       "date": "2026-11-30",
       "hero": false,
       "views": 6154,
-      "likes": 33,
+      "likes": 69,
       "video": false
     },
     {
@@ -75,7 +101,7 @@
       "date": "2026-11-30",
       "hero": false,
       "views": 2816,
-      "likes": 23,
+      "likes": 26,
       "video": false
     },
     {
@@ -87,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgXRdR9K3Wo/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 6814,
-      "likes": 76,
+      "views": 9599,
+      "likes": 106,
       "video": true
     },
     {
@@ -101,7 +127,7 @@
       "date": "2026-11-30",
       "hero": false,
       "views": 1328,
-      "likes": 23,
+      "likes": 34,
       "video": false
     },
     {
@@ -114,7 +140,7 @@
       "date": "2026-11-30",
       "hero": false,
       "views": 35780,
-      "likes": 297,
+      "likes": 484,
       "video": false
     },
     {
@@ -126,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgWni3Aq6GB/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 35500,
-      "likes": 874,
+      "views": 47900,
+      "likes": 1000,
       "video": true
     },
     {
