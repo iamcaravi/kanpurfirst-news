@@ -1,6 +1,58 @@
 {
   "stories": [
     {
+      "id": "khaini-bahrain-jail-saurabh-rai-20261201",
+      "headline": "खैनी के चक्कर में बहरीन की जेल से 18 दिन बाद छूटे सौरभ राय",
+      "category": "कानपुर",
+      "body": "कानपुर तो खामखां बदनाम है! खैनी के चक्कर में बहरीन की जेल पहुंच गए आजमगढ़ के सौरभ राय!\n\nउत्तर प्रदेश के आजमगढ़ निवासी सौरभ राय 29 अक्टूबर को बहरीन एयरपोर्ट पर कस्टम विभाग के हत्थे चढ़ गए। वजह कोई सोना-चांदी या करोड़ों की तस्करी नहीं, बल्कि उनके सामान में मिली खैनी, तंबाकू और चूना था!\n\nबस फिर क्या था, खैनी का शौक ऐसा भारी पड़ा कि 18 दिन तक बहरीन की जेल में रहना पड़ा। सौरभ के मुताबिक, हिरासत के दौरान उन्हें 16 डिग्री तापमान वाले AC कमरे में 24 घंटे रखा गया।\n\nपरिवार ने कानूनी लड़ाई लड़ी और करीब 18 लाख रुपये खर्च करने के बाद 18 नवंबर को उन्हें रिहाई मिली। 22 नवंबर को वह भारत लौटे, लेकिन उनकी तबीयत भी खराब बताई जा रही है।\n\nअब सोचिए, जिस खैनी को लोग जेब में रखकर घूमते हैं, वही विदेश में लाखों का बिल और जेल की सैर करा सकती है!\n\nकानपुर वालों को तो यूं ही बदनाम किया जाता है, यहां तो खैनी के चक्कर में विदेश में ही पूरा कांड हो गया!\n\nसीख: विदेश घूमने जाएं तो सामान के साथ अपने शौक की भी कस्टम जांच जरूर कर लें!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgZ1QiWKPdk.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DgZ1QiWKPdk/",
+      "date": "2026-12-01",
+      "hero": true,
+      "views": 0,
+      "likes": 10,
+      "video": false
+    },
+    {
+      "id": "kanpur-kaal-bhairav-ashtami-20261201",
+      "headline": "कानपुर में काल भैरव अष्टमी पर उमड़ी श्रद्धा, दर्शन के लिए भक्तों की भीड़ !!",
+      "category": "कानपुर",
+      "body": "काल भैरव अष्टमी के पावन अवसर पर कानपुर में श्रद्धालुओं ने बाबा काल भैरव के दर्शन कर पूजा-अर्चना की और सुख-समृद्धि एवं परिवार की सुख-शांति की कामना की।\n\nमान्यता है कि इस दिन बाबा काल भैरव की पूजा करने से भय और संकटों से मुक्ति मिलती है। मंदिर में भक्तिभाव के साथ श्रद्धालुओं ने बाबा के चरणों में शीश नवाया।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgZzERXKPqf.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DgZzERXKPqf/",
+      "date": "2026-12-01",
+      "hero": false,
+      "views": 0,
+      "likes": 8,
+      "video": false
+    },
+    {
+      "id": "up-daroga-protein-powder-rishwat-20261201",
+      "headline": "उत्तर प्रदेश में दरोगा ने रिश्वत में मांगा प्रोटीन पाउडर और कॉफी, वीडियो वायरल होने पर निलंबित",
+      "category": "क्राइम",
+      "body": "इटावा में सब-इंस्पेक्टर अमरकांत त्यागी पर महिला से ₹15 हजार नकद और ₹10 हजार का सामान लेने के बावजूद प्रोटीन पाउडर, कॉफी और मिठाई मांगने का आरोप लगा है। महिला की शिकायत और वीडियो वायरल होने के बाद दरोगा को निलंबित कर दिया गया।\n\nलगता है दरोगा जी रिश्वत नहीं, अपनी पूरी ग्रॉसरी लिस्ट बनवा रहे थे!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgZxpuiqE2Y.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DgZxpuiqE2Y/",
+      "date": "2026-12-01",
+      "hero": false,
+      "views": 0,
+      "likes": 20,
+      "video": false
+    },
+    {
+      "id": "kanpur-chhavni-parishad-cbi-janch-20261201",
+      "headline": "कानपुर छावनी परिषद में CBI का बड़ा एक्शन, रिश्वतखोरी के मामले में लगातार दूसरे दिन जांच जारी!!",
+      "category": "क्राइम",
+      "body": "कानपुर में सरकारी दफ्तरों में काम कराने के लिए अगर रिश्वत देनी पड़े, तो फिर सरकारी व्यवस्था किस काम की? छावनी परिषद में ₹5 हजार की कथित रिश्वत लेते दो कर्मचारियों की गिरफ्तारी के बाद CBI लगातार दूसरे दिन जांच में जुटी है।\n\nटीम ने अकाउंट सेक्शन समेत कई विभागों के दस्तावेज खंगाले और अधिकारियों-कर्मचारियों से पूछताछ की। मृतक आश्रित कोटे में नौकरी का इंतजार कर रहे लोगों के बयान भी दर्ज किए जाएंगे।\n\nअब CBI की जांच में भ्रष्टाचार की कितनी परतें खुलेंगी, यह देखना दिलचस्प होगा। फिलहाल दफ्तर में फाइलें बोल रही हैं और साहबों से जवाब मांगा जा रहा है!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgZwEFLKCK3.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgZwEFLKCK3/",
+      "date": "2026-12-01",
+      "hero": false,
+      "views": 2127,
+      "likes": 38,
+      "video": true
+    },
+    {
       "id": "premanand-ji-maharaj-ashram-20261201",
       "headline": "क्या प्रेमानंद जी महाराज को अपने ही आश्रम से दूर होना पड़ा? भक्तों में गहरी नाराजगी",
       "category": "कानपुर",
@@ -8,9 +60,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgZFHvUq7IY.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DgZFHvUq7IY/",
       "date": "2026-12-01",
-      "hero": true,
-      "views": 811,
-      "likes": 25,
+      "hero": false,
+      "views": 142000,
+      "likes": 11400,
       "video": true
     },
     {
@@ -22,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgZBBYPqQpC/",
       "date": "2026-12-01",
       "hero": false,
-      "views": 1249,
-      "likes": 16,
+      "views": 3964,
+      "likes": 47,
       "video": true
     },
     {
@@ -36,7 +88,7 @@
       "date": "2026-11-30",
       "hero": false,
       "views": 1883,
-      "likes": 16,
+      "likes": 22,
       "video": false
     },
     {
@@ -48,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgXm989KWoW/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 10600,
-      "likes": 296,
+      "views": 11700,
+      "likes": 326,
       "video": true
     },
     {
@@ -62,7 +114,7 @@
       "date": "2026-11-30",
       "hero": false,
       "views": 5693,
-      "likes": 177,
+      "likes": 233,
       "video": false
     },
     {
@@ -74,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgXcuodqNoE/",
       "date": "2026-11-30",
       "hero": false,
-      "views": 7244,
-      "likes": 104,
+      "views": 8169,
+      "likes": 128,
       "video": true
     },
     {
@@ -88,7 +140,7 @@
       "date": "2026-11-30",
       "hero": false,
       "views": 6154,
-      "likes": 69,
+      "likes": 117,
       "video": false
     },
     {
@@ -101,7 +153,7 @@
       "date": "2026-11-30",
       "hero": false,
       "views": 2816,
-      "likes": 26,
+      "likes": 34,
       "video": false
     },
     {
