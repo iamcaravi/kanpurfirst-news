@@ -1,6 +1,32 @@
 {
   "stories": [
     {
+      "id": "kalyanpur-mahila-dushkarm-aarop-20261202",
+      "headline": "कल्याणपुर की महिला को नशीला पदार्थ देकर दुष्कर्म का आरोप, वीडियो वायरल करने की धमकी",
+      "category": "क्राइम",
+      "body": "कल्याणपुर की महिला को नशीला पदार्थ देकर दुष्कर्म का आरोप, वीडियो वायरल करने की धमकी",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgbrD9_qsTX.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgbrD9_qsTX/",
+      "date": "2026-12-02",
+      "hero": true,
+      "views": 815,
+      "likes": 9,
+      "video": true
+    },
+    {
+      "id": "1-december-se-kya-badal-jayega-20261202",
+      "headline": "1 दिसंबर से क्या क्या बदल जाएगा?",
+      "category": "कानपुर",
+      "body": "1 दिसंबर से क्या क्या बदल जाएगा?",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgavvOtE4Aw.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DgavvOtE4Aw/",
+      "date": "2026-12-02",
+      "hero": false,
+      "views": 0,
+      "likes": 20,
+      "video": false
+    },
+    {
       "id": "lok-sabha-132va-samvidhan-sanshodhan-bill-20261201",
       "headline": "लोकसभा में पास हुआ 132वां संविधान संशोधन बिल",
       "category": "राजनीति",
@@ -8,9 +34,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgaNJiEqy3y.jpg",
       "sourceUrl": "https://www.instagram.com/p/DgaNJiEqy3y/",
       "date": "2026-12-01",
-      "hero": true,
+      "hero": false,
       "views": 0,
-      "likes": 26,
+      "likes": 46,
       "video": false
     },
     {
@@ -22,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgaKwbKq7SE/",
       "date": "2026-12-01",
       "hero": false,
-      "views": 27000,
-      "likes": 442,
+      "views": 126000,
+      "likes": 1991,
       "video": true
     },
     {
@@ -36,7 +62,7 @@
       "date": "2026-12-01",
       "hero": false,
       "views": 0,
-      "likes": 71,
+      "likes": 108,
       "video": false
     },
     {
@@ -49,7 +75,7 @@
       "date": "2026-12-01",
       "hero": false,
       "views": 0,
-      "likes": 664,
+      "likes": 1228,
       "video": false
     },
     {
@@ -62,7 +88,7 @@
       "date": "2026-12-01",
       "hero": false,
       "views": 0,
-      "likes": 95,
+      "likes": 159,
       "video": false
     },
     {
@@ -74,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgZwEFLKCK3/",
       "date": "2026-12-01",
       "hero": false,
-      "views": 5781,
-      "likes": 87,
+      "views": 7666,
+      "likes": 109,
       "video": true
     },
     {
@@ -87,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgZFHvUq7IY/",
       "date": "2026-12-01",
       "hero": false,
-      "views": 473000,
-      "likes": 37200,
+      "views": 606000,
+      "likes": 47200,
       "video": true
     },
     {
@@ -100,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgZBBYPqQpC/",
       "date": "2026-12-01",
       "hero": false,
-      "views": 4964,
-      "likes": 55,
+      "views": 5511,
+      "likes": 59,
       "video": true
     },
     {
@@ -140,7 +166,7 @@
       "date": "2026-11-30",
       "hero": false,
       "views": 5693,
-      "likes": 269,
+      "likes": 284,
       "video": false
     },
     {
