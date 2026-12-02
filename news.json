@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "samrat-vikas-govind-nagar-20261202",
+      "headline": "नाम सम्राट है, लेकिन ताज अभी तक नहीं मिला",
+      "category": "राजनीति",
+      "body": "नाम सम्राट, लेकिन ताज अभी नहीं मिला! गोविंद नगर के भैया जी सम्राट विकास की कहानी @socialist_samrat_vikash",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgcupjSKi67.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgcupjSKi67/",
+      "date": "2026-12-02",
+      "hero": true,
+      "views": 408,
+      "likes": 61,
+      "video": true
+    },
+    {
       "id": "kanpur-para-8-5-degree-20261202",
       "headline": "पहाड़ों की बर्फीली हवाओं से कांपा कानपुर, पारा 8.5 डिग्री तक लुढ़का",
       "category": "कानपुर",
@@ -8,7 +21,7 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgcdur3S8Zc.jpg",
       "sourceUrl": "https://www.instagram.com/p/Dgcdur3S8Zc/",
       "date": "2026-12-02",
-      "hero": true,
+      "hero": false,
       "views": 0,
       "likes": 1,
       "video": false
@@ -35,7 +48,7 @@
       "sourceUrl": "https://www.instagram.com/reel/DgcU6n2qY-h/",
       "date": "2026-12-02",
       "hero": false,
-      "views": 3582,
+      "views": 3602,
       "likes": 169,
       "video": true
     },
@@ -74,7 +87,7 @@
       "sourceUrl": "https://www.instagram.com/reel/Dgb1klUKt8D/",
       "date": "2026-12-02",
       "hero": false,
-      "views": 6425,
+      "views": 6430,
       "likes": 109,
       "video": true
     },
@@ -87,7 +100,7 @@
       "sourceUrl": "https://www.instagram.com/reel/DgbrD9_qsTX/",
       "date": "2026-12-02",
       "hero": false,
-      "views": 2989,
+      "views": 2993,
       "likes": 36,
       "video": true
     },
