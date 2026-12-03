@@ -1,6 +1,32 @@
 {
   "stories": [
     {
+      "id": "gerrymandering-bharat-mein-charcha-20261202",
+      "headline": "जेरीमैंडरिंग क्या है और भारत में यह शब्द क्यों चर्चा में है?",
+      "category": "राजनीति",
+      "body": "🗳️ चुनाव सिर्फ वोटों से नहीं, नक्शों से भी प्रभावित हो सकते हैं!\n\nक्या चुनावी क्षेत्रों की सीमाएं इस तरह तय की जा सकती हैं कि किसी पार्टी को फायदा और दूसरी को नुकसान हो? इसी बहस को कहते हैं Gerrymandering।\n\nअमेरिका से शुरू हुआ यह शब्द अब भारत में भी चर्चा का विषय बना हुआ है। विपक्ष इसे चुनावी नक्शों के जरिए राजनीतिक फायदा उठाने की आशंका से जोड़ रहा है, जबकि सत्ता पक्ष इसे परिसीमन और बेहतर प्रतिनिधित्व की प्रक्रिया बता रहा है।\n\nआखिर लोकतंत्र में अहम क्या है—वोटों की ताकत या नक्शे की बनावट?\n\nअपनी राय कमेंट में बताइए।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgdMuF8kmc7.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DgdMuF8kmc7/",
+      "date": "2026-12-02",
+      "hero": true,
+      "views": 0,
+      "likes": 9,
+      "video": false
+    },
+    {
+      "id": "premanand-maharaj-vivad-20261202",
+      "headline": "विवाद के बीच कहां हैं प्रेमानंद महाराज?",
+      "category": "कानपुर",
+      "body": "वृंदावन में प्रेमानंद महाराज और केली कुंज आश्रम को लेकर विवाद लगातार चर्चा में है। इसी बीच गर्विली शरण ने बयान जारी कर आरोप लगाया है कि कुछ लोग भावनात्मक अभियान चलाकर संतों और ट्रस्टियों के खिलाफ माहौल बना रहे हैं। उन्होंने आशंका जताई कि इससे लोगों के बीच गुस्सा और नफरत फैल सकती है और हिंसा की स्थिति भी बन सकती है।\n\nआखिर इस विवाद की असली वजह क्या है और दोनों पक्षों के दावों में कितनी सच्चाई है?",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgdJKqYI1Zs.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DgdJKqYI1Zs/",
+      "date": "2026-12-02",
+      "hero": false,
+      "views": 0,
+      "likes": 42,
+      "video": false
+    },
+    {
       "id": "samrat-vikas-govind-nagar-20261202",
       "headline": "नाम सम्राट है, लेकिन ताज अभी तक नहीं मिला",
       "category": "राजनीति",
@@ -8,9 +34,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgcupjSKi67.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DgcupjSKi67/",
       "date": "2026-12-02",
-      "hero": true,
-      "views": 408,
-      "likes": 61,
+      "hero": false,
+      "views": 19700,
+      "likes": 781,
       "video": true
     },
     {
@@ -23,7 +49,7 @@
       "date": "2026-12-02",
       "hero": false,
       "views": 0,
-      "likes": 75,
+      "likes": 103,
       "video": false
     },
     {
@@ -36,7 +62,7 @@
       "date": "2026-12-02",
       "hero": false,
       "views": 0,
-      "likes": 846,
+      "likes": 1600,
       "video": false
     },
     {
@@ -48,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgcU6n2qY-h/",
       "date": "2026-12-02",
       "hero": false,
-      "views": 21300,
-      "likes": 921,
+      "views": 32000,
+      "likes": 1291,
       "video": true
     },
     {
@@ -62,7 +88,7 @@
       "date": "2026-12-02",
       "hero": false,
       "views": 0,
-      "likes": 91,
+      "likes": 121,
       "video": false
     },
     {
@@ -74,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgcJUB-Kl5k/",
       "date": "2026-12-02",
       "hero": false,
-      "views": 20600,
-      "likes": 183,
+      "views": 25100,
+      "likes": 205,
       "video": true
     },
     {
@@ -87,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dgb1klUKt8D/",
       "date": "2026-12-02",
       "hero": false,
-      "views": 8181,
-      "likes": 138,
+      "views": 9276,
+      "likes": 149,
       "video": true
     },
     {
@@ -100,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgbrD9_qsTX/",
       "date": "2026-12-02",
       "hero": false,
-      "views": 2993,
-      "likes": 36,
+      "views": 3978,
+      "likes": 46,
       "video": true
     },
     {
@@ -114,7 +140,7 @@
       "date": "2026-12-02",
       "hero": false,
       "views": 0,
-      "likes": 32,
+      "likes": 37,
       "video": false
     },
     {
@@ -127,7 +153,7 @@
       "date": "2026-12-01",
       "hero": false,
       "views": 0,
-      "likes": 50,
+      "likes": 52,
       "video": false
     },
     {
