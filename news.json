@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "kanpur-kohra-dhundh-20261204",
+      "headline": "कानपुर में कोहरे की चादर ने ढका पूरा शहर, सुबह-सुबह धुंध ने बढ़ाई ठंड !!",
+      "category": "कानपुर",
+      "body": "कानपुर में कोहरे की चादर ने ढका पूरा शहर, सुबह-सुबह धुंध ने बढ़ाई ठंड !!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DggzQGAyD86.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DggzQGAyD86/",
+      "date": "2026-12-04",
+      "hero": true,
+      "views": 439,
+      "likes": 14,
+      "video": true
+    },
+    {
       "id": "rinku-singh-priya-saroj-shadi-20261203",
       "headline": "क्रिकेट और सियासत का रिश्ता फिर सुर्खियों में, रिंकू सिंह और प्रिया सरोज की शादी ने खींचा सबका ध्यान !!",
       "category": "राजनीति",
@@ -8,9 +21,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgfdUtTSKiD.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DgfdUtTSKiD/",
       "date": "2026-12-03",
-      "hero": true,
-      "views": 2127,
-      "likes": 34,
+      "hero": false,
+      "views": 6126,
+      "likes": 110,
       "video": true
     },
     {
@@ -22,8 +35,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgfWmSXqyJU/",
       "date": "2026-12-03",
       "hero": false,
-      "views": 1946,
-      "likes": 48,
+      "views": 3609,
+      "likes": 74,
       "video": true
     },
     {
@@ -35,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgfHeXnyadT/",
       "date": "2026-12-03",
       "hero": false,
-      "views": 1974,
-      "likes": 39,
+      "views": 2833,
+      "likes": 62,
       "video": true
     },
     {
@@ -48,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dge-kR7yZ74/",
       "date": "2026-12-03",
       "hero": false,
-      "views": 21300,
-      "likes": 740,
+      "views": 105000,
+      "likes": 3493,
       "video": true
     },
     {
@@ -62,7 +75,7 @@
       "date": "2026-12-03",
       "hero": false,
       "views": 17411,
-      "likes": 400,
+      "likes": 494,
       "video": false
     },
     {
@@ -74,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgemBXhqVoG/",
       "date": "2026-12-03",
       "hero": false,
-      "views": 7865,
-      "likes": 207,
+      "views": 8985,
+      "likes": 229,
       "video": true
     },
     {
@@ -87,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgeklG6RCx7/",
       "date": "2026-12-03",
       "hero": false,
-      "views": 11100,
-      "likes": 167,
+      "views": 12500,
+      "likes": 186,
       "video": true
     },
     {
@@ -101,7 +114,7 @@
       "date": "2026-12-02",
       "hero": false,
       "views": 1962,
-      "likes": 12,
+      "likes": 13,
       "video": false
     },
     {
@@ -114,7 +127,7 @@
       "date": "2026-12-02",
       "hero": false,
       "views": 3717,
-      "likes": 83,
+      "likes": 96,
       "video": false
     },
     {
@@ -126,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgcupjSKi67/",
       "date": "2026-12-02",
       "hero": false,
-      "views": 39500,
-      "likes": 1500,
+      "views": 43500,
+      "likes": 1639,
       "video": true
     },
     {
@@ -140,7 +153,7 @@
       "date": "2026-12-02",
       "hero": false,
       "views": 6589,
-      "likes": 109,
+      "likes": 113,
       "video": false
     },
     {
@@ -1414,8 +1427,8 @@
       "date": "2026-11-21",
       "hero": false,
       "views": 5123,
-      "video": true,
-      "likes": 0
+      "likes": 0,
+      "video": true
     },
     {
       "id": "yogi-maa-antim-vidai-20261121",
@@ -1543,7 +1556,9 @@
       "sourceUrl": "https://www.instagram.com/p/Df89MjChbhu/",
       "date": "2026-11-20",
       "hero": false,
-      "views": 19800
+      "views": 19800,
+      "likes": null,
+      "video": null
     },
     {
       "id": "medical-college-gatta-bandage",
@@ -1555,6 +1570,7 @@
       "date": "2026-11-20",
       "hero": false,
       "views": 24600,
+      "likes": null,
       "video": true
     },
     {
@@ -1567,6 +1583,7 @@
       "date": "2026-11-20",
       "hero": false,
       "views": 12100,
+      "likes": null,
       "video": true
     },
     {
@@ -1578,7 +1595,9 @@
       "sourceUrl": "https://www.instagram.com/p/Df7apuAJf25/",
       "date": "2026-11-20",
       "hero": false,
-      "views": 15400
+      "views": 15400,
+      "likes": null,
+      "video": null
     },
     {
       "id": "ai-fake-video-fraud",
@@ -1590,6 +1609,7 @@
       "date": "2026-11-20",
       "hero": false,
       "views": 22700,
+      "likes": null,
       "video": true
     },
     {
@@ -1602,8 +1622,8 @@
       "date": "2026-11-20",
       "hero": false,
       "views": 0,
-      "video": false,
-      "likes": 269
+      "likes": 269,
+      "video": false
     },
     {
       "id": "daulat-rutba-parivar-20261120",
@@ -1615,8 +1635,8 @@
       "date": "2026-11-20",
       "hero": false,
       "views": 26700,
-      "video": true,
-      "likes": 0
+      "likes": 0,
+      "video": true
     },
     {
       "id": "day-wedding-kanpur",
@@ -1641,8 +1661,8 @@
       "date": "2026-11-20",
       "hero": false,
       "views": 0,
-      "video": false,
-      "likes": 12
+      "likes": 12,
+      "video": false
     },
     {
       "id": "cbi-raid-cantonment-board",
@@ -1654,8 +1674,8 @@
       "date": "2026-11-20",
       "hero": false,
       "views": 0,
-      "video": false,
-      "likes": 30
+      "likes": 30,
+      "video": false
     },
     {
       "id": "train-mahila-marpeet-20261120",
@@ -1667,8 +1687,8 @@
       "date": "2026-11-20",
       "hero": false,
       "views": 194000,
-      "video": true,
-      "likes": 0
+      "likes": 0,
+      "video": true
     },
     {
       "id": "yogi-maa-savitri-devi-nidhan-20261120",
@@ -1680,8 +1700,8 @@
       "date": "2026-11-20",
       "hero": false,
       "views": 0,
-      "video": false,
-      "likes": 87
+      "likes": 87,
+      "video": false
     },
     {
       "id": "karrahi-board-civic-sense-20261120",
@@ -1693,8 +1713,8 @@
       "date": "2026-11-20",
       "hero": false,
       "views": 25800,
-      "video": true,
-      "likes": 0
+      "likes": 0,
+      "video": true
     },
     {
       "id": "greenpark-cm-grid-road-deadline",
@@ -1719,8 +1739,8 @@
       "date": "2026-11-20",
       "hero": false,
       "views": 8579,
-      "video": true,
-      "likes": 0
+      "likes": 0,
+      "video": true
     },
     {
       "id": "ghatampur-akhbar-photo-tanj-20261119",
@@ -1745,8 +1765,8 @@
       "date": "2026-11-19",
       "hero": false,
       "views": 4112,
-      "video": true,
-      "likes": 0
+      "likes": 0,
+      "video": true
     },
     {
       "id": "janganna-kanpur-nauvan-20261119",
@@ -1758,8 +1778,8 @@
       "date": "2026-11-19",
       "hero": false,
       "views": 0,
-      "video": false,
-      "likes": 31
+      "likes": 31,
+      "video": false
     },
     {
       "id": "ghatampur-beti-pita-guhar-20261118",
