@@ -1,6 +1,32 @@
 {
   "stories": [
     {
+      "id": "10-hazar-rupaye-video-viral-drama-20261204",
+      "headline": "10 हजार रुपये दो, वरना वीडियो वायरल कर दूंगी! लड़के ने रोने का ऐसा ड्रामा किया कि खेल पलट गया!",
+      "category": "क्राइम",
+      "body": "10 हजार रुपये दो, वरना वीडियो वायरल कर दूंगी! लड़के ने रोने का ऐसा ड्रामा किया कि खेल पलट गया!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DghScY1x45z.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DghScY1x45z/",
+      "date": "2026-12-04",
+      "hero": true,
+      "views": 84800,
+      "likes": 3200,
+      "video": true
+    },
+    {
+      "id": "kanpur-dehat-dabangai-akbarpur-20261204",
+      "headline": "कानपुर देहात में दबंगई का वीडियो वायरल, अकबरपुर की सड़क पर फिर दिखा विवाद का नजारा!",
+      "category": "कानपुर देहात",
+      "body": "कानपुर देहात में दबंगई का वीडियो वायरल, अकबरपुर की सड़क पर फिर दिखा विवाद का नजारा!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DghKXX3j6io.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DghKXX3j6io/",
+      "date": "2026-12-04",
+      "hero": false,
+      "views": 2025,
+      "likes": 26,
+      "video": true
+    },
+    {
       "id": "kanpur-kohra-dhundh-20261204",
       "headline": "कानपुर में कोहरे की चादर ने ढका पूरा शहर, सुबह-सुबह धुंध ने बढ़ाई ठंड !!",
       "category": "कानपुर",
@@ -8,9 +34,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DggzQGAyD86.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DggzQGAyD86/",
       "date": "2026-12-04",
-      "hero": true,
-      "views": 439,
-      "likes": 14,
+      "hero": false,
+      "views": 1641,
+      "likes": 33,
       "video": true
     },
     {
@@ -22,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgfdUtTSKiD/",
       "date": "2026-12-03",
       "hero": false,
-      "views": 6126,
-      "likes": 110,
+      "views": 7318,
+      "likes": 128,
       "video": true
     },
     {
@@ -35,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgfWmSXqyJU/",
       "date": "2026-12-03",
       "hero": false,
-      "views": 3609,
-      "likes": 74,
+      "views": 4209,
+      "likes": 86,
       "video": true
     },
     {
@@ -48,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgfHeXnyadT/",
       "date": "2026-12-03",
       "hero": false,
-      "views": 2833,
-      "likes": 62,
+      "views": 3266,
+      "likes": 79,
       "video": true
     },
     {
@@ -61,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dge-kR7yZ74/",
       "date": "2026-12-03",
       "hero": false,
-      "views": 105000,
-      "likes": 3493,
+      "views": 186000,
+      "likes": 5800,
       "video": true
     },
     {
@@ -74,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dges4KEKwxf/",
       "date": "2026-12-03",
       "hero": false,
-      "views": 17411,
-      "likes": 494,
+      "views": 38765,
+      "likes": 542,
       "video": false
     },
     {
@@ -87,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgemBXhqVoG/",
       "date": "2026-12-03",
       "hero": false,
-      "views": 8985,
-      "likes": 229,
+      "views": 9594,
+      "likes": 248,
       "video": true
     },
     {
@@ -100,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgeklG6RCx7/",
       "date": "2026-12-03",
       "hero": false,
-      "views": 12500,
-      "likes": 186,
+      "views": 13500,
+      "likes": 196,
       "video": true
     },
     {
@@ -113,7 +139,7 @@
       "sourceUrl": "https://www.instagram.com/p/DgdMuF8kmc7/",
       "date": "2026-12-02",
       "hero": false,
-      "views": 1962,
+      "views": 2631,
       "likes": 13,
       "video": false
     },
@@ -126,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgdJKqYI1Zs/",
       "date": "2026-12-02",
       "hero": false,
-      "views": 3717,
-      "likes": 96,
+      "views": 4858,
+      "likes": 156,
       "video": false
     },
     {
@@ -139,8 +165,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgcupjSKi67/",
       "date": "2026-12-02",
       "hero": false,
-      "views": 43500,
-      "likes": 1639,
+      "views": 46500,
+      "likes": 1800,
       "video": true
     },
     {
