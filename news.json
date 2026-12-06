@@ -1,6 +1,32 @@
 {
   "stories": [
     {
+      "id": "train-khana-yatri-sachchai-20261206",
+      "headline": "ट्रेन में खाना खरीदने से पहले ये जरूर देख लीजिए, यात्री ने दिखाई पूरी सच्चाई!",
+      "category": "कानपुर",
+      "body": "रेलवे में सफर करने वाले यात्रियों के खाने-पीने को लेकर एक बार फिर सवाल उठ रहे हैं। एक यात्री ने पैक्ड खाने की कीमत, मात्रा और एक्सपायरी डेट पर नाराजगी जाहिर की है।\n\nयात्री के मुताबिक, ₹135 में राजमा-चावल का छोटा सा पैक मिला, जबकि मटर-पनीर के लिए ₹160 चुकाने पड़े। उनका कहना है कि खाने की पैकिंग पर एक्सपायरी की अवधि एक साल तक बताई गई है। ऐसे में सवाल उठता है कि यात्रियों को इतनी कीमत में कितनी मात्रा और किस गुणवत्ता का खाना मिल रहा है?\n\nरेलवे को यह सुनिश्चित करना चाहिए कि यात्रियों को उचित कीमत पर गुणवत्तापूर्ण भोजन मिले। आखिर सफर के दौरान यात्रियों के पास विकल्प सीमित होते हैं, तो क्या इस मजबूरी का फायदा उठाया जा रहा है?",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgnEvzkS8a-.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgnEvzkS8a-/",
+      "date": "2026-12-06",
+      "hero": true,
+      "views": 6208,
+      "likes": 188,
+      "video": true
+    },
+    {
+      "id": "kanpur-delhi-hadsa-airforce-dampati-20261206",
+      "headline": "कानपुर-दिल्ली सफर के दौरान दर्दनाक हादसा, एयरफोर्स अधिकारी और पत्नी घायल",
+      "category": "हादसा",
+      "body": "कानपुर से दिल्ली जा रहे जायसवाल दंपती की कार के साथ हाईवे पर भीषण हादसा हो गया। मिली जानकारी के मुताबिक, कार चला रहे पति को ड्राइविंग के दौरान झपकी आ गई, जिसके चलते कार अचानक सड़क की दूसरी लेन में चली गई और सामने से आ रहे वाहन से टकरा गई।\n\nबताया जा रहा है कि पति एयरफोर्स में तैनात हैं। हादसे में घायल दंपती को अस्पताल में भर्ती कराया गया है, जहां उनका इलाज चल रहा है।\n\nलंबी दूरी की यात्रा के दौरान नींद और थकान को नजरअंदाज करना कितना खतरनाक हो सकता है, यह घटना एक बार फिर याद दिलाती है। सुरक्षित रहें, सतर्क रहें।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgm96N1SqQn.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dgm96N1SqQn/",
+      "date": "2026-12-06",
+      "hero": false,
+      "views": 5531,
+      "likes": 63,
+      "video": true
+    },
+    {
       "id": "neelima-katiyar-kalyanpur-didi-20261206",
       "headline": "मंत्री भी बनीं, फिर पद भी गया: कल्याणपुर की दीदी जी की पूरी कहानी",
       "category": "राजनीति",
@@ -8,9 +34,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgmr8siyDmr.jpg",
       "sourceUrl": "https://www.instagram.com/reel/Dgmr8siyDmr/",
       "date": "2026-12-06",
-      "hero": true,
-      "views": 418,
-      "likes": 14,
+      "hero": false,
+      "views": 17700,
+      "likes": 668,
       "video": true
     },
     {
@@ -22,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgmD9DoyFgR/",
       "date": "2026-12-06",
       "hero": false,
-      "views": 1602,
-      "likes": 39,
+      "views": 2157,
+      "likes": 45,
       "video": true
     },
     {
@@ -35,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dgk8Ql9y1Hb/",
       "date": "2026-12-06",
       "hero": false,
-      "views": 3169,
-      "likes": 25,
+      "views": 3775,
+      "likes": 30,
       "video": true
     },
     {
@@ -48,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dgk24cYqlJ9/",
       "date": "2026-12-06",
       "hero": false,
-      "views": 9667,
-      "likes": 115,
+      "views": 10500,
+      "likes": 128,
       "video": true
     },
     {
@@ -61,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgjxYOzKc5A/",
       "date": "2026-12-05",
       "hero": false,
-      "views": 1595,
-      "likes": 12,
+      "views": 1694,
+      "likes": 13,
       "video": true
     },
     {
@@ -100,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgksMlmSDsE/",
       "date": "2026-12-05",
       "hero": false,
-      "views": 2553,
-      "likes": 81,
+      "views": 2827,
+      "likes": 89,
       "video": true
     },
     {
@@ -114,7 +140,7 @@
       "date": "2026-12-05",
       "hero": false,
       "views": 0,
-      "likes": 940,
+      "likes": 989,
       "video": false
     },
     {
@@ -139,8 +165,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgkYz9BS_Py/",
       "date": "2026-12-05",
       "hero": false,
-      "views": 5379,
-      "likes": 95,
+      "views": 5882,
+      "likes": 103,
       "video": true
     },
     {
@@ -152,8 +178,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgkUSgSyvs6/",
       "date": "2026-12-05",
       "hero": false,
-      "views": 30000,
-      "likes": 1142,
+      "views": 33700,
+      "likes": 1255,
       "video": true
     },
     {
@@ -165,8 +191,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgkLFTLRwUP/",
       "date": "2026-12-05",
       "hero": false,
-      "views": 12100,
-      "likes": 270,
+      "views": 12600,
+      "likes": 281,
       "video": true
     },
     {
@@ -2081,6 +2107,6 @@
       "video": true
     }
   ],
-  "igFollowers": 53652,
+  "igFollowers": 53718,
   "fbFollowers": 28599
 }
