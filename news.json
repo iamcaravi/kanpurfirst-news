@@ -9,8 +9,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgrB1xLy5jv/",
       "date": "2026-12-08",
       "hero": true,
-      "views": 1366,
-      "likes": 27,
+      "views": 3927,
+      "likes": 58,
       "video": true
     },
     {
@@ -22,8 +22,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dgp2Ie6yMzC/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 2185,
-      "likes": 103,
+      "views": 2709,
+      "likes": 118,
       "video": true
     },
     {
@@ -35,9 +35,22 @@
       "sourceUrl": "https://www.instagram.com/p/DgpslU-P3ZY/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 6299,
-      "likes": 76,
+      "views": 11707,
+      "likes": 155,
       "video": false
+    },
+    {
+      "id": "akhilesh-yadav-ayodhya-darshan-20261207",
+      "headline": "प्रभु श्री राम के दर्शन करने अयोध्या पहुंचे अखिलेश यादव",
+      "category": "राजनीति",
+      "body": "प्रभु श्री राम के दर्शन करने अयोध्या पहुंचे अखिलेश यादव",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgpqaRCSl-X.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgpqaRCSl-X/",
+      "date": "2026-12-07",
+      "hero": false,
+      "views": 1298,
+      "likes": 20,
+      "video": true
     },
     {
       "id": "chauri-chaura-tte-vivad-20261207",
@@ -48,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgpepKOyyUm/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 9685,
-      "likes": 229,
+      "views": 10900,
+      "likes": 250,
       "video": true
     },
     {
@@ -61,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgpbvdgKq4M/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 9981,
-      "likes": 128,
+      "views": 12700,
+      "likes": 171,
       "video": true
     },
     {
@@ -74,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dgpbs7DB-xE/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 9856,
-      "likes": 77,
+      "views": 13164,
+      "likes": 89,
       "video": false
     },
     {
@@ -87,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgpKx9TvFXK/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 7093,
-      "likes": 54,
+      "views": 12468,
+      "likes": 73,
       "video": false
     },
     {
@@ -100,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dgo5OiSBkf-/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 2491,
-      "likes": 32,
+      "views": 2733,
+      "likes": 35,
       "video": false
     },
     {
@@ -113,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgooI5SPnZO/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 17527,
-      "likes": 69,
+      "views": 23322,
+      "likes": 79,
       "video": false
     },
     {
@@ -126,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgofyNRSnTb",
       "date": "2026-12-07",
       "hero": false,
-      "views": 3247,
-      "likes": 50,
+      "views": 3397,
+      "likes": 52,
       "video": true
     },
     {
@@ -2276,6 +2289,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54112,
+  "igFollowers": 54143,
   "fbFollowers": 29226
 }
