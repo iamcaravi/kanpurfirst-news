@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "naubasta-khadya-vibhag-chhapa-20261208",
+      "headline": "चना, पोहा और मूंगफली तक में गड़बड़ी? कानपुर में लाखों का माल सीज!",
+      "category": "कानपुर",
+      "body": "कानपुर के नौबस्ता इलाके में खाद्य विभाग ने मिलावट और एक्सपायरी सामान के खिलाफ बड़ी कार्रवाई की है। वहां एक दुकान पर फूटा चना, पोहा और मूंगफली तक में गड़बड़ी मिली। टीम ने ‘पुष्पा फूड्स’ पर छापा मारकर भारी मात्रा में माल सीज कर दिया।\n\nकार्रवाई के दौरान 31,108 किलो फूटा चना, 3,600 किलो पोहा और 700 किलो मूंगफली जब्त की गई। भारी मात्रा में एक्सपायर सामान भी मिला। मौके पर ही नष्ट कराया गया।\n\nखाद्य सुरक्षा विभाग का कहना है कि मिलावटखोरों पर आगे भी सख्त कार्रवाई जारी रहेगी।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgrB1xLy5jv.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgrB1xLy5jv/",
+      "date": "2026-12-08",
+      "hero": true,
+      "views": 1366,
+      "likes": 27,
+      "video": true
+    },
+    {
       "id": "yogi-maa-bhavuk-20261207",
       "headline": "\"मैं एक योगी हूं, लेकिन अपनी मां को कभी नहीं भूल सकता\"... माँ को याद कर भावुक हुई योगी आदित्यनाथ",
       "category": "राजनीति",
@@ -8,9 +21,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgp2Ie6yMzC.jpg",
       "sourceUrl": "https://www.instagram.com/p/Dgp2Ie6yMzC/",
       "date": "2026-12-07",
-      "hero": true,
-      "views": 366,
-      "likes": 13,
+      "hero": false,
+      "views": 2185,
+      "likes": 103,
       "video": true
     },
     {
@@ -22,8 +35,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgpslU-P3ZY/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 1429,
-      "likes": 18,
+      "views": 6299,
+      "likes": 76,
       "video": false
     },
     {
@@ -35,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgpepKOyyUm/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 6845,
-      "likes": 180,
+      "views": 9685,
+      "likes": 229,
       "video": true
     },
     {
@@ -48,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgpbvdgKq4M/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 3240,
-      "likes": 69,
+      "views": 9981,
+      "likes": 128,
       "video": true
     },
     {
@@ -61,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dgpbs7DB-xE/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 4537,
-      "likes": 45,
+      "views": 9856,
+      "likes": 77,
       "video": false
     },
     {
@@ -74,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgpKx9TvFXK/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 3954,
-      "likes": 40,
+      "views": 7093,
+      "likes": 54,
       "video": false
     },
     {
@@ -87,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dgo5OiSBkf-/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 2076,
-      "likes": 29,
+      "views": 2491,
+      "likes": 32,
       "video": false
     },
     {
@@ -100,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/p/DgooI5SPnZO/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 11969,
-      "likes": 46,
+      "views": 17527,
+      "likes": 69,
       "video": false
     },
     {
@@ -113,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgofyNRSnTb",
       "date": "2026-12-07",
       "hero": false,
-      "views": 2757,
-      "likes": 39,
+      "views": 3247,
+      "likes": 50,
       "video": true
     },
     {
@@ -126,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dgod4jty2L4",
       "date": "2026-12-07",
       "hero": false,
-      "views": 52535,
-      "likes": 3703,
+      "views": 72000,
+      "likes": 4787,
       "video": true
     },
     {
@@ -2263,6 +2276,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54038,
+  "igFollowers": 54112,
   "fbFollowers": 29226
 }
