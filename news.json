@@ -1,6 +1,32 @@
 {
   "stories": [
     {
+      "id": "surendra-maithani-govind-nagar-20261208",
+      "headline": "जिलाध्यक्ष से विधायक तक: गोविंद नगर के भैया जी की कहानी, जिन्होंने दो बार जीत दर्ज की",
+      "category": "राजनीति",
+      "body": "जिलाध्यक्ष से विधायक तक: गोविंद नगर के भैया जी की कहानी, जिन्होंने दो बार जीत दर्ज की @surendramaithani",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgsa4HnSCGW.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dgsa4HnSCGW/",
+      "date": "2026-12-08",
+      "hero": true,
+      "views": 0,
+      "likes": 7,
+      "video": true
+    },
+    {
+      "id": "ayodhya-akhilesh-dimple-20261208",
+      "headline": "अयोध्या में अखिलेश यादव का भक्तिमय अंदाज चर्चा में, डिंपल यादव भी रहीं साथ !!",
+      "category": "राजनीति",
+      "body": "अयोध्या में अखिलेश यादव का भक्तिमय अंदाज चर्चा में, डिंपल यादव भी रहीं साथ !!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgsa6mRyVq_.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dgsa6mRyVq_/",
+      "date": "2026-12-08",
+      "hero": false,
+      "views": 0,
+      "likes": 7,
+      "video": true
+    },
+    {
       "id": "naubasta-khadya-vibhag-chhapa-20261208",
       "headline": "चना, पोहा और मूंगफली तक में गड़बड़ी? कानपुर में लाखों का माल सीज!",
       "category": "कानपुर",
@@ -8,7 +34,7 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgrB1xLy5jv.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DgrB1xLy5jv/",
       "date": "2026-12-08",
-      "hero": true,
+      "hero": false,
       "views": 3927,
       "likes": 58,
       "video": true
@@ -2289,6 +2315,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54143,
+  "igFollowers": 54176,
   "fbFollowers": 29226
 }
