@@ -1,6 +1,45 @@
 {
   "stories": [
     {
+      "id": "mohit-raj-ayodhya-safai-20261209",
+      "headline": "07 लाख का फोन चलाते हैं, कोई आपत्ति? अयोध्या बवाल के आरोपों पर मोहित राज की सफाई",
+      "category": "राजनीति",
+      "body": "कट्टर हिंदू', 'अखंड सनातनी', 'भगवाधारी' और 'धर्मरक्षक' जैसे दावों के साथ चर्चा में रहने वाले मोहित राज का एक इंटरव्यू सामने आया है। इसमें उन्होंने अयोध्या में हुए बवाल और पत्थरबाजी को लेकर खुद पर लगे आरोपों को बेबुनियाद बताया है। अखिलेश यादव के अयोध्या दौरे का विरोध करने के सवाल पर मोहित राज ने इसे विचारधारा की लड़ाई बताया। साथ ही उन्होंने साफ कहा कि धर्म और राष्ट्र के मुद्दे पर उनका अभियान जारी रहेगा और अब वे 'धर्म रक्षा 2.0' की तैयारी कर रहे हैं। इंटरव्यू में मोहित राज ने अपनी सफाई और आगे की रणनीति पर खुलकर बात की।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgu-fzwqUVs.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dgu-fzwqUVs/",
+      "date": "2026-12-09",
+      "hero": true,
+      "views": 712,
+      "likes": 33,
+      "video": true
+    },
+    {
+      "id": "bilhaur-didi-rachna-singh-gautam-20261209",
+      "headline": "पच्चीस साल की उम्र में अस्सी हज़ार वोट लेकर भी हारीं! कहानी बिल्हौर की दीदी जी की!!",
+      "category": "राजनीति",
+      "body": "पच्चीस साल की उम्र में अस्सी हज़ार वोट लेकर भी हारीं! कहानी बिल्हौर की दीदी जी की!! @rachna.singhgautam",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgunE5Ry-No.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgunE5Ry-No/",
+      "date": "2026-12-09",
+      "hero": false,
+      "views": 11100,
+      "likes": 511,
+      "video": true
+    },
+    {
+      "id": "kalyanpur-bolero-dukan-takkar-20261209",
+      "headline": "CCTV में कैद हुआ खौफनाक मंजर, बोलेरो की टक्कर से दुकान में मची अफरा-तफरी!",
+      "category": "हादसा",
+      "body": "कानपुर के कल्याणपुर में तेज रफ्तार बोलेरो का कहर देखने को मिला! बेकाबू गाड़ी सड़क किनारे एक दुकान में जा घुसी। टक्कर इतनी जोरदार थी कि दुकान में मौजूद लोगों में अफरा-तफरी मच गई। गनीमत रही कि कई लोग बाल-बाल बच गए और बड़ा हादसा टल गया। पूरी घटना दुकान में लगे CCTV कैमरे में कैद हो गई, जिसका वीडियो अब सोशल मीडिया पर वायरल है।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgugDwgSv5g.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgugDwgSv5g/",
+      "date": "2026-12-09",
+      "hero": false,
+      "views": 8455,
+      "likes": 99,
+      "video": true
+    },
+    {
       "id": "kanpur-police-pitai-video-20261208",
       "headline": "कानपुर पुलिस का ये कैसा रौब? दो युवकों को पीटा, कैमरे के सामने दी भद्दी-भद्दी गालियां!",
       "category": "क्राइम",
@@ -8,9 +47,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgt-Lw8q0h_.jpg",
       "sourceUrl": "https://www.instagram.com/reel/Dgt-Lw8q0h_/",
       "date": "2026-12-08",
-      "hero": true,
-      "views": 0,
-      "likes": 237,
+      "hero": false,
+      "views": 8084,
+      "likes": 340,
       "video": true
     },
     {
@@ -22,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dgt6F-YqO0r/",
       "date": "2026-12-08",
       "hero": false,
-      "views": 0,
-      "likes": 202,
+      "views": 5941,
+      "likes": 265,
       "video": true
     },
     {
@@ -35,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dgtzy2QyxTq/",
       "date": "2026-12-08",
       "hero": false,
-      "views": 0,
-      "likes": 25,
+      "views": 838,
+      "likes": 33,
       "video": true
     },
     {
@@ -48,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgtfgO5y_C0/",
       "date": "2026-12-08",
       "hero": false,
-      "views": 0,
-      "likes": 35,
+      "views": 1423,
+      "likes": 44,
       "video": true
     },
     {
@@ -62,7 +101,7 @@
       "date": "2026-12-08",
       "hero": false,
       "views": 16700,
-      "likes": 669,
+      "likes": 1664,
       "video": true
     },
     {
@@ -74,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dgsa6mRyVq_/",
       "date": "2026-12-08",
       "hero": false,
-      "views": 3847,
-      "likes": 97,
+      "views": 49600,
+      "likes": 130,
       "video": true
     },
     {
@@ -87,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgrB1xLy5jv/",
       "date": "2026-12-08",
       "hero": false,
-      "views": 5378,
-      "likes": 87,
+      "views": 5890,
+      "likes": 92,
       "video": true
     },
     {
@@ -100,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dgp2Ie6yMzC/",
       "date": "2026-12-07",
       "hero": false,
-      "views": 3271,
-      "likes": 132,
+      "views": 3532,
+      "likes": 142,
       "video": true
     },
     {
@@ -2367,6 +2406,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54267,
+  "igFollowers": 54299,
   "fbFollowers": 29785
 }
