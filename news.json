@@ -1,6 +1,58 @@
 {
   "stories": [
     {
+      "id": "kanpur-police-pitai-video-20261208",
+      "headline": "कानपुर पुलिस का ये कैसा रौब? दो युवकों को पीटा, कैमरे के सामने दी भद्दी-भद्दी गालियां!",
+      "category": "क्राइम",
+      "body": "कानपुर में पुलिस की कार्यशैली पर सवाल खड़े करने वाला बीते वर्ष का एक वीडियो एक बार फिर सोशल मीडिया पर वायरल हो रहा है। वीडियो में दो युवकों के साथ पुलिसकर्मी मारपीट करते और अभद्र भाषा का इस्तेमाल करते नजर आ रहे हैं। बताया जा रहा है कि मामला छोटी-सी बात से जुड़ा था।\n\nअगर युवकों से कोई गलती हुई थी, तो कानून के मुताबिक कार्रवाई होनी चाहिए थी, लेकिन क्या मारपीट और खुलेआम गाली-गलौज उचित है? आखिर कानून के रखवालों से ही कानून और मर्यादा के पालन की उम्मीद की जाती है।\n\nकानपुर पुलिस से इस पुराने वीडियो का संज्ञान लेकर स्थिति स्पष्ट करने और मामले की जांच कराने की मांग है।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgt-Lw8q0h_.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dgt-Lw8q0h_/",
+      "date": "2026-12-08",
+      "hero": true,
+      "views": 0,
+      "likes": 237,
+      "video": true
+    },
+    {
+      "id": "ek-haath-ladki-jazba-20261208",
+      "headline": "दाहिना हाथ नहीं, फिर भी चेहरे पर मुस्कान... इस लड़की का जज्बा सलाम के काबिल!",
+      "category": "कानपुर",
+      "body": "शादी समारोह में मेहमानों का स्वागत कर रही इस लड़की का दाहिना हाथ नहीं है, लेकिन उसके हौसले में कोई कमी नहीं। वह पूरे आत्मविश्वास और मुस्कान के साथ मेहमानों को वेलकम ड्रिंक परोस रही है।\nयह तस्वीर याद दिलाती है कि जिंदगी में चुनौतियां कितनी भी बड़ी क्यों न हों, अगर इंसान के अंदर कुछ कर गुजरने का जज्बा हो, तो मुश्किलें भी उसका रास्ता नहीं रोक सकतीं। ❤️",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgt6F-YqO0r.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dgt6F-YqO0r/",
+      "date": "2026-12-08",
+      "hero": false,
+      "views": 0,
+      "likes": 202,
+      "video": true
+    },
+    {
+      "id": "premanand-maharaj-dil-ki-baat-20261208",
+      "headline": "प्रेमानंद महाराज ने अपने भक्तों से कही दिल की बात",
+      "category": "कानपुर",
+      "body": "प्रेमानंद महाराज ने अपने भक्तों से कही दिल की बात",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgtzy2QyxTq.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dgtzy2QyxTq/",
+      "date": "2026-12-08",
+      "hero": false,
+      "views": 0,
+      "likes": 25,
+      "video": true
+    },
+    {
+      "id": "akhilesh-dimple-ram-mandir-darshan-20261208",
+      "headline": "राम मंदिर में अखिलेश यादव और डिंपल यादव ने हाथ जोड़कर किए दर्शन",
+      "category": "राजनीति",
+      "body": "राम मंदिर में अखिलेश यादव और डिंपल यादव ने हाथ जोड़कर किए दर्शन",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgtfgO5y_C0.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgtfgO5y_C0/",
+      "date": "2026-12-08",
+      "hero": false,
+      "views": 0,
+      "likes": 35,
+      "video": true
+    },
+    {
       "id": "surendra-maithani-govind-nagar-20261208",
       "headline": "जिलाध्यक्ष से विधायक तक: गोविंद नगर के भैया जी की कहानी, जिन्होंने दो बार जीत दर्ज की",
       "category": "राजनीति",
@@ -8,7 +60,7 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgsa4HnSCGW.jpg",
       "sourceUrl": "https://www.instagram.com/reel/Dgsa4HnSCGW/",
       "date": "2026-12-08",
-      "hero": true,
+      "hero": false,
       "views": 16700,
       "likes": 669,
       "video": true
@@ -2315,6 +2367,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54230,
+  "igFollowers": 54267,
   "fbFollowers": 29785
 }
