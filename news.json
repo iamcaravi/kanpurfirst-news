@@ -1,6 +1,58 @@
 {
   "stories": [
     {
+      "id": "jewellery-shop-chori-muh-me-gahne-20261210",
+      "headline": "चोरी का ऐसा तरीका शायद ही देखा होगा! मुंह में सोने के गहने डालती दिखी महिला",
+      "category": "क्राइम",
+      "body": "कानपुर की एक जूलरी शॉप में चोरी का ऐसा कथित तरीका सामने आया है, जिसे देखकर दुकानदार भी हैरान रह जाएंगे! खरीदारी के बहाने गहने देखने पहुंची एक महिला ने कथित तौर पर सोने के गहने मुंह में छिपा लिए। दुकानदार जैसे ही गहनों का कटोरा शोकेस में रखने के लिए मुड़ा, महिला ने मौका देखकर अपनी कथित करतूत को अंजाम दे दिया। लेकिन मैडम शायद भूल गईं कि दुकान में CCTV कैमरे भी लगे हैं! पूरी घटना कैमरे में कैद हो गई और अब वीडियो सोशल मीडिया पर चर्चा में है। अब सवाल है—ऐसी चालाकी आखिर कितनी देर छिप सकती है?",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgxBoKelHfN.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgxBoKelHfN/",
+      "date": "2026-12-10",
+      "hero": true,
+      "views": 629,
+      "likes": 5,
+      "video": true
+    },
+    {
+      "id": "kanpur-mausam-karvat-thand-barish-20261210",
+      "headline": "कानपुर में मौसम लेने वाला है करवट! ठंडी हवाओं के बाद 11-12 दिसंबर को बारिश के आसार",
+      "category": "कानपुर",
+      "body": "🌨️ कानपुर में ठंड का डबल अटैक! कानपुर में ठंड ने अब अपना असली रंग दिखाना शुरू कर दिया है। दो दिन में ही पारा 4.1°C नीचे लुढ़क गया और गुरुवार सुबह ठंडी हवाओं ने लोगों को अच्छी-खासी गलन का एहसास करा दिया। हालांकि, सूरज देवता ने सुबह ही दर्शन दे दिए, लेकिन धूप देखकर सर्दी को हल्के में लेने की गलती मत कीजिएगा! मौसम विभाग के मुताबिक, अगले 24 से 48 घंटे में रात का तापमान और गिर सकता है। वहीं 11 और 12 दिसंबर को बारिश के आसार भी हैं। यानी कानपुर की सर्दी अभी और इम्तिहान लेने वाली है! 🥶 आपके इलाके में ठंड कितनी बढ़ गई है? सुबह रजाई छोड़ना मुश्किल हो रहा है?",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dgw9ZPtBoqs.jpg",
+      "sourceUrl": "https://www.instagram.com/p/Dgw9ZPtBoqs/",
+      "date": "2026-12-10",
+      "hero": false,
+      "views": 10,
+      "likes": 8,
+      "video": false
+    },
+    {
+      "id": "kanpur-e-rickshaw-manufacturing-20261210",
+      "headline": "कानपुर बना ई-रिक्शा मैन्युफैक्चरिंग का नया ठिकाना, चीन के व्यापारियों की बढ़ी दिलचस्पी!",
+      "category": "व्यापार",
+      "body": "Vc : @investinkanpur on x.com",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgwYyKPqexG.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DgwYyKPqexG/",
+      "date": "2026-12-10",
+      "hero": false,
+      "views": 3122,
+      "likes": 93,
+      "video": true
+    },
+    {
+      "id": "amitabh-bajpai-thana-dharna-fir-20261204",
+      "headline": "भाजपा की लहर में जीते, फिर थाने में धरना और FIR: कानपुर के भैया जी अमिताभ बाजपेई",
+      "category": "राजनीति",
+      "body": "भाजपा की लहर में जीते, फिर थाने में धरना और FIR: कानपुर के भैया जी अमिताभ बाजपेई @bajpaiamitabh",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DghtyJoqBjP.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DghtyJoqBjP/",
+      "date": "2026-12-04",
+      "hero": false,
+      "views": 0,
+      "likes": 4441,
+      "video": true
+    },
+    {
       "id": "kumbhkaran-neend-ajeeb-bimari-20261209",
       "headline": "दिन में कुंभकरण की नींद, उठते ही लगती है तेज भूख! कानपुर में 5 लोगों को हुई अजीब बीमारी",
       "category": "कानपुर",
@@ -8,9 +60,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgvI5rMK52v.jpg",
       "sourceUrl": "https://www.instagram.com/p/DgvI5rMK52v/",
       "date": "2026-12-09",
-      "hero": true,
-      "views": 0,
-      "likes": 55,
+      "hero": false,
+      "views": 26521,
+      "likes": 107,
       "video": false
     },
     {
@@ -35,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dgu-fzwqUVs/",
       "date": "2026-12-09",
       "hero": false,
-      "views": 712,
-      "likes": 33,
+      "views": 22261,
+      "likes": 349,
       "video": true
     },
     {
@@ -48,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgunE5Ry-No/",
       "date": "2026-12-09",
       "hero": false,
-      "views": 11100,
-      "likes": 511,
+      "views": 46756,
+      "likes": 2239,
       "video": true
     },
     {
@@ -61,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgugDwgSv5g/",
       "date": "2026-12-09",
       "hero": false,
-      "views": 8455,
-      "likes": 99,
+      "views": 13176,
+      "likes": 129,
       "video": true
     },
     {
@@ -74,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dgt-Lw8q0h_/",
       "date": "2026-12-08",
       "hero": false,
-      "views": 8084,
-      "likes": 340,
+      "views": 10199,
+      "likes": 421,
       "video": true
     },
     {
@@ -296,7 +348,7 @@
       "date": "2026-12-07",
       "hero": false,
       "views": 92800,
-      "likes": 6304,
+      "likes": 8088,
       "video": true
     },
     {
@@ -361,7 +413,7 @@
       "date": "2026-12-06",
       "hero": false,
       "views": 39200,
-      "likes": 1548,
+      "likes": 2317,
       "video": true
     },
     {
@@ -504,7 +556,7 @@
       "date": "2026-12-05",
       "hero": false,
       "views": 33700,
-      "likes": 1255,
+      "likes": 1606,
       "video": true
     },
     {
@@ -764,7 +816,7 @@
       "date": "2026-12-02",
       "hero": false,
       "views": 46500,
-      "likes": 1800,
+      "likes": 3615,
       "video": true
     },
     {
@@ -1128,7 +1180,7 @@
       "date": "2026-11-30",
       "hero": false,
       "views": 24300,
-      "likes": 1093,
+      "likes": 3111,
       "video": true
     },
     {
@@ -1440,7 +1492,7 @@
       "date": "2026-11-27",
       "hero": false,
       "views": 11200,
-      "likes": 556,
+      "likes": 964,
       "video": true
     },
     {
@@ -1635,7 +1687,7 @@
       "date": "2026-11-25",
       "hero": false,
       "views": 16200,
-      "likes": 959,
+      "likes": 1272,
       "video": true
     },
     {
@@ -2432,6 +2484,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54363,
-  "fbFollowers": 29785
+  "igFollowers": 54408,
+  "fbFollowers": 30251
 }
