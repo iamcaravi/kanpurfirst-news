@@ -1,6 +1,45 @@
 {
   "stories": [
     {
+      "id": "kanpur-siyasi-takrav-bhajyumo-congress-20261212",
+      "headline": "कानपुर में सियासी टकराव! भाजयुमो और कांग्रेस कार्यकर्ताओं में जमकर मारपीट",
+      "category": "राजनीति",
+      "body": "कानपुर के मेस्टन रोड स्थित तिलक हॉल के बाहर पुतला दहन के दौरान भाजयुमो और कांग्रेस कार्यकर्ताओं के बीच भिड़ंत हो गई। देखते ही देखते विवाद बढ़ा और दोनों पक्षों के बीच जमकर मारपीट और हंगामा हुआ। प्रदर्शन के दौरान सड़क पर सियासी तनाव का माहौल बन गया। कानपुर मेस्टन रोड, तिलक हॉल, भाजयुमो कांग्रेस भिड़ंत, कानपुर राजनीतिक विवाद, पुतला दहन, कार्यकर्ताओं में मारपीट, Kanpur News",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg2jxDWKt-X.jpg",
+      "sourceUrl": "https://www.instagram.com/p/Dg2jxDWKt-X/",
+      "date": "2026-12-12",
+      "hero": true,
+      "views": 7901,
+      "likes": 133,
+      "video": true
+    },
+    {
+      "id": "iit-kanpur-drone-parikshan-kendra-20261212",
+      "headline": "IIT कानपुर में बनेगा देश का पहला सैन्य-स्तरीय ड्रोन परीक्षण केंद्र!",
+      "category": "कानपुर",
+      "body": "कानपुर की रक्षा और एयरोस्पेस तकनीक के लिए एक बड़ी उपलब्धि। IIT कानपुर में देश का पहला सैन्य-स्तरीय ड्रोन परीक्षण केंद्र स्थापित किए जाने की दिशा में कदम बढ़ रहा है। इससे स्वदेशी ड्रोन और यूएवी सिस्टम के परीक्षण व विकास को नई रफ़्तार मिलने की उम्मीद है। कानपुर और आसपास की हर बड़ी अपडेट के लिए जुड़े रहें Kanpur First के साथ। @iitkanpur @defence @dmkanpur @kanpurpolice",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg2ZLhcqcB7.jpg",
+      "sourceUrl": "https://www.instagram.com/p/Dg2ZLhcqcB7/",
+      "date": "2026-12-12",
+      "hero": false,
+      "views": 0,
+      "likes": 24,
+      "video": false
+    },
+    {
+      "id": "satyadev-pachauri-babuji-20261212",
+      "headline": "बाबूजी का नाम सत्यदेव पचौरी",
+      "category": "राजनीति",
+      "body": "छह दशक की राजनीति, और आज भी शहर कहता है बाबूजी! कहानी कानपुर के सत्यदेव पचौरी की!! @sdpachauri",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg2TZVxq4xi.jpg",
+      "sourceUrl": "https://www.instagram.com/p/Dg2TZVxq4xi/",
+      "date": "2026-12-12",
+      "hero": false,
+      "views": 15700,
+      "likes": 589,
+      "video": true
+    },
+    {
       "id": "cm-rally-bason-ka-diversion-20261212",
       "headline": "मुख्यमंत्री की रैली के चलते बसों का बड़ा डायवर्जन, एक लाख यात्री कैसे करेंगे सफर?",
       "category": "कानपुर",
@@ -8,9 +47,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg2Fr3oB8-2.jpg",
       "sourceUrl": "https://www.instagram.com/p/Dg2Fr3oB8-2/",
       "date": "2026-12-12",
-      "hero": true,
+      "hero": false,
       "views": 746,
-      "likes": 88,
+      "likes": 49,
       "video": false
     },
     {
@@ -23,7 +62,7 @@
       "date": "2026-12-12",
       "hero": false,
       "views": 5805,
-      "likes": 42,
+      "likes": 230,
       "video": false
     },
     {
@@ -36,7 +75,7 @@
       "date": "2026-12-12",
       "hero": false,
       "views": 3836,
-      "likes": 33,
+      "likes": 50,
       "video": false
     },
     {
@@ -48,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg1zQXzICpr/",
       "date": "2026-12-12",
       "hero": false,
-      "views": 739,
-      "likes": 16,
+      "views": 1065,
+      "likes": 19,
       "video": true
     },
     {
@@ -62,7 +101,7 @@
       "date": "2026-12-12",
       "hero": false,
       "views": 2978,
-      "likes": 115,
+      "likes": 371,
       "video": false
     },
     {
@@ -2718,6 +2757,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54525,
+  "igFollowers": 54578,
   "fbFollowers": 30251
 }
