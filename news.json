@@ -1,6 +1,58 @@
 {
   "stories": [
     {
+      "body": "कानपुर में एक युवती को अनंत अंबानी की तरफ से iPhone मिला है। वीडियो में दिख रहा है कि घर पर एक महिला उन्हें iPhone का डिब्बा दे रही हैं और युवती खुशी से भावुक हो जाती हैं।\n\nयुवती कह रही हैं कि उन्हें कभी उम्मीद नहीं थी कि उनके हाथ में ऐसा फोन आएगा। इससे पहले उन्हें नौकरी और घर भी मिला था।",
+      "category": "कानपुर",
+      "date": "2026-12-12",
+      "headline": "पहले नौकरी और घर, अब मिला iPhone... अनंत अंबानी ने फिर जीता लोगों का दिल!",
+      "hero": true,
+      "id": "iphone-anant-ambani-kanpur-20261212",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg36GJrqy0i.jpg",
+      "likes": 153,
+      "sourceUrl": "https://www.instagram.com/reel/Dg36GJrqy0i/",
+      "video": true,
+      "views": 3387
+    },
+    {
+      "body": "रात में एक शादी समारोह में सजे-धजे हाथी को स्टेज पर लाया गया। हाथी ने अपनी सूंड से वरमाला उठाकर पहले दूल्हे और फिर दुल्हन के गले में पहनाई।\n\nस्टेज पर दूल्हा-दुल्हन पारंपरिक पोशाक में खड़े थे और सामने खड़ी भीड़ फोन से वीडियो बना रही थी।",
+      "category": "कानपुर",
+      "date": "2026-12-11",
+      "headline": "अब तक इंसान कराते थे जयमाला, अब हाथियों ने भी संभाला मोर्चा!",
+      "hero": false,
+      "id": "haathi-jaymala-shaadi-20261211",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg1f7TaKJCV.jpg",
+      "likes": 362,
+      "sourceUrl": "https://www.instagram.com/reel/Dg1f7TaKJCV/",
+      "video": true,
+      "views": 14800
+    },
+    {
+      "body": "वीडियो में एक मां अपनी छोटी बेटी को गुड टच और बैड टच के बारे में सिखा रही हैं। मां पूछती हैं कि अगर कोई गलत जगह छुए तो क्या करेगी, तो बच्ची कहती है कि थप्पड़ मारेगी और मम्मा को बता देगी।",
+      "category": "कानपुर",
+      "date": "2026-12-11",
+      "headline": "हर मां अपनी बेटी को जरूर सिखाए Good Touch और Bad Touch !!",
+      "hero": false,
+      "id": "good-touch-bad-touch-beti-20261211",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg1fC-mq6F6.jpg",
+      "likes": 38,
+      "sourceUrl": "https://www.instagram.com/reel/Dg1fC-mq6F6/",
+      "video": true,
+      "views": 2005
+    },
+    {
+      "body": "कानपुर फर्स्ट की रिपोर्टर ने समाजवादी पार्टी के एक पूर्व विधायक से पूछा कि अखिलेश यादव के अयोध्या जाकर दर्शन करने पर यह नैरेटिव था कि मुसलमान नाराज हो जाएंगे, क्या ऐसा कुछ हुआ।\n\nपूर्व विधायक ने कहा कि अखिलेश यादव सनातनी हैं, मंदिर जाना और पूजा करना उनका कर्तव्य है। उन्होंने कहा कि मुसलमान का फर्ज मस्जिद जाना है और यही हिंदुस्तान की खूबी है।",
+      "category": "राजनीति",
+      "date": "2026-12-11",
+      "headline": "अखिलेश के अयोध्या दौरे पर पूर्व विधायक का करारा जवाब, सुनिए क्या कहा !!",
+      "hero": false,
+      "id": "akhilesh-ayodhya-purv-vidhayak-20261211",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg1eR2UqjQC.jpg",
+      "likes": 48,
+      "sourceUrl": "https://www.instagram.com/reel/Dg1eR2UqjQC/",
+      "video": true,
+      "views": 2110
+    },
+    {
       "id": "kanpur-siyasi-takrav-bhajyumo-congress-20261212",
       "headline": "कानपुर में सियासी टकराव! भाजयुमो और कांग्रेस कार्यकर्ताओं में जमकर मारपीट",
       "category": "राजनीति",
@@ -8,9 +60,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg2jxDWKt-X.jpg",
       "sourceUrl": "https://www.instagram.com/p/Dg2jxDWKt-X/",
       "date": "2026-12-12",
-      "hero": true,
-      "views": 7901,
-      "likes": 133,
+      "hero": false,
+      "views": 23800,
+      "likes": 212,
       "video": true
     },
     {
@@ -22,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg2ZLhcqcB7/",
       "date": "2026-12-12",
       "hero": false,
-      "views": 0,
-      "likes": 24,
+      "views": 2202,
+      "likes": 30,
       "video": false
     },
     {
@@ -35,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg2TZVxq4xi/",
       "date": "2026-12-12",
       "hero": false,
-      "views": 15700,
-      "likes": 589,
+      "views": 44300,
+      "likes": 903,
       "video": true
     },
     {
@@ -48,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg2Fr3oB8-2/",
       "date": "2026-12-12",
       "hero": false,
-      "views": 746,
-      "likes": 49,
+      "views": 3116,
+      "likes": 53,
       "video": false
     },
     {
@@ -61,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg1-JTwhyUK/",
       "date": "2026-12-12",
       "hero": false,
-      "views": 5805,
-      "likes": 230,
+      "views": 37815,
+      "likes": 359,
       "video": false
     },
     {
@@ -74,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg12NGVh0uI/",
       "date": "2026-12-12",
       "hero": false,
-      "views": 3836,
-      "likes": 50,
+      "views": 8760,
+      "likes": 35,
       "video": false
     },
     {
@@ -87,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg1zQXzICpr/",
       "date": "2026-12-12",
       "hero": false,
-      "views": 1065,
-      "likes": 19,
+      "views": 1360,
+      "likes": 20,
       "video": true
     },
     {
@@ -100,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg1tyWShY9e/",
       "date": "2026-12-12",
       "hero": false,
-      "views": 2978,
-      "likes": 371,
+      "views": 4895,
+      "likes": 77,
       "video": false
     },
     {
@@ -113,8 +165,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg1mJXbhlbd/",
       "date": "2026-12-12",
       "hero": false,
-      "views": 3128,
-      "likes": 144,
+      "views": 6789,
+      "likes": 335,
       "video": false
     },
     {
@@ -127,7 +179,7 @@
       "date": "2026-12-11",
       "hero": false,
       "views": 5700,
-      "likes": 102,
+      "likes": 95,
       "video": true
     },
     {
@@ -139,8 +191,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DgznzoWq_fG/",
       "date": "2026-12-11",
       "hero": false,
-      "views": 789,
-      "likes": 50,
+      "views": 3149,
+      "likes": 59,
       "video": true
     },
     {
@@ -151,7 +203,7 @@
       "hero": false,
       "id": "japan-bander-panch-alvida-20261211",
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgzfAiIqm_0.jpg",
-      "likes": 218,
+      "likes": 232,
       "sourceUrl": "https://www.instagram.com/reel/DgzfAiIqm_0/",
       "video": true,
       "views": 5091
@@ -164,7 +216,7 @@
       "hero": false,
       "id": "sajeti-pati-mobile-tower-20261211",
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgzRiVhDRxw.jpg",
-      "likes": 62,
+      "likes": 68,
       "sourceUrl": "https://www.instagram.com/reel/DgzRiVhDRxw/",
       "video": true,
       "views": 2950
@@ -177,10 +229,10 @@
       "hero": false,
       "id": "bilhaur-cylinder-blast-aag-20261211",
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DgzQ3K9AZLz.jpg",
-      "likes": 22,
+      "likes": 21,
       "sourceUrl": "https://www.instagram.com/reel/DgzQ3K9AZLz/",
       "video": true,
-      "views": 1621
+      "views": 1953
     },
     {
       "body": "कानपुर के बिठूर क्षेत्र में जिला पंचायत सदस्य राजू दिवाकर और उनके परिवार के साथ मारपीट का मामला सामने आया है। रिपोर्ट के मुताबिक, रास्ते में खड़ी स्कॉर्पियो से कार निकालने के लिए साइड मांगने पर विवाद शुरू हुआ। आरोप है कि स्कॉर्पियो सवार युवकों ने परिवार के साथ मारपीट की।\nबिठूर पुलिस ने सात आरोपियों के खिलाफ मुकदमा दर्ज किया है और दो को हिरासत में लिया है। मामले की जांच जारी है।\nस्रोत: अमर उजाला, 10 दिसंबर 2026।",
@@ -2757,6 +2809,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54578,
-  "fbFollowers": 30251
+  "igFollowers": 54664,
+  "fbFollowers": 31430
 }
