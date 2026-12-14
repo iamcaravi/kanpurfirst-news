@@ -1,6 +1,32 @@
 {
   "stories": [
     {
+      "id": "mall-manager-maut-hadsa-hatya-20261214",
+      "headline": "हादसा या हत्या? कानपुर में मॉल मैनेजर की दर्दनाक मौत, परिजनों ने उठाए सवाल",
+      "category": "हादसा",
+      "body": "कानपुर में थार से घसीटे गए मॉल मैनेजर की मौत, परिजनों ने पुलिस पर लगाए गंभीर आरोप!\n\nकानपुर के बिधनू थाना क्षेत्र में मॉल मैनेजर अमित कुमार की दर्दनाक मौत के मामले ने तूल पकड़ लिया है। परिजनों का आरोप है कि पहले अमित को थार से घसीटा गया और फिर पुलिस की लापरवाही के चलते समय पर इलाज नहीं मिल सका।\n\nमृतक के पिता का कहना है कि बेटे की हालत गंभीर होने के बावजूद उसे अस्पताल ले जाने में देरी हुई, जिससे उसकी जान चली गई। वहीं पुलिस पूरे मामले को हादसा बता रही है।\n\nअब सवाल ये है कि अमित की मौत हादसा थी या फिर लापरवाही और साजिश का नतीजा?\n\n@kanpurnagarpol @Uppolice @DMKanpur",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg7T6ZYhQcy.jpg",
+      "sourceUrl": "https://www.instagram.com/p/Dg7T6ZYhQcy/",
+      "date": "2026-12-14",
+      "hero": true,
+      "views": 0,
+      "likes": 5,
+      "video": false
+    },
+    {
+      "id": "microsoft-service-thap-indigo-kanpur-20261214",
+      "headline": "दुनिया भर में Microsoft सर्विस ठप, कानपुर में IndiGo के यात्रियों को भुगतना पड़ा खामियाजा!",
+      "category": "कानपुर",
+      "body": "दुनिया भर में Microsoft सर्विस ठप, कानपुर में IndiGo के यात्रियों को भुगतना पड़ा खामियाजा!\n\nकानपुर एयरपोर्ट पर उस वक्त हड़कंप मच गया, जब Microsoft की सर्विस ठप होने से IndiGo समेत कई एयरलाइंस की चेक-इन प्रक्रिया प्रभावित हो गई। यात्रियों को घंटों लाइन में खड़ा रहना पड़ा और कई फ्लाइट्स में देरी हुई।\n\nएयरपोर्ट पर मौजूद यात्रियों ने बताया कि सिस्टम बंद होने की वजह से बोर्डिंग पास तक नहीं मिल पा रहे थे। वहीं एयरलाइन स्टाफ मैनुअल तरीके से काम निपटाने की कोशिश करता नजर आया।\n\nआखिर तकनीकी खराबी की सजा यात्रियों को क्यों भुगतनी पड़ी?",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg7SbgdAfeu.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dg7SbgdAfeu/",
+      "date": "2026-12-14",
+      "hero": false,
+      "views": 750,
+      "likes": 10,
+      "video": true
+    },
+    {
       "id": "kanpur-dehat-kamla-pasand-firing-20261214",
       "headline": "कानपुर देहात में ₹30 की पांच कमला पसंद नहीं मिलीं तो दबंग ने कर दी फायरिंग!",
       "category": "कानपुर देहात",
@@ -8,9 +34,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg612ORqCyb.jpg",
       "sourceUrl": "https://www.instagram.com/reel/Dg612ORqCyb/",
       "date": "2026-12-14",
-      "hero": true,
-      "views": 1,
-      "likes": 7,
+      "hero": false,
+      "views": 5965,
+      "likes": 112,
       "video": true
     },
     {
@@ -22,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg60VnMq3Kv/",
       "date": "2026-12-14",
       "hero": false,
-      "views": 16,
-      "likes": 4,
+      "views": 2134,
+      "likes": 33,
       "video": true
     },
     {
@@ -35,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg5VYjhK9KT/",
       "date": "2026-12-13",
       "hero": false,
-      "views": 1597,
-      "likes": 58,
+      "views": 2127,
+      "likes": 70,
       "video": true
     },
     {
@@ -48,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg5KCPKK4iG/",
       "date": "2026-12-13",
       "hero": false,
-      "views": 2936,
-      "likes": 98,
+      "views": 3492,
+      "likes": 109,
       "video": true
     },
     {
@@ -61,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg5DuR9h69v/",
       "date": "2026-12-13",
       "hero": false,
-      "views": 1817,
-      "likes": 24,
+      "views": 2231,
+      "likes": 25,
       "video": false
     },
     {
@@ -74,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg46O3qhgR5/",
       "date": "2026-12-13",
       "hero": false,
-      "views": 6845,
-      "likes": 205,
+      "views": 7823,
+      "likes": 269,
       "video": false
     },
     {
@@ -87,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg4w4TrBzIi/",
       "date": "2026-12-13",
       "hero": false,
-      "views": 1303,
-      "likes": 17,
+      "views": 1491,
+      "likes": 20,
       "video": false
     },
     {
@@ -100,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg4ovVmh3y6/",
       "date": "2026-12-13",
       "hero": false,
-      "views": 4441,
-      "likes": 554,
+      "views": 5777,
+      "likes": 658,
       "video": false
     },
     {
@@ -113,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg4fTZeBnom/",
       "date": "2026-12-13",
       "hero": false,
-      "views": 7420,
-      "likes": 457,
+      "views": 8621,
+      "likes": 500,
       "video": false
     },
     {
@@ -126,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg4fMUjqLuO/",
       "date": "2026-12-13",
       "hero": false,
-      "views": 13000,
-      "likes": 205,
+      "views": 14200,
+      "likes": 212,
       "video": true
     },
     {
@@ -2965,6 +2991,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54748,
+  "igFollowers": 54770,
   "fbFollowers": 31430
 }
