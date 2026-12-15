@@ -1,6 +1,58 @@
 {
   "stories": [
     {
+      "id": "fateh-bahadur-singh-gill-maharajpur-20261215",
+      "headline": "हारकर भी झंडा बुलंद किया: महाराजपुर में सतीश महाना को टक्कर देने वाले भैया जी",
+      "category": "राजनीति",
+      "body": "हारकर भी झंडा बुलंद किया: महाराजपुर में सतीश महाना को टक्कर देने वाले भैया जी @fateh_bahdur_singh_gill",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg-RGumKLAe.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dg-RGumKLAe/",
+      "date": "2026-12-15",
+      "hero": true,
+      "views": 2776,
+      "likes": 103,
+      "video": true
+    },
+    {
+      "id": "garib-madad-rajai-savdhan-20261215",
+      "headline": "गरीब की मदद करने से पहले सावधान! रजाई देने के बाद जो हुआ, देखकर हैरान रह जाएंगे!",
+      "category": "कानपुर",
+      "body": "गरीब की मदद करने से पहले सावधान! रजाई देने के बाद जो हुआ, देखकर हैरान रह जाएंगे!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg-JsmNq7O2.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dg-JsmNq7O2/",
+      "date": "2026-12-15",
+      "hero": false,
+      "views": 6224,
+      "likes": 118,
+      "video": true
+    },
+    {
+      "id": "amit-shah-jinna-bhakt-jungle-raj-kanpur-20261215",
+      "headline": "'जिन्ना भक्त' और 'जंगलराज' का जिक्र कर कानपुर में अमित शाह ने साधा विपक्ष पर निशाना",
+      "category": "राजनीति",
+      "body": "कानपुर में जनसभा को संबोधित करते हुए केंद्रीय गृह मंत्री अमित शाह ने विपक्ष पर तीखा हमला बोला। उन्होंने कहा कि अगर एक बार फिर 'जिन्ना भक्त' सत्ता में आए तो उत्तर प्रदेश में दोबारा 'जंगलराज' आ जाएगा।\n\nअमित शाह ने लोगों से अपील की कि उत्तर प्रदेश में जंगलराज नहीं चाहिए तो एक बार फिर भाजपा की सरकार बनानी होगी।\n\nअमित शाह का यह बयान यूपी की आगामी चुनावी राजनीति के बीच चर्चा में है।\n\nAmitShah @myogiadityanath\n\nAmit Shah, Kanpur Rally, BJP, Uttar Pradesh Politics, Jungle Raj, Yogi Adityanath",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg-GcAAqvtY.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dg-GcAAqvtY/",
+      "date": "2026-12-15",
+      "hero": false,
+      "views": 1615,
+      "likes": 26,
+      "video": true
+    },
+    {
+      "id": "vineet-vimocha-hangover-bahu-sas-20261215",
+      "headline": "विनीत विमोचा हत्याकांड: 'सुबह कहती थी हैंगओवर है', बहू को लेकर सास ने क्या-क्या बताया?",
+      "category": "क्राइम",
+      "body": "'सुबह कहती थी हैंगओवर है', विनीत विमोचा हत्याकांड में बहू पर आरोप\n\nकानपुर के दवा कारोबारी विनीत विमोचा हत्याकांड में उनकी पत्नी ने बहू को लेकर कई गंभीर आरोप लगाए हैं। सास का दावा है कि बहू अक्सर नशे की हालत में घर लौटती थी और सुबह हैंगओवर होने की बात कहती थी।\n\nमहिला ने बहू पर पति की हत्या के लिए सुपारी किलर से संपर्क करने का भी आरोप लगाया है। फिलहाल ये सास की ओर से लगाए गए आरोप हैं। मामले में जांच के निष्कर्ष और पुलिस की आधिकारिक पुष्टि का इंतजार है।\n\nKanpur Crime, Vineet Vimocha Murder Case, Medicine Trader, Family Dispute, Supari Killer, Kanpur News",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg-DSczhtUF.jpg",
+      "sourceUrl": "https://www.instagram.com/p/Dg-DSczhtUF/",
+      "date": "2026-12-15",
+      "hero": false,
+      "views": 6175,
+      "likes": 24,
+      "video": false
+    },
+    {
       "id": "tax-chori-shrikrishna-fragrances-giraftar-20261215",
       "headline": "₹4.14 करोड़ की कथित टैक्स चोरी में श्रीकृष्ण फ्रेग्रेंसेज के संचालक गिरफ्तार",
       "category": "क्राइम",
@@ -8,9 +60,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg96J9qpvvJ.jpg",
       "sourceUrl": "https://www.instagram.com/p/Dg96J9qpvvJ/",
       "date": "2026-12-15",
-      "hero": true,
-      "views": 239,
-      "likes": 4,
+      "hero": false,
+      "views": 1697,
+      "likes": 15,
       "video": false
     },
     {
@@ -22,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg9xaPiQO9y/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 1120,
-      "likes": 13,
+      "views": 2511,
+      "likes": 23,
       "video": false
     },
     {
@@ -35,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg9wuENqQlt/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 2445,
-      "likes": 105,
+      "views": 27595,
+      "likes": 430,
       "video": true
     },
     {
@@ -48,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg9oG_hpfKM/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 1051,
-      "likes": 14,
+      "views": 1693,
+      "likes": 31,
       "video": false
     },
     {
@@ -61,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg9ekj5F71Z/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 1012,
-      "likes": 50,
+      "views": 1404,
+      "likes": 34,
       "video": false
     },
     {
@@ -74,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg9U65mKsDl/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 2618,
-      "likes": 79,
+      "views": 3321,
+      "likes": 103,
       "video": true
     },
     {
@@ -87,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg9IgCZq0x4/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 4280,
-      "likes": 62,
+      "views": 6148,
+      "likes": 51,
       "video": true
     },
     {
@@ -100,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg9CHn8qrYE/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 43100,
-      "likes": 776,
+      "views": 74918,
+      "likes": 811,
       "video": true
     },
     {
@@ -3134,6 +3186,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54857,
+  "igFollowers": 54890,
   "fbFollowers": 32381
 }
