@@ -1,6 +1,32 @@
 {
   "stories": [
     {
+      "id": "kanpur-lucknow-delhi-cool-dude-20261216",
+      "headline": "कानपुर-लखनऊ वाले दिल्ली पहुंचते बन जाते हैं Cool Dude - का हो भइया से क्या कह दिया है",
+      "category": "कानपुर",
+      "body": "कानपुर-लखनऊ वाले दिल्ली पहुंचते बन जाते हैं Cool Dude - का हो भइया से क्या कह दिया है\n.\n.\nVC: @gopal_singh_sharma_",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg_lvmoKqGN.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dg_lvmoKqGN/",
+      "date": "2026-12-16",
+      "hero": true,
+      "views": 1069,
+      "likes": 37,
+      "video": true
+    },
+    {
+      "id": "cm-kamal-yojana-form-kaise-bharein-20261215",
+      "headline": "सीएम कमल योजना का फॉर्म कैसे भरें? वीडियो में समझें पूरा प्रोसेस?",
+      "category": "राजनीति",
+      "body": "अगर आप भी इस योजना के लिए आवेदन करना चाहते हैं, तो यह वीडियो आपके लिए बेहद उपयोगी है। इसमें आसान तरीके से बताया गया है कि आवेदन फॉर्म कैसे भरना है और किन बातों का ध्यान रखना जरूरी है।\n.\n.\nVC:- om_sai_cafe3442",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg-l7k9qUaI.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dg-l7k9qUaI/",
+      "date": "2026-12-15",
+      "hero": false,
+      "views": 2159,
+      "likes": 55,
+      "video": true
+    },
+    {
       "id": "fateh-bahadur-singh-gill-maharajpur-20261215",
       "headline": "हारकर भी झंडा बुलंद किया: महाराजपुर में सतीश महाना को टक्कर देने वाले भैया जी",
       "category": "राजनीति",
@@ -8,9 +34,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dg-RGumKLAe.jpg",
       "sourceUrl": "https://www.instagram.com/reel/Dg-RGumKLAe/",
       "date": "2026-12-15",
-      "hero": true,
-      "views": 2776,
-      "likes": 103,
+      "hero": false,
+      "views": 9900,
+      "likes": 366,
       "video": true
     },
     {
@@ -22,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg-JsmNq7O2/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 6224,
-      "likes": 118,
+      "views": 11000,
+      "likes": 260,
       "video": true
     },
     {
@@ -35,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg-GcAAqvtY/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 1615,
-      "likes": 26,
+      "views": 2364,
+      "likes": 41,
       "video": true
     },
     {
@@ -48,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg-DSczhtUF/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 6175,
-      "likes": 24,
+      "views": 9952,
+      "likes": 94,
       "video": false
     },
     {
@@ -61,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg96J9qpvvJ/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 1697,
-      "likes": 15,
+      "views": 2624,
+      "likes": 25,
       "video": false
     },
     {
@@ -74,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg9xaPiQO9y/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 2511,
-      "likes": 23,
+      "views": 3078,
+      "likes": 25,
       "video": false
     },
     {
@@ -87,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg9wuENqQlt/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 27595,
-      "likes": 430,
+      "views": 75100,
+      "likes": 2545,
       "video": true
     },
     {
@@ -100,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg9oG_hpfKM/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 1693,
-      "likes": 31,
+      "views": 1961,
+      "likes": 84,
       "video": false
     },
     {
@@ -113,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg9ekj5F71Z/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 1404,
-      "likes": 34,
+      "views": 2106,
+      "likes": 97,
       "video": false
     },
     {
@@ -126,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg9U65mKsDl/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 3321,
-      "likes": 103,
+      "views": 3629,
+      "likes": 115,
       "video": true
     },
     {
@@ -3186,6 +3212,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54890,
+  "igFollowers": 54927,
   "fbFollowers": 32381
 }
