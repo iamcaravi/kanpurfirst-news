@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "kanpur-kohra-thand-kampkampi-20261217",
+      "headline": "सुबह-सुबह कोहरे की चादर में लिपटा कानपुर, ठंड ने छुड़ाई कंपकंपी!",
+      "category": "कानपुर",
+      "body": "सुबह-सुबह कोहरे की चादर में लिपटा कानपुर, ठंड ने छुड़ाई कंपकंपी!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhCP2-Uq3Cz.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhCP2-Uq3Cz/",
+      "date": "2026-12-17",
+      "hero": true,
+      "views": 749,
+      "likes": 30,
+      "video": true
+    },
+    {
       "id": "kamal-yojana-mahila-bheed-website-otp-narazgi-20261216",
       "headline": "कमल योजना के लिए महिलाओं की भीड़, वेबसाइट और OTP की दिक्कत से नाराजगी!",
       "category": "कानपुर",
@@ -8,9 +21,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhAzU9Qq0HP.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhAzU9Qq0HP/",
       "date": "2026-12-16",
-      "hero": true,
-      "views": 6147,
-      "likes": 217,
+      "hero": false,
+      "views": 11252,
+      "likes": 442,
       "video": true
     },
     {
@@ -22,8 +35,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhAsfmVqPgp/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 6022,
-      "likes": 174,
+      "views": 8920,
+      "likes": 245,
       "video": true
     },
     {
@@ -35,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhAqE65B2Vq/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 2972,
-      "likes": 64,
+      "views": 5047,
+      "likes": 142,
       "video": false
     },
     {
@@ -48,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhAhQGNB6UX/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 3897,
-      "likes": 254,
+      "views": 11287,
+      "likes": 775,
       "video": false
     },
     {
@@ -61,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhAYTP7Bzay/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 825,
-      "likes": 19,
+      "views": 1072,
+      "likes": 37,
       "video": false
     },
     {
@@ -74,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg_lvmoKqGN/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 2405,
-      "likes": 101,
+      "views": 2693,
+      "likes": 117,
       "video": true
     },
     {
@@ -87,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg-l7k9qUaI/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 2773,
-      "likes": 77,
+      "views": 2988,
+      "likes": 87,
       "video": true
     },
     {
@@ -100,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg-RGumKLAe/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 3863,
-      "likes": 649,
+      "views": 3944,
+      "likes": 698,
       "video": true
     },
     {
@@ -113,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg-JsmNq7O2/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 10174,
-      "likes": 328,
+      "views": 10760,
+      "likes": 346,
       "video": true
     },
     {
@@ -126,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg-GcAAqvtY/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 2309,
-      "likes": 48,
+      "views": 2397,
+      "likes": 53,
       "video": true
     },
     {
@@ -139,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/p/Dg-DSczhtUF/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 12089,
-      "likes": 140,
+      "views": 12416,
+      "likes": 149,
       "video": false
     },
     {
@@ -3277,6 +3290,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54935,
+  "igFollowers": 54974,
   "fbFollowers": 32381
 }
