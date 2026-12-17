@@ -1,6 +1,45 @@
 {
   "stories": [
     {
+      "id": "kanpur-aspatal-bujurg-mahila-thappad-20261217",
+      "headline": "कानपुर के अस्पताल में शर्मनाक घटना! पानी मांगने पर बुजुर्ग महिला को थप्पड़ मारने का आरोप",
+      "category": "क्राइम",
+      "body": "कानपुर के चंद्रभाल अस्पताल से इंसानियत को झकझोर देने वाला मामला सामने आया है।\nबताया जा रहा है कि ICU में भर्ती 85 वर्षीय बुजुर्ग महिला ने पानी मांगा तो एक कंपाउंडर ने कथित तौर पर उन्हें कई थप्पड़ मार दिए। घटना CCTV कैमरे में कैद होने की बात सामने आई है।\nमरीजों की देखभाल की जिम्मेदारी निभाने वाले कर्मचारी पर लगे इस आरोप ने अस्पताल की व्यवस्था और मरीजों की सुरक्षा पर गंभीर सवाल खड़े कर दिए हैं। अब देखना होगा कि मामले की जांच के बाद जिम्मेदार लोगों पर क्या कार्रवाई होती है।\n@kanpurnagarpol @Uppolice\nकानपुर, चंद्रभाल अस्पताल, बुजुर्ग महिला, अस्पताल में मारपीट, CCTV फुटेज, ICU, मरीजों की सुरक्षा",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhDD_lAK0XN.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhDD_lAK0XN/",
+      "date": "2026-12-17",
+      "hero": true,
+      "views": 325,
+      "likes": 3,
+      "video": true
+    },
+    {
+      "id": "kamal-yojana-website-pooja-path-20261217",
+      "headline": "कमल योजना की वेबसाइट चलाने के लिए अब पूजा-पाठ का सहारा?",
+      "category": "कानपुर",
+      "body": "कमल योजना का लाभ पाने के लिए लोग मुख्यमंत्री योगी आदित्यनाथ और प्रधानमंत्री नरेंद्र मोदी की पूजा करते नजर आ रहे हैं, ताकि किसी तरह वेबसाइट चलने लगे!\nवैसे जिस इंजीनियर ने यह वेबसाइट बनाई है, उसे तत्काल प्रभाव से राष्ट्रीय पुरस्कार मिलना चाहिए। आखिर ऐसी वेबसाइट बनाना भी कोई आसान काम नहीं, जिस पर लोग आवेदन करने के बजाय उसके चलने की प्रार्थना कर रहे हैं!\nयह मामला टेक्नोलॉजी और सरकारी डिजिटल व्यवस्था की कार्यक्षमता पर सवाल खड़े करता है। जब योजनाओं का लाभ ऑनलाइन आवेदन के जरिए मिलना है, तो वेबसाइट का सुचारु रूप से चलना भी उतना ही जरूरी है।\n@myogiadityanath @narendramodi\nकमल योजना, सरकारी वेबसाइट, वेबसाइट समस्या, OTP समस्या, डिजिटल इंडिया, ऑनलाइन आवेदन,",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhDC6odK-iD.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhDC6odK-iD/",
+      "date": "2026-12-17",
+      "hero": false,
+      "views": 511,
+      "likes": 16,
+      "video": true
+    },
+    {
+      "id": "premanand-maharaj-keli-kunj-ashram-20261217",
+      "headline": "प्रेमानंद महाराज के पहुंचते ही गूंजा केली कुंज आश्रम, ताले खुलने पर भक्तों में खुशी",
+      "category": "कानपुर",
+      "body": "वृंदावन के श्री हित राधा केली कुंज आश्रम को लेकर चल रहा विवाद सुलझने की खबरों के बीच आज प्रेमानंद महाराज अचानक आश्रम पहुंचे। उनके पहुंचने पर आश्रम के ताले खोले गए। महाराज को अपने बीच देखकर भक्तों में भारी उत्साह और खुशी देखने को मिली। लंबे समय से इस घटनाक्रम पर नजर बनाए भक्तों के लिए यह पल खास रहा।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhCcEEyKCyx.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhCcEEyKCyx/",
+      "date": "2026-12-17",
+      "hero": false,
+      "views": 2672,
+      "likes": 89,
+      "video": true
+    },
+    {
       "id": "kanpur-kohra-thand-kampkampi-20261217",
       "headline": "सुबह-सुबह कोहरे की चादर में लिपटा कानपुर, ठंड ने छुड़ाई कंपकंपी!",
       "category": "कानपुर",
@@ -8,9 +47,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhCP2-Uq3Cz.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhCP2-Uq3Cz/",
       "date": "2026-12-17",
-      "hero": true,
-      "views": 749,
-      "likes": 30,
+      "hero": false,
+      "views": 5549,
+      "likes": 150,
       "video": true
     },
     {
@@ -22,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhAzU9Qq0HP/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 11252,
-      "likes": 442,
+      "views": 21700,
+      "likes": 556,
       "video": true
     },
     {
@@ -35,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhAsfmVqPgp/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 8920,
-      "likes": 245,
+      "views": 11800,
+      "likes": 299,
       "video": true
     },
     {
@@ -48,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhAqE65B2Vq/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 5047,
-      "likes": 142,
+      "views": 5861,
+      "likes": 203,
       "video": false
     },
     {
@@ -61,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhAhQGNB6UX/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 11287,
-      "likes": 775,
+      "views": 27587,
+      "likes": 1570,
       "video": false
     },
     {
@@ -74,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhAYTP7Bzay/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 1072,
-      "likes": 37,
+      "views": 1215,
+      "likes": 40,
       "video": false
     },
     {
@@ -87,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg_lvmoKqGN/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 2693,
-      "likes": 117,
+      "views": 3434,
+      "likes": 125,
       "video": true
     },
     {
@@ -100,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg-l7k9qUaI/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 2988,
-      "likes": 87,
+      "views": 3869,
+      "likes": 92,
       "video": true
     },
     {
@@ -113,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg-RGumKLAe/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 3944,
-      "likes": 698,
+      "views": 19100,
+      "likes": 728,
       "video": true
     },
     {
@@ -3290,6 +3329,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54974,
-  "fbFollowers": 32381
+  "igFollowers": 54991,
+  "fbFollowers": 33894
 }
