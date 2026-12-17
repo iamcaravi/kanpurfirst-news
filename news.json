@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "chandrabhal-hospital-vriddha-thappad-20261217",
+      "headline": "पानी मांगने पर 85 वर्षीय वृद्धा को कई थप्पड़ मारने का आरोप, अस्पताल पर उठे सवाल",
+      "category": "क्राइम",
+      "body": "कानपुर के नौबस्ता थाना क्षेत्र स्थित किदवई नगर के चंद्रभाल हॉस्पिटल से एक गंभीर मामला सामने आया है। आरोप है कि ICU में भर्ती 85 वर्षीय बुजुर्ग महिला ने पानी मांगा तो एक कंपाउंडर ने उन्हें कई थप्पड़ मार दिए। बताया जा रहा है कि पूरी घटना अस्पताल में लगे CCTV कैमरे में कैद हुई है।\nबीमार और बुजुर्ग मरीज के साथ इस तरह के कथित व्यवहार ने अस्पताल में मरीजों की सुरक्षा और देखभाल पर गंभीर सवाल खड़े कर दिए हैं। अब देखना होगा कि अस्पताल प्रबंधन और पुलिस इस मामले में क्या कार्रवाई करते हैं।\n@Uppolice @dcpskanpur @dgpup\nकानपुर, चंद्रभाल हॉस्पिटल, नौबस्ता, किदवई नगर, ICU, बुजुर्ग महिला, अस्पताल में मारपीट, CCTV फुटेज, मरीजों की सुरक्षा",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhDOpfNqqHh.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhDOpfNqqHh/",
+      "date": "2026-12-17",
+      "hero": true,
+      "views": 4300,
+      "likes": 97,
+      "video": true
+    },
+    {
       "id": "kanpur-aspatal-bujurg-mahila-thappad-20261217",
       "headline": "कानपुर के अस्पताल में शर्मनाक घटना! पानी मांगने पर बुजुर्ग महिला को थप्पड़ मारने का आरोप",
       "category": "क्राइम",
@@ -8,9 +21,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhDD_lAK0XN.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhDD_lAK0XN/",
       "date": "2026-12-17",
-      "hero": true,
-      "views": 325,
-      "likes": 3,
+      "hero": false,
+      "views": 8021,
+      "likes": 90,
       "video": true
     },
     {
@@ -22,8 +35,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhDC6odK-iD/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 511,
-      "likes": 16,
+      "views": 3496,
+      "likes": 54,
       "video": true
     },
     {
@@ -35,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhCcEEyKCyx/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 2672,
-      "likes": 89,
+      "views": 3123,
+      "likes": 102,
       "video": true
     },
     {
@@ -48,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhCP2-Uq3Cz/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 5549,
-      "likes": 150,
+      "views": 23400,
+      "likes": 480,
       "video": true
     },
     {
@@ -61,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhAzU9Qq0HP/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 21700,
-      "likes": 556,
+      "views": 25000,
+      "likes": 647,
       "video": true
     },
     {
@@ -74,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhAsfmVqPgp/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 11800,
-      "likes": 299,
+      "views": 12300,
+      "likes": 311,
       "video": true
     },
     {
@@ -88,7 +101,7 @@
       "date": "2026-12-16",
       "hero": false,
       "views": 5861,
-      "likes": 203,
+      "likes": 229,
       "video": false
     },
     {
@@ -101,7 +114,7 @@
       "date": "2026-12-16",
       "hero": false,
       "views": 27587,
-      "likes": 1570,
+      "likes": 2171,
       "video": false
     },
     {
@@ -114,7 +127,7 @@
       "date": "2026-12-16",
       "hero": false,
       "views": 1215,
-      "likes": 40,
+      "likes": 44,
       "video": false
     },
     {
@@ -126,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg_lvmoKqGN/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 3434,
-      "likes": 125,
+      "views": 3578,
+      "likes": 130,
       "video": true
     },
     {
@@ -139,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dg-l7k9qUaI/",
       "date": "2026-12-15",
       "hero": false,
-      "views": 3869,
-      "likes": 92,
+      "views": 3996,
+      "likes": 93,
       "video": true
     },
     {
@@ -3329,6 +3342,6 @@
       "video": true
     }
   ],
-  "igFollowers": 54991,
+  "igFollowers": 54978,
   "fbFollowers": 33894
 }
