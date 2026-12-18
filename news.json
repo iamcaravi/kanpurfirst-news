@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "kanpur-central-ganja-dhuaan-20261218",
+      "headline": "कानपुर सेंट्रल पर गांजे का धुआं या कोई और खेल?",
+      "category": "कानपुर",
+      "body": "कानपुर सेंट्रल पर गांजे का धुआं या कोई और खेल?",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhGCPZaqUBK.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhGCPZaqUBK/",
+      "date": "2026-12-18",
+      "hero": true,
+      "views": 3859,
+      "likes": 53,
+      "video": true
+    },
+    {
       "id": "kanpur-central-yatri-hangama-20261218",
       "headline": "कानपुर सेंट्रल पर गुस्से में आए यात्री, ट्रेन के दरवाजे पर किया हंगामा",
       "category": "कानपुर",
@@ -8,9 +21,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhFiBwlK7lQ.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhFiBwlK7lQ/",
       "date": "2026-12-18",
-      "hero": true,
-      "views": 1755,
-      "likes": 30,
+      "hero": false,
+      "views": 6109,
+      "likes": 69,
       "video": true
     },
     {
@@ -22,8 +35,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhFLjyIKyrq/",
       "date": "2026-12-18",
       "hero": false,
-      "views": 4005,
-      "likes": 192,
+      "views": 5471,
+      "likes": 233,
       "video": true
     },
     {
@@ -35,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhDOpfNqqHh/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 7628,
-      "likes": 162,
+      "views": 8276,
+      "likes": 177,
       "video": true
     },
     {
@@ -48,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhDD_lAK0XN/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 12900,
-      "likes": 135,
+      "views": 13700,
+      "likes": 142,
       "video": true
     },
     {
@@ -61,7 +74,7 @@
       "sourceUrl": "https://www.instagram.com/reel/DhDC6odK-iD/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 5064,
+      "views": 5356,
       "likes": 70,
       "video": true
     },
@@ -74,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhCcEEyKCyx/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 3704,
-      "likes": 124,
+      "views": 3812,
+      "likes": 125,
       "video": true
     },
     {
@@ -87,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhCP2-Uq3Cz/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 51600,
-      "likes": 994,
+      "views": 53200,
+      "likes": 1022,
       "video": true
     },
     {
@@ -100,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhAzU9Qq0HP/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 27800,
-      "likes": 733,
+      "views": 28700,
+      "likes": 758,
       "video": true
     },
     {
@@ -113,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhAsfmVqPgp/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 13100,
-      "likes": 324,
+      "views": 13400,
+      "likes": 327,
       "video": true
     },
     {
@@ -126,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhAqE65B2Vq/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 6669,
-      "likes": 253,
+      "views": 6826,
+      "likes": 257,
       "video": false
     },
     {
@@ -139,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhAhQGNB6UX/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 38366,
-      "likes": 2366,
+      "views": 38993,
+      "likes": 2426,
       "video": false
     },
     {
@@ -3368,6 +3381,6 @@
       "video": true
     }
   ],
-  "igFollowers": 55060,
-  "fbFollowers": 33894
+  "igFollowers": 55117,
+  "fbFollowers": 34298
 }
