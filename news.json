@@ -1,6 +1,32 @@
 {
   "stories": [
     {
+      "id": "kanpur-central-yatri-hangama-20261218",
+      "headline": "कानपुर सेंट्रल पर गुस्से में आए यात्री, ट्रेन के दरवाजे पर किया हंगामा",
+      "category": "कानपुर",
+      "body": "कानपुर सेंट्रल पर यात्रियों के गुस्से का वीडियो सोशल मीडिया पर वायरल हो रहा है। दावा किया जा रहा है कि ट्रेन में चढ़ने को लेकर यात्री नाराज हो गए और हंगामा करने लगे। वायरल वीडियो में कुछ यात्री ट्रेन के गेट पर लात मारते नजर आ रहे हैं। घटना का वीडियो सामने आने के बाद रेलवे स्टेशन पर यात्रियों की भीड़ और ट्रेनों में चढ़ने की व्यवस्था को लेकर सवाल उठ रहे हैं। फिलहाल वायरल वीडियो की आधिकारिक पुष्टि नहीं हुई है।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhFiBwlK7lQ.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhFiBwlK7lQ/",
+      "date": "2026-12-18",
+      "hero": true,
+      "views": 1755,
+      "likes": 30,
+      "video": true
+    },
+    {
+      "id": "aunty-iq-level-20261218",
+      "headline": "आंटी का IQ लेवल देख आप भी कहेंगे वाह आंटी वाह!",
+      "category": "कानपुर",
+      "body": "आंटी का IQ लेवल देख आप भी कहेंगे वाह आंटी वाह!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhFLjyIKyrq.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhFLjyIKyrq/",
+      "date": "2026-12-18",
+      "hero": false,
+      "views": 4005,
+      "likes": 192,
+      "video": true
+    },
+    {
       "id": "chandrabhal-hospital-vriddha-thappad-20261217",
       "headline": "पानी मांगने पर 85 वर्षीय वृद्धा को कई थप्पड़ मारने का आरोप, अस्पताल पर उठे सवाल",
       "category": "क्राइम",
@@ -8,9 +34,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhDOpfNqqHh.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhDOpfNqqHh/",
       "date": "2026-12-17",
-      "hero": true,
-      "views": 6482,
-      "likes": 140,
+      "hero": false,
+      "views": 7628,
+      "likes": 162,
       "video": true
     },
     {
@@ -22,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhDD_lAK0XN/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 11300,
-      "likes": 127,
+      "views": 12900,
+      "likes": 135,
       "video": true
     },
     {
@@ -35,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhDC6odK-iD/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 4441,
-      "likes": 62,
+      "views": 5064,
+      "likes": 70,
       "video": true
     },
     {
@@ -48,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhCcEEyKCyx/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 3531,
-      "likes": 118,
+      "views": 3704,
+      "likes": 124,
       "video": true
     },
     {
@@ -61,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhCP2-Uq3Cz/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 47100,
-      "likes": 913,
+      "views": 51600,
+      "likes": 994,
       "video": true
     },
     {
@@ -74,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhAzU9Qq0HP/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 26300,
-      "likes": 693,
+      "views": 27800,
+      "likes": 733,
       "video": true
     },
     {
@@ -87,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhAsfmVqPgp/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 12700,
-      "likes": 318,
+      "views": 13100,
+      "likes": 324,
       "video": true
     },
     {
@@ -100,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhAqE65B2Vq/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 6448,
-      "likes": 238,
+      "views": 6669,
+      "likes": 253,
       "video": false
     },
     {
@@ -113,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhAhQGNB6UX/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 37318,
-      "likes": 2308,
+      "views": 38366,
+      "likes": 2366,
       "video": false
     },
     {
@@ -126,7 +152,7 @@
       "sourceUrl": "https://www.instagram.com/p/DhAYTP7Bzay/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 1419,
+      "views": 1597,
       "likes": 48,
       "video": false
     },
@@ -3342,6 +3368,6 @@
       "video": true
     }
   ],
-  "igFollowers": 55020,
+  "igFollowers": 55060,
   "fbFollowers": 33894
 }
