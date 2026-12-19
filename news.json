@@ -1,6 +1,45 @@
 {
   "stories": [
     {
+      "id": "cm-grid-kanpur-sadken-20261219",
+      "headline": "CM ग्रिड से चमकी कानपुर की सड़कें",
+      "category": "कानपुर",
+      "body": "CM ग्रिड से चमकी कानपुर की सड़कें",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhHZ77CKCJi.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhHZ77CKCJi/",
+      "date": "2026-12-19",
+      "hero": true,
+      "views": 622,
+      "likes": 13,
+      "video": true
+    },
+    {
+      "id": "kanpur-shrimad-bhagwat-katha-jaya-kishori-20261219",
+      "headline": "कानपुर में श्रीमद्भागवत कथा में उमड़ा श्रद्धा का सैलाब, जया किशोरी के भजनों पर भावविभोर हुए श्रद्धालु !!",
+      "category": "कानपुर",
+      "body": "कानपुर के सीएसए ग्राउंड में आयोजित सात दिवसीय श्रीमद्भागवत कथा के दूसरे दिन शुक्रवार को हजारों श्रद्धालु कथा श्रवण करने पहुंचे। श्री अग्रसेन सेवा समिति एवं श्री अग्रवाल महिला मंडल के संयुक्त तत्वावधान में आयोजित कथा में कथावाचक जया किशोरी ने भागवत के प्रसंगों के साथ कपिल मुनि की कथा, माता अनुसूया और शिव विवाह का भावपूर्ण वर्णन किया।\nउन्होंने ध्रुव भक्ति का उदाहरण देते हुए सच्चे मन और श्रद्धा से भक्ति करने का संदेश दिया। साथ ही कहा कि धन और संसाधनों का उपयोग अच्छे कर्मों में करना चाहिए तथा सभी जीवों के प्रति दया और करुणा रखनी चाहिए। भजनों और आध्यात्मिक संदेशों से पूरा पंडाल भक्तिमय हो उठा और श्रद्धालु भावविभोर नजर आए।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhGeGKdqFfl.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DhGeGKdqFfl/",
+      "date": "2026-12-19",
+      "hero": false,
+      "views": 4263,
+      "likes": 100,
+      "video": false
+    },
+    {
+      "id": "thand-nagar-nigam-safai-20261219",
+      "headline": "ठंड में नगर निगम की ऐसी सफाई! कांपते कानपुरवासी बोले- कुछ तो रहम करो भैया!",
+      "category": "कानपुर",
+      "body": "कानपुर में सर्दी का सितम पहले से ही जारी है। लोग ठंड से बचने के लिए अलाव और गर्म कपड़ों का सहारा ले रहे हैं, लेकिन नगर निगम की गाड़ी रात में सड़क पर धुंध का गुबार उड़ाती नजर आ रही है।\nअब इसे देखकर कानपुरवासी भी पूछ रहे हैं कि भैया, पहले ही ठंड से हालत खराब है, ऊपर से ये धुंध और ठंडी फुहार किस खुशी में बरसा रहे हो?",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhGa7zyqGqy.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DhGa7zyqGqy/",
+      "date": "2026-12-19",
+      "hero": false,
+      "views": 8108,
+      "likes": 104,
+      "video": false
+    },
+    {
       "id": "kanpur-central-ganja-dhuaan-20261218",
       "headline": "कानपुर सेंट्रल पर गांजे का धुआं या कोई और खेल?",
       "category": "कानपुर",
@@ -8,9 +47,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhGCPZaqUBK.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhGCPZaqUBK/",
       "date": "2026-12-18",
-      "hero": true,
-      "views": 3859,
-      "likes": 53,
+      "hero": false,
+      "views": 8056,
+      "likes": 94,
       "video": true
     },
     {
@@ -22,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhFiBwlK7lQ/",
       "date": "2026-12-18",
       "hero": false,
-      "views": 6109,
-      "likes": 69,
+      "views": 9255,
+      "likes": 91,
       "video": true
     },
     {
@@ -35,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhFLjyIKyrq/",
       "date": "2026-12-18",
       "hero": false,
-      "views": 5471,
-      "likes": 233,
+      "views": 6977,
+      "likes": 269,
       "video": true
     },
     {
@@ -48,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhDOpfNqqHh/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 8276,
-      "likes": 177,
+      "views": 8658,
+      "likes": 183,
       "video": true
     },
     {
@@ -61,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhDD_lAK0XN/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 13700,
-      "likes": 142,
+      "views": 14300,
+      "likes": 147,
       "video": true
     },
     {
@@ -74,7 +113,7 @@
       "sourceUrl": "https://www.instagram.com/reel/DhDC6odK-iD/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 5356,
+      "views": 5553,
       "likes": 70,
       "video": true
     },
@@ -87,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhCcEEyKCyx/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 3812,
-      "likes": 125,
+      "views": 3922,
+      "likes": 129,
       "video": true
     },
     {
@@ -100,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhCP2-Uq3Cz/",
       "date": "2026-12-17",
       "hero": false,
-      "views": 53200,
-      "likes": 1022,
+      "views": 53800,
+      "likes": 1035,
       "video": true
     },
     {
@@ -113,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhAzU9Qq0HP/",
       "date": "2026-12-16",
       "hero": false,
-      "views": 28700,
-      "likes": 758,
+      "views": 29200,
+      "likes": 773,
       "video": true
     },
     {
@@ -3381,6 +3420,6 @@
       "video": true
     }
   ],
-  "igFollowers": 55117,
+  "igFollowers": 55172,
   "fbFollowers": 34298
 }
