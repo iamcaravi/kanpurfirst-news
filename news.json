@@ -1,6 +1,71 @@
 {
   "stories": [
     {
+      "id": "kanpur-chakeri-tez-raftar-car-masoom-maut-20261220",
+      "headline": "कानपुर में तेज रफ्तार कार का कहर, 4 साल के मासूम की दर्दनाक मौत",
+      "category": "हादसा",
+      "body": "कानपुर के चकेरी में तेज रफ्तार कार ने 4 साल के मासूम की जान ले ली। हादसे के बाद आरोपी चालक कार समेत मौके से फरार हो गया। पुलिस मामले की जांच में जुटी है।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhLT1mghYIM.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DhLT1mghYIM/",
+      "date": "2026-12-20",
+      "hero": true,
+      "views": 994,
+      "likes": 6,
+      "video": false
+    },
+    {
+      "id": "ayan-ali-paint-brush-geet-video-viral-20261220",
+      "headline": "हाथों में पेंट का ब्रश, जुबां पर सुरीला गीत... अयान अली का वीडियो वायरल",
+      "category": "कानपुर",
+      "body": "हाथों में पेंट का ब्रश, जुबां पर सुरीला गीत… अयान अली का वीडियो वायरल",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhLQx8TE3rh.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhLQx8TE3rh/",
+      "date": "2026-12-20",
+      "hero": false,
+      "views": 1549,
+      "likes": 27,
+      "video": true
+    },
+    {
+      "id": "swami-avimukteshwaranand-sanatam-prateek-bayan-20261220",
+      "headline": "'जहां सनातन के प्रतीकों का अपमान हुआ, वहां कैसे जाएं', स्वामी अविमुक्तेश्वरानंद",
+      "category": "राजनीति",
+      "body": "माघ मेला क्षेत्र में लगने वाले शिविरों के भूमि पूजन के दौरान स्वामी अविमुक्तेश्वरानंद ने बड़ा बयान दिया। उन्होंने कहा कि जहां सनातन प्रतीकों का अपमान हुआ हो, वहां कैसे जाया जा सकता है।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhLQPhJB93E.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DhLQPhJB93E/",
+      "date": "2026-12-20",
+      "hero": false,
+      "views": 464,
+      "likes": 6,
+      "video": false
+    },
+    {
+      "id": "kanpur-rto-test-drive-license-dalal-khel-20261220",
+      "headline": "टेस्ट ड्राइव से लाइसेंस तक दलालों का खेल! पुलिस ने कोर्ट में दाखिल किए सबूत",
+      "category": "क्राइम",
+      "body": "कानपुर RTO में ड्राइविंग लाइसेंस से जुड़े दलालों के खेल का बड़ा खुलासा हुआ है। पुलिस ने टेस्ट ड्राइव से लेकर लाइसेंस तक के पूरे नेटवर्क के सबूत कोर्ट में दाखिल किए हैं।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhLMmvrhU3i.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DhLMmvrhU3i/",
+      "date": "2026-12-20",
+      "hero": false,
+      "views": 1421,
+      "likes": 17,
+      "video": false
+    },
+    {
+      "id": "ganja-rokne-par-khooni-vivad-garbhvati-chot-20261220",
+      "headline": "गांजा पीने से रोकने पर खूनी विवाद! गर्भवती महिला के सिर में आई गंभीर चोट",
+      "category": "क्राइम",
+      "body": "गांजा पीने से रोकने पर खूनी विवाद! गर्भवती महिला के सिर में आई गंभीर चोट",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhK9c8Xk8a_.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhK9c8Xk8a_/",
+      "date": "2026-12-20",
+      "hero": false,
+      "views": 5101,
+      "likes": 73,
+      "video": true
+    },
+    {
       "id": "aurat-se-bhent-20261220",
       "headline": "अभी औरत से भेंट नहीं हुआ है, बहुत औरत से भेंट हुआ है.",
       "category": "कानपुर",
@@ -8,9 +73,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhKvg0gqNl9.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhKvg0gqNl9/",
       "date": "2026-12-20",
-      "hero": true,
-      "views": 2102,
-      "likes": 40,
+      "hero": false,
+      "views": 12200,
+      "likes": 163,
       "video": true
     },
     {
@@ -22,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhHxfpmkU-g/",
       "date": "2026-12-19",
       "hero": false,
-      "views": 6603,
-      "likes": 98,
+      "views": 7982,
+      "likes": 129,
       "video": true
     },
     {
@@ -35,7 +100,7 @@
       "sourceUrl": "https://www.instagram.com/reel/DhHw5ZuEXw8/",
       "date": "2026-12-19",
       "hero": false,
-      "views": 3543,
+      "views": 3659,
       "likes": 41,
       "video": true
     },
@@ -48,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhHq0auoJu7/",
       "date": "2026-12-19",
       "hero": false,
-      "views": 2819,
-      "likes": 84,
+      "views": 2959,
+      "likes": 91,
       "video": true
     },
     {
@@ -61,7 +126,7 @@
       "sourceUrl": "https://www.instagram.com/reel/DhHj71yqO2n/",
       "date": "2026-12-19",
       "hero": false,
-      "views": 982,
+      "views": 1043,
       "likes": 14,
       "video": true
     },
@@ -74,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhHZ77CKCJi/",
       "date": "2026-12-19",
       "hero": false,
-      "views": 3420,
-      "likes": 51,
+      "views": 3540,
+      "likes": 52,
       "video": true
     },
     {
@@ -88,7 +153,7 @@
       "date": "2026-12-19",
       "hero": false,
       "views": 83714,
-      "likes": 1245,
+      "likes": 1330,
       "video": false
     },
     {
@@ -3485,6 +3550,6 @@
       "video": true
     }
   ],
-  "igFollowers": 55337,
-  "fbFollowers": 38400
+  "igFollowers": 55328,
+  "fbFollowers": 38009
 }
