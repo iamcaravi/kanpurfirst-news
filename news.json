@@ -1,6 +1,58 @@
 {
   "stories": [
     {
+      "id": "general-bogi-niji-property-seat-kabza-20261221",
+      "headline": "जनरल बोगी को समझ लिया निजी प्रॉपर्टी! सीट पर कब्जे का ऐसा जुनून कि दूसरों के लिए जगह ही नहीं छोड़ी।",
+      "category": "कानपुर",
+      "body": "जनरल बोगी को समझ लिया निजी प्रॉपर्टी! सीट पर कब्जे का ऐसा जुनून कि दूसरों के लिए जगह ही नहीं छोड़ी।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhNUzf2KTMp.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhNUzf2KTMp/",
+      "date": "2026-12-21",
+      "hero": true,
+      "views": 1749,
+      "likes": 109,
+      "video": true
+    },
+    {
+      "id": "firozabad-atal-park-bhai-police-nokjhonk-20261221",
+      "headline": "बहन के साथ पार्क घूमने आए भाई की पुलिस से नोकझोंक, बोला – \"आप पब्लिक सर्वेंट हैं!\"",
+      "category": "कानपुर",
+      "body": "फिरोजाबाद के अटल पार्क में बहन के साथ घूमने पहुंचे युवक को पुलिसकर्मी ने गलतफहमी के चलते टोक दिया। आरोप है कि पुलिसकर्मी ने युवक को उसकी बहन के सामने ही डांटना शुरू कर दिया, जिसके बाद दोनों के बीच तीखी नोकझोंक हो गई। मामला साफ होने पर पुलिसकर्मी ने अपनी गलती स्वीकार करते हुए माफी भी मांग ली।\nअब सवाल ये है कि साहब, ड्यूटी के साथ थोड़ी तहकीकात भी जरूरी है… हर भाई को शक की नजर से देखना भी कहां का इंसाफ है!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhNS6npK04m.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhNS6npK04m/",
+      "date": "2026-12-21",
+      "hero": false,
+      "views": 2301,
+      "likes": 210,
+      "video": true
+    },
+    {
+      "id": "ghar-jala-masoom-basta-khaki-dil-20261221",
+      "headline": "'घर जल गया, मासूम का बस्ता भी राख हुआ... लेकिन खाकी ने जीत लिया बच्चे का दिल !!",
+      "category": "कानपुर",
+      "body": "'घर जल गया, मासूम का बस्ता भी राख हुआ... लेकिन खाकी ने जीत लिया बच्चे का दिल !!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhNR7CnqclZ.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhNR7CnqclZ/",
+      "date": "2026-12-21",
+      "hero": false,
+      "views": 1192,
+      "likes": 50,
+      "video": true
+    },
+    {
+      "id": "kanpur-platform-6-delivery-room-rpf-20261221",
+      "headline": "कानपुर प्लेटफॉर्म नंबर 6 बना डिलीवरी रूम, RPF और डॉक्टरों ने बचाई खुशियां!",
+      "category": "कानपुर",
+      "body": "कानपुर सेंट्रल रेलवे स्टेशन के प्लेटफॉर्म नंबर 6 पर एक महिला ने स्वस्थ शिशु को जन्म दिया। हावड़ा एंड की ओर महिला दर्द से कराह रही थी। ड्यूटी पर तैनात RPF जवान ने तुरंत कंट्रोल रूम को सूचना दी।\nइसके बाद महिला सिपाही और डॉक्टरों की टीम मौके पर पहुंची और प्लेटफॉर्म पर ही सुरक्षित प्रसव कराया। बाद में महिला और नवजात को एंबुलेंस से उर्सला अस्पताल भेज दिया गया।\nमुश्किल वक्त में RPF जवानों और मेडिकल टीम की तत्परता ने एक परिवार के लिए इस पल को यादगार बना दिया। ❤️\n@rpfncr @RailMinIndia @kanpurnagarpol @CMOfficeUP\nViral Video, Trending Now, Heartwarming Story, Humanity First, Must Watch, Good News, Social Media Buzz",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhNFX4aq3wi.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhNFX4aq3wi/",
+      "date": "2026-12-21",
+      "hero": false,
+      "views": 2231,
+      "likes": 36,
+      "video": true
+    },
+    {
       "id": "hallet-aspatal-hathapai-20261221",
       "headline": "अस्पताल में मरीजों की देखभाल या उनके साथ हाथापाई? हैलट पर उठे सवाल",
       "category": "कानपुर",
@@ -8,9 +60,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhMelVgKmgD.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhMelVgKmgD/",
       "date": "2026-12-21",
-      "hero": true,
-      "views": 10224,
-      "likes": 118,
+      "hero": false,
+      "views": 34100,
+      "likes": 393,
       "video": true
     },
     {
@@ -22,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhLT1mghYIM/",
       "date": "2026-12-20",
       "hero": false,
-      "views": 17643,
-      "likes": 168,
+      "views": 25831,
+      "likes": 273,
       "video": false
     },
     {
@@ -35,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhLQx8TE3rh/",
       "date": "2026-12-20",
       "hero": false,
-      "views": 3404,
-      "likes": 111,
+      "views": 6407,
+      "likes": 144,
       "video": true
     },
     {
@@ -48,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhLQPhJB93E/",
       "date": "2026-12-20",
       "hero": false,
-      "views": 1293,
-      "likes": 13,
+      "views": 1579,
+      "likes": 17,
       "video": false
     },
     {
@@ -61,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhLMmvrhU3i/",
       "date": "2026-12-20",
       "hero": false,
-      "views": 3502,
-      "likes": 44,
+      "views": 4173,
+      "likes": 54,
       "video": false
     },
     {
@@ -74,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhK9c8Xk8a_/",
       "date": "2026-12-20",
       "hero": false,
-      "views": 6128,
-      "likes": 102,
+      "views": 9505,
+      "likes": 104,
       "video": true
     },
     {
@@ -87,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhKvg0gqNl9/",
       "date": "2026-12-20",
       "hero": false,
-      "views": 10369,
-      "likes": 188,
+      "views": 20400,
+      "likes": 210,
       "video": true
     },
     {
@@ -100,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhHxfpmkU-g/",
       "date": "2026-12-19",
       "hero": false,
-      "views": 3361,
-      "likes": 149,
+      "views": 11300,
+      "likes": 225,
       "video": true
     },
     {
@@ -3563,6 +3615,6 @@
       "video": true
     }
   ],
-  "igFollowers": 55364,
-  "fbFollowers": 39400
+  "igFollowers": 55391,
+  "fbFollowers": 39002
 }
