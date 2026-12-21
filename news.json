@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "hallet-aspatal-hathapai-20261221",
+      "headline": "अस्पताल में मरीजों की देखभाल या उनके साथ हाथापाई? हैलट पर उठे सवाल",
+      "category": "कानपुर",
+      "body": "कानपुर के हैलट अस्पताल से एक गंभीर मामला सामने आया है। आरोप है कि सड़क हादसे में घायल युवक के इलाज के दौरान डॉक्टरों और कर्मचारियों के साथ हाथापाई की गई। वीडियो में अस्पताल परिसर में हंगामा होता दिखाई दे रहा है। इस घटना के बाद हैलट की सुरक्षा व्यवस्था और डॉक्टरों की कार्यप्रणाली पर सवाल उठ रहे हैं। हालांकि, घटना की पूरी जानकारी और आधिकारिक पक्ष सामने आना अभी बाकी है।\n\nआपकी राय क्या है? कमेंट करके बताइए।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhMelVgKmgD.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhMelVgKmgD/",
+      "date": "2026-12-21",
+      "hero": true,
+      "views": 10224,
+      "likes": 118,
+      "video": true
+    },
+    {
       "id": "kanpur-chakeri-tez-raftar-car-masoom-maut-20261220",
       "headline": "कानपुर में तेज रफ्तार कार का कहर, 4 साल के मासूम की दर्दनाक मौत",
       "category": "हादसा",
@@ -8,9 +21,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhLT1mghYIM.jpg",
       "sourceUrl": "https://www.instagram.com/p/DhLT1mghYIM/",
       "date": "2026-12-20",
-      "hero": true,
-      "views": 994,
-      "likes": 6,
+      "hero": false,
+      "views": 17643,
+      "likes": 168,
       "video": false
     },
     {
@@ -22,8 +35,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhLQx8TE3rh/",
       "date": "2026-12-20",
       "hero": false,
-      "views": 1549,
-      "likes": 27,
+      "views": 3404,
+      "likes": 111,
       "video": true
     },
     {
@@ -35,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhLQPhJB93E/",
       "date": "2026-12-20",
       "hero": false,
-      "views": 464,
-      "likes": 6,
+      "views": 1293,
+      "likes": 13,
       "video": false
     },
     {
@@ -48,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhLMmvrhU3i/",
       "date": "2026-12-20",
       "hero": false,
-      "views": 1421,
-      "likes": 17,
+      "views": 3502,
+      "likes": 44,
       "video": false
     },
     {
@@ -61,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhK9c8Xk8a_/",
       "date": "2026-12-20",
       "hero": false,
-      "views": 5101,
-      "likes": 73,
+      "views": 6128,
+      "likes": 102,
       "video": true
     },
     {
@@ -74,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhKvg0gqNl9/",
       "date": "2026-12-20",
       "hero": false,
-      "views": 12200,
-      "likes": 163,
+      "views": 10369,
+      "likes": 188,
       "video": true
     },
     {
@@ -87,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhHxfpmkU-g/",
       "date": "2026-12-19",
       "hero": false,
-      "views": 7982,
-      "likes": 129,
+      "views": 3361,
+      "likes": 149,
       "video": true
     },
     {
@@ -100,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhHw5ZuEXw8/",
       "date": "2026-12-19",
       "hero": false,
-      "views": 3659,
-      "likes": 41,
+      "views": 3046,
+      "likes": 42,
       "video": true
     },
     {
@@ -113,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhHq0auoJu7/",
       "date": "2026-12-19",
       "hero": false,
-      "views": 2959,
-      "likes": 91,
+      "views": 1585,
+      "likes": 99,
       "video": true
     },
     {
@@ -126,7 +139,7 @@
       "sourceUrl": "https://www.instagram.com/reel/DhHj71yqO2n/",
       "date": "2026-12-19",
       "hero": false,
-      "views": 1043,
+      "views": 637,
       "likes": 14,
       "video": true
     },
@@ -139,7 +152,7 @@
       "sourceUrl": "https://www.instagram.com/reel/DhHZ77CKCJi/",
       "date": "2026-12-19",
       "hero": false,
-      "views": 3540,
+      "views": 2304,
       "likes": 52,
       "video": true
     },
@@ -3550,6 +3563,6 @@
       "video": true
     }
   ],
-  "igFollowers": 55328,
-  "fbFollowers": 38009
+  "igFollowers": 55364,
+  "fbFollowers": 39400
 }
