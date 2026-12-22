@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "kakadev-tower-mahila-parivarik-kalah-20261222",
+      "headline": "काकादेव में पारिवारिक कलह के चलते टावर पर चढ़ी महिला, बचाव में जुटी पुलिस",
+      "category": "कानपुर",
+      "body": "कानपुर के काकादेव थाना क्षेत्र स्थित सर्वोदय नगर में मंगलवार तड़के रायबरेली निवासी एक महिला बीएसएनएल टावर पर चढ़ गई। महिला ने खुद पुलिस को फोन कर इसकी सूचना दी। जानकारी मिलते ही काकादेव पुलिस मौके पर पहुंची और महिला को सुरक्षित नीचे उतारने के प्रयास शुरू किए। प्रथम दृष्टया पति से अनबन और पारिवारिक कलह की बात सामने आई है। खबर लिखे जाने तक पुलिस महिला से बातचीत कर उसे सुरक्षित नीचे उतारने की कोशिश में जुटी थी। @kanpurnagarpol @Uppolice @112UttarPradesh",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhQAHHuBLiX.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DhQAHHuBLiX/",
+      "date": "2026-12-22",
+      "hero": true,
+      "views": 8485,
+      "likes": 46,
+      "video": false
+    },
+    {
       "id": "kanpur-thand-up-mein-avval-5-4-degree-20261222",
       "headline": "ठंड में पूरे यूपी में अव्वल रहा कानपुर, 5.4 डिग्री तक लुढ़का पारा",
       "category": "कानपुर",
@@ -8,9 +21,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhP2GMlhbB2.jpg",
       "sourceUrl": "https://www.instagram.com/p/DhP2GMlhbB2/",
       "date": "2026-12-22",
-      "hero": true,
-      "views": 712,
-      "likes": 9,
+      "hero": false,
+      "views": 10130,
+      "likes": 147,
       "video": false
     },
     {
@@ -22,8 +35,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhPr7NZBFhD/",
       "date": "2026-12-22",
       "hero": false,
-      "views": 1461,
-      "likes": 19,
+      "views": 5533,
+      "likes": 47,
       "video": false
     },
     {
@@ -35,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhPirAghQ9F/",
       "date": "2026-12-22",
       "hero": false,
-      "views": 848,
-      "likes": 7,
+      "views": 1583,
+      "likes": 11,
       "video": false
     },
     {
@@ -48,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhPYcV8Bhk_/",
       "date": "2026-12-22",
       "hero": false,
-      "views": 1258,
-      "likes": 22,
+      "views": 41722,
+      "likes": 200,
       "video": false
     },
     {
@@ -61,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhPGj45qPaN/",
       "date": "2026-12-22",
       "hero": false,
-      "views": 3784,
-      "likes": 52,
+      "views": 5242,
+      "likes": 68,
       "video": true
     },
     {
@@ -74,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhO4h6zk2AQ/",
       "date": "2026-12-22",
       "hero": false,
-      "views": 2811,
-      "likes": 196,
+      "views": 9302,
+      "likes": 391,
       "video": true
     },
     {
@@ -87,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhN2wkMKPrG/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 1445,
-      "likes": 12,
+      "views": 3378,
+      "likes": 15,
       "video": false
     },
     {
@@ -100,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhNpm-Hq7_Z/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 4403,
-      "likes": 60,
+      "views": 239644,
+      "likes": 1051,
       "video": true
     },
     {
@@ -113,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhNpBBVhLGH/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 2677,
-      "likes": 23,
+      "views": 4932,
+      "likes": 33,
       "video": false
     },
     {
@@ -126,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhNgDLsBW2w/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 6372,
-      "likes": 38,
+      "views": 11312,
+      "likes": 45,
       "video": false
     },
     {
@@ -3771,6 +3784,6 @@
       "video": true
     }
   ],
-  "igFollowers": 55490,
+  "igFollowers": 55505,
   "fbFollowers": 39002
 }
