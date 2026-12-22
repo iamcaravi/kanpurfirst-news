@@ -1,6 +1,32 @@
 {
   "stories": [
     {
+      "id": "kamal-yojana-form-kaha-tak-pahuncha-20261222",
+      "headline": "कमल योजना का फॉर्म कहा तक पहुंचा, बहुत ही आसान तरीके से बताया इस भाई ने",
+      "category": "कानपुर",
+      "body": "vc : mansingh_raj_01",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhPGj45qPaN.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhPGj45qPaN/",
+      "date": "2026-12-22",
+      "hero": true,
+      "views": 879,
+      "likes": 25,
+      "video": true
+    },
+    {
+      "id": "bina-petrol-10-kilometer-bike-bajrangbali-20261222",
+      "headline": "बिना पेट्रोल 10 किलोमीटर चली बाइक! युवक बोला- बजरंगबली का चमत्कार",
+      "category": "कानपुर",
+      "body": "एक युवक ने बिना पेट्रोल मोटरसाइकिल के करीब 10 किलोमीटर चलने का अनोखा दावा किया है। युवक ने इस घटना को बजरंगबली की कृपा और चमत्कार बताया। सोशल मीडिया पर इस दावे को लेकर तरह-तरह की प्रतिक्रियाएं सामने आ रही हैं। कोई इसे आस्था से जोड़ रहा है तो कोई इसके पीछे तकनीकी वजह तलाश रहा है। आस्था अपनी जगह है, लेकिन घटना की वास्तविक वजह और दावे की स्वतंत्र पुष्टि अभी बाकी है।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhO4h6zk2AQ.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhO4h6zk2AQ/",
+      "date": "2026-12-22",
+      "hero": false,
+      "views": 2486,
+      "likes": 173,
+      "video": true
+    },
+    {
       "id": "kanpur-desi-hunar-jadu-mithila-painting-pashmina-20261221",
       "headline": "कानपुर में छाया देसी हुनर का जादू, मिथिला पेंटिंग से पश्मीना शॉल तक ने मोहा मन",
       "category": "कानपुर",
@@ -8,9 +34,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhN2wkMKPrG.jpg",
       "sourceUrl": "https://www.instagram.com/p/DhN2wkMKPrG/",
       "date": "2026-12-21",
-      "hero": true,
-      "views": 358,
-      "likes": 3,
+      "hero": false,
+      "views": 1203,
+      "likes": 12,
       "video": false
     },
     {
@@ -22,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhNpm-Hq7_Z/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 2461,
-      "likes": 25,
+      "views": 25100,
+      "likes": 145,
       "video": true
     },
     {
@@ -35,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhNpBBVhLGH/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 1201,
-      "likes": 8,
+      "views": 1984,
+      "likes": 14,
       "video": false
     },
     {
@@ -48,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhNgDLsBW2w/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 3943,
-      "likes": 25,
+      "views": 5695,
+      "likes": 39,
       "video": false
     },
     {
@@ -61,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhNZ5abQJTU/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 5394,
-      "likes": 68,
+      "views": 8149,
+      "likes": 97,
       "video": false
     },
     {
@@ -74,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhNUzf2KTMp/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 21187,
-      "likes": 681,
+      "views": 148000,
+      "likes": 2030,
       "video": true
     },
     {
@@ -87,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhNS6npK04m/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 39631,
-      "likes": 2448,
+      "views": 54200,
+      "likes": 3264,
       "video": true
     },
     {
@@ -100,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhNR7CnqclZ/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 3619,
-      "likes": 106,
+      "views": 4870,
+      "likes": 152,
       "video": true
     },
     {
@@ -113,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhNFX4aq3wi/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 3835,
-      "likes": 58,
+      "views": 5062,
+      "likes": 83,
       "video": true
     },
     {
@@ -126,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhMelVgKmgD/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 39062,
-      "likes": 410,
+      "views": 42000,
+      "likes": 473,
       "video": true
     },
     {
@@ -3693,6 +3719,6 @@
       "video": true
     }
   ],
-  "igFollowers": 55414,
+  "igFollowers": 55453,
   "fbFollowers": 39002
 }
