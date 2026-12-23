@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "kamal-yojana-naseem-solanki-20261223",
+      "headline": "कानपुर में 'कमल योजना' पर सियासी घमासान, नसीम सोलंकी ने बताया चुनावी झुनझुना",
+      "category": "राजनीति",
+      "body": "कानपुर में सीएम कमल योजना को लेकर सियासी घमासान तेज हो गया है।\n22 दिसंबर को योजना के तहत 1.70 लाख महिलाओं के खातों में 10-10 हजार रुपये की पहली किस्त जारी की गई।\nसपा विधायक नसीम सोलंकी ने इसे चुनावी झुनझुना बताया, जबकि अमिताभ बाजपेई ने सपा सरकार बनने पर 40 हजार रुपये देने का वादा किया।\nकांग्रेस नेता करिश्मा ठाकुर ने आर्थिक मदद के नाम पर महिला मतदाताओं को लुभाने का आरोप लगाया।\nवहीं, भाजपा इसे महिलाओं को आर्थिक रूप से आत्मनिर्भर बनाने की पहल बता रही है।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhSmYQ7higB.jpg",
+      "sourceUrl": "https://www.instagram.com/p/DhSmYQ7higB/",
+      "date": "2026-12-23",
+      "hero": true,
+      "views": 0,
+      "likes": 36,
+      "video": false
+    },
+    {
       "id": "yogi-ganit-chhatra-ghar-chhoda-sanyas-20261223",
       "headline": "गणित का एक छात्र, घर छोड़ा, संन्यास लिया",
       "category": "राजनीति",
@@ -8,7 +21,7 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhSctSLqCc3.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhSctSLqCc3/",
       "date": "2026-12-23",
-      "hero": true,
+      "hero": false,
       "views": 249,
       "likes": 5,
       "video": true
@@ -23,7 +36,7 @@
       "date": "2026-12-23",
       "hero": false,
       "views": 620,
-      "likes": 5,
+      "likes": 21,
       "video": false
     },
     {
@@ -36,7 +49,7 @@
       "date": "2026-12-23",
       "hero": false,
       "views": 579,
-      "likes": 11,
+      "likes": 13,
       "video": false
     },
     {
@@ -49,7 +62,7 @@
       "date": "2026-12-23",
       "hero": false,
       "views": 1718,
-      "likes": 15,
+      "likes": 25,
       "video": true
     },
     {
@@ -3849,6 +3862,6 @@
       "video": true
     }
   ],
-  "igFollowers": 55559,
+  "igFollowers": 55592,
   "fbFollowers": 39002
 }
