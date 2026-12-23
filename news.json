@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "kanpur-beti-yuvak-pita-aagbaboola-20261222",
+      "headline": "कानपुर में बेटी को युवक के साथ देख आगबबूला हुए पिता, राहगीरों ने बनाया वीडियो",
+      "category": "कानपुर",
+      "body": "कानपुर में बेटी को युवक के साथ देख आगबबूला हुए पिता, राहगीरों ने बनाया वीडियो",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhQXKzRKuAN.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhQXKzRKuAN/",
+      "date": "2026-12-22",
+      "hero": true,
+      "views": 27237,
+      "likes": 1501,
+      "video": true
+    },
+    {
       "id": "kakadev-tower-mahila-parivarik-kalah-20261222",
       "headline": "काकादेव में पारिवारिक कलह के चलते टावर पर चढ़ी महिला, बचाव में जुटी पुलिस",
       "category": "कानपुर",
@@ -8,9 +21,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhQAHHuBLiX.jpg",
       "sourceUrl": "https://www.instagram.com/p/DhQAHHuBLiX/",
       "date": "2026-12-22",
-      "hero": true,
-      "views": 8485,
-      "likes": 46,
+      "hero": false,
+      "views": 2516,
+      "likes": 55,
       "video": false
     },
     {
@@ -22,8 +35,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhP2GMlhbB2/",
       "date": "2026-12-22",
       "hero": false,
-      "views": 10130,
-      "likes": 147,
+      "views": 31539,
+      "likes": 478,
       "video": false
     },
     {
@@ -35,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhPr7NZBFhD/",
       "date": "2026-12-22",
       "hero": false,
-      "views": 5533,
-      "likes": 47,
+      "views": 4604,
+      "likes": 64,
       "video": false
     },
     {
@@ -48,7 +61,7 @@
       "sourceUrl": "https://www.instagram.com/p/DhPirAghQ9F/",
       "date": "2026-12-22",
       "hero": false,
-      "views": 1583,
+      "views": 1431,
       "likes": 11,
       "video": false
     },
@@ -61,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhPYcV8Bhk_/",
       "date": "2026-12-22",
       "hero": false,
-      "views": 41722,
-      "likes": 200,
+      "views": 2120,
+      "likes": 238,
       "video": false
     },
     {
@@ -74,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhPGj45qPaN/",
       "date": "2026-12-22",
       "hero": false,
-      "views": 5242,
-      "likes": 68,
+      "views": 4873,
+      "likes": 72,
       "video": true
     },
     {
@@ -87,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhO4h6zk2AQ/",
       "date": "2026-12-22",
       "hero": false,
-      "views": 9302,
-      "likes": 391,
+      "views": 3535,
+      "likes": 426,
       "video": true
     },
     {
@@ -100,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhN2wkMKPrG/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 3378,
-      "likes": 15,
+      "views": 1683,
+      "likes": 16,
       "video": false
     },
     {
@@ -113,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhNpm-Hq7_Z/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 239644,
-      "likes": 1051,
+      "views": 5017,
+      "likes": 1168,
       "video": true
     },
     {
@@ -126,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhNpBBVhLGH/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 4932,
-      "likes": 33,
+      "views": 3515,
+      "likes": 34,
       "video": false
     },
     {
@@ -139,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhNgDLsBW2w/",
       "date": "2026-12-21",
       "hero": false,
-      "views": 11312,
-      "likes": 45,
+      "views": 6772,
+      "likes": 46,
       "video": false
     },
     {
@@ -3784,6 +3797,6 @@
       "video": true
     }
   ],
-  "igFollowers": 55505,
+  "igFollowers": 55530,
   "fbFollowers": 39002
 }
