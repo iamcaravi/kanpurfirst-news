@@ -1,6 +1,32 @@
 {
   "stories": [
     {
+      "id": "naresh-katiyar-70-saal-vakeel-sapna-20261229",
+      "headline": "पहले निभाई परिवार की जिम्मेदारी, अब 70 की उम्र में अपने सपनों की बारी",
+      "category": "कानपुर",
+      "body": "कानपुर के 70 वर्षीय नरेश नारायण कटियार ने साबित कर दिया कि सपनों को पूरा करने की कोई उम्र नहीं होती।\n\n1985 से कानपुर कचहरी में टाइपिस्ट का काम कर रहे नरेश का वकील बनने का सपना पारिवारिक जिम्मेदारियों के चलते अधूरा रह गया था। दोनों बेटों के स्थापित होने के बाद उन्होंने कानून की पढ़ाई शुरू की। अब वह डीएवी कॉलेज परीक्षा केंद्र पर बीए एलएलबी के पांचवें सेमेस्टर की परीक्षा दे रहे हैं। उनका जज्बा उन सभी लोगों के लिए प्रेरणा है, जो उम्र के चलते अपने सपनों को पीछे छोड़ देते हैं।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhicI8BqJzR.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhicI8BqJzR/",
+      "date": "2026-12-29",
+      "hero": true,
+      "views": 1150,
+      "likes": 29,
+      "video": true
+    },
+    {
+      "id": "phone-charge-karne-baitha-tha-20261229",
+      "headline": "फ़ोन चार्ज करने बैठा था",
+      "category": "कानपुर",
+      "body": "फ़ोन चार्ज करने बैठा था",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhiXwqxKcaC.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhiXwqxKcaC/",
+      "date": "2026-12-29",
+      "hero": false,
+      "views": 3175,
+      "likes": 42,
+      "video": true
+    },
+    {
       "id": "kanpur-police-maujoodgi-car-sawaron-bahas-20261229",
       "headline": "कानपुर में पुलिस की मौजूदगी में कार सवारों के बीच हुई बहस",
       "category": "क्राइम",
@@ -8,9 +34,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhhwbR7qezi.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhhwbR7qezi/",
       "date": "2026-12-29",
-      "hero": true,
-      "views": 3434,
-      "likes": 60,
+      "hero": false,
+      "views": 11900,
+      "likes": 144,
       "video": true
     },
     {
@@ -22,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhhuaanKGqU/",
       "date": "2026-12-29",
       "hero": false,
-      "views": 4410,
-      "likes": 105,
+      "views": 13900,
+      "likes": 217,
       "video": true
     },
     {
@@ -35,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhhWzISqISR/",
       "date": "2026-12-29",
       "hero": false,
-      "views": 3524,
-      "likes": 54,
+      "views": 10000,
+      "likes": 139,
       "video": true
     },
     {
@@ -48,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhhJ9xRKqlp/",
       "date": "2026-12-29",
       "hero": false,
-      "views": 500503,
-      "likes": 5600,
+      "views": 979000,
+      "likes": 11400,
       "video": true
     },
     {
@@ -61,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhgUot5KiuE/",
       "date": "2026-12-29",
       "hero": false,
-      "views": 2623,
-      "likes": 76,
+      "views": 3183,
+      "likes": 85,
       "video": true
     },
     {
@@ -74,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhfytzDKryb/",
       "date": "2026-12-28",
       "hero": false,
-      "views": 4026,
-      "likes": 59,
+      "views": 6211,
+      "likes": 85,
       "video": true
     },
     {
@@ -87,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhfbvSrBW1o/",
       "date": "2026-12-28",
       "hero": false,
-      "views": 10741,
-      "likes": 181,
+      "views": 12583,
+      "likes": 1291,
       "video": false
     },
     {
@@ -100,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/p/DhfTAc_BmsY/",
       "date": "2026-12-28",
       "hero": false,
-      "views": 1959,
-      "likes": 31,
+      "views": 2062,
+      "likes": 45,
       "video": false
     },
     {
@@ -113,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhfHa5EqQjc/",
       "date": "2026-12-28",
       "hero": false,
-      "views": 5170,
-      "likes": 118,
+      "views": 18200,
+      "likes": 225,
       "video": true
     },
     {
@@ -126,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhe7dv6qaVW/",
       "date": "2026-12-28",
       "hero": false,
-      "views": 1191,
-      "likes": 53,
+      "views": 1706,
+      "likes": 69,
       "video": true
     },
     {
@@ -4369,6 +4395,6 @@
       "video": true
     }
   ],
-  "igFollowers": 56471,
+  "igFollowers": 56486,
   "fbFollowers": 39002
 }
