@@ -1,6 +1,45 @@
 {
   "stories": [
     {
+      "id": "kanpur-teacher-jhanda-geet-20261230",
+      "headline": "कानपुर के एक टीचर ने लिखा था 'झंडा ऊंचा रहे हमारा' — जानिए इसकी कहानी",
+      "category": "कानपुर",
+      "body": "कानपुर के एक टीचर ने लिखा था 'झंडा ऊंचा रहे हमारा' — जानिए इसकी कहानी",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dhk9Twhqhy0.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dhk9Twhqhy0/",
+      "date": "2026-12-30",
+      "hero": true,
+      "views": 485,
+      "likes": 7,
+      "video": true
+    },
+    {
+      "id": "bithoor-bjp-ticket-charcha-20261230",
+      "headline": "बिठूर में BJP टिकट को लेकर चर्चा",
+      "category": "राजनीति",
+      "body": "BJP नेता दिनेश अवस्थी की फेसबुक पोस्ट से टिकट को लेकर चर्चा शुरू। पोस्ट को विधायक अभिजीत सिंह सांगा पर निशाने के तौर पर देखा जा रहा है, हालांकि उसमें उनका नाम नहीं है।\nआपकी राय में टिकट का आधार क्या होना चाहिए? 👇 कमेंट करें",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dhkq99-KAht.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dhkq99-KAht/",
+      "date": "2026-12-30",
+      "hero": false,
+      "views": 7044,
+      "likes": 182,
+      "video": true
+    },
+    {
+      "id": "kanpur-police-111-mobile-20261230",
+      "headline": "नए साल से पहले कानपुर पुलिस ने 111 लोगों को दिया तोहफ़ा",
+      "category": "कानपुर",
+      "body": "नए साल से पहले कानपुर पुलिस ने 111 लोगों के चेहरों पर मुस्कान लौटा दी है। खोए और गुम हुए मोबाइल फोन बरामद कर उनके असली मालिकों को सौंपे गए। इस मौके पर लोगों ने पुलिस का आभार जताया।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhkqwU2Krm8.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhkqwU2Krm8/",
+      "date": "2026-12-30",
+      "hero": false,
+      "views": 2311,
+      "likes": 25,
+      "video": true
+    },
+    {
       "id": "traffic-sthaniya-police-breath-analyzer-20261230",
       "headline": "ट्रैफिक और स्थानीय पुलिस ब्रीथ एनालाइज़र से",
       "category": "कानपुर",
@@ -8,9 +47,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhkjGJSqXYj.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhkjGJSqXYj/",
       "date": "2026-12-30",
-      "hero": true,
-      "views": 97,
-      "likes": 2,
+      "hero": false,
+      "views": 922,
+      "likes": 19,
       "video": true
     },
     {
@@ -22,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhjwkJ8qDEI/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 1976,
-      "likes": 66,
+      "views": 2367,
+      "likes": 82,
       "video": true
     },
     {
@@ -35,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhjuqm0qbGS/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 41900,
-      "likes": 1119,
+      "views": 263000,
+      "likes": 8168,
       "video": true
     },
     {
@@ -48,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhiioi9qSkv/",
       "date": "2026-12-29",
       "hero": false,
-      "views": 7906,
-      "likes": 130,
+      "views": 8351,
+      "likes": 133,
       "video": true
     },
     {
@@ -61,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhicI8BqJzR/",
       "date": "2026-12-29",
       "hero": false,
-      "views": 7100,
-      "likes": 132,
+      "views": 7822,
+      "likes": 153,
       "video": true
     },
     {
@@ -74,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhiXwqxKcaC/",
       "date": "2026-12-29",
       "hero": false,
-      "views": 40700,
-      "likes": 241,
+      "views": 41500,
+      "likes": 247,
       "video": true
     },
     {
@@ -87,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhhwbR7qezi/",
       "date": "2026-12-29",
       "hero": false,
-      "views": 17900,
-      "likes": 195,
+      "views": 18400,
+      "likes": 199,
       "video": true
     },
     {
@@ -100,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhhuaanKGqU/",
       "date": "2026-12-29",
       "hero": false,
-      "views": 18600,
-      "likes": 296,
+      "views": 19200,
+      "likes": 301,
       "video": true
     },
     {
@@ -113,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhhWzISqISR/",
       "date": "2026-12-29",
       "hero": false,
-      "views": 10700,
-      "likes": 143,
+      "views": 10900,
+      "likes": 146,
       "video": true
     },
     {
@@ -4448,5 +4487,5 @@
     }
   ],
   "igFollowers": 56565,
-  "fbFollowers": 49000
+  "fbFollowers": 50000
 }
