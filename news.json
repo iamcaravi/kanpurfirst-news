@@ -1,6 +1,58 @@
 {
   "stories": [
     {
+      "id": "naye-saal-kanpur-police-sakht-sandesh-20261231",
+      "headline": "नए साल पर कानपुर पुलिस का सख्त संदेश, लापरवाही पड़ेगी भारी!",
+      "category": "कानपुर",
+      "body": "नववर्ष के जश्न को लेकर कानपुर पुलिस सख्त है। बिना हेलमेट, बिना सीट बेल्ट और शराब पीकर वाहन चलाने वालों के खिलाफ कड़ी कार्रवाई की चेतावनी दी गई है। नए साल का स्वागत पूरे उत्साह से करें, लेकिन यातायात नियमों का पालन जरूर करें। याद रखिए, जश्न की खुशी कहीं चालान की रसीद में न बदल जाए!\n\n@kanpurnagarpol @Uppolice @dgpup @UPGovt @CMOfficeUP",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhmTjPlKbzs.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhmTjPlKbzs/",
+      "date": "2026-12-31",
+      "hero": true,
+      "views": 597,
+      "likes": 19,
+      "video": true
+    },
+    {
+      "id": "train-yuvati-ajeebogareeb-harkat-video-viral-20261231",
+      "headline": "ट्रेन में युवती की अजीबोगरीब हरकतों का वीडियो वायरल",
+      "category": "कानपुर",
+      "body": "सोशल मीडिया पर ट्रेन का एक रहस्यमयी वीडियो वायरल हो रहा है। वीडियो में एक युवती अचानक अपनी सीट से उठकर अजीबोगरीब हरकतें करती नजर आ रही है। उसका चेहरा भी बदला हुआ दिखाई देता है। हालांकि, वीडियो की प्रामाणिकता की पुष्टि नहीं हुई है। आखिर यह कैमरे का कमाल है, एडिटिंग या कोई प्रैंक? वीडियो देखकर अपनी राय बताइए।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhmR8AuqNg_.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhmR8AuqNg_/",
+      "date": "2026-12-31",
+      "hero": false,
+      "views": 2434,
+      "likes": 22,
+      "video": true
+    },
+    {
+      "id": "kanpur-is-love-20261231",
+      "headline": "Kanpur is ❤️",
+      "category": "कानपुर",
+      "body": "Kanpur ❤️",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhlTyeWKKVE.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhlTyeWKKVE/",
+      "date": "2026-12-31",
+      "hero": false,
+      "views": 677,
+      "likes": 25,
+      "video": true
+    },
+    {
+      "id": "man-pareshan-maharaj-ji-vachan-20261230",
+      "headline": "मन परेशान हो और कुछ समझ न आए, तो महाराज जी के ये वचन सुनिए।",
+      "category": "कानपुर",
+      "body": "मन परेशान हो और कुछ समझ न आए, तो महाराज जी के ये वचन सुनिए।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhlF169q8JR.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhlF169q8JR/",
+      "date": "2026-12-30",
+      "hero": false,
+      "views": 854,
+      "likes": 42,
+      "video": true
+    },
+    {
       "id": "kanpur-teacher-jhanda-geet-20261230",
       "headline": "कानपुर के एक टीचर ने लिखा था 'झंडा ऊंचा रहे हमारा' — जानिए इसकी कहानी",
       "category": "कानपुर",
@@ -8,9 +60,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dhk9Twhqhy0.jpg",
       "sourceUrl": "https://www.instagram.com/reel/Dhk9Twhqhy0/",
       "date": "2026-12-30",
-      "hero": true,
-      "views": 485,
-      "likes": 7,
+      "hero": false,
+      "views": 1650,
+      "likes": 23,
       "video": true
     },
     {
@@ -22,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhkq99-KAht/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 7044,
-      "likes": 182,
+      "views": 33300,
+      "likes": 659,
       "video": true
     },
     {
@@ -35,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhkqwU2Krm8/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 2311,
-      "likes": 25,
+      "views": 3107,
+      "likes": 36,
       "video": true
     },
     {
@@ -48,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhkjGJSqXYj/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 922,
-      "likes": 19,
+      "views": 1126,
+      "likes": 23,
       "video": true
     },
     {
@@ -61,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhjwkJ8qDEI/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 2367,
-      "likes": 82,
+      "views": 2642,
+      "likes": 91,
       "video": true
     },
     {
@@ -74,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhjuqm0qbGS/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 263000,
-      "likes": 8168,
+      "views": 351000,
+      "likes": 10100,
       "video": true
     },
     {
@@ -87,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhiioi9qSkv/",
       "date": "2026-12-29",
       "hero": false,
-      "views": 8351,
-      "likes": 133,
+      "views": 8645,
+      "likes": 136,
       "video": true
     },
     {
@@ -100,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhicI8BqJzR/",
       "date": "2026-12-29",
       "hero": false,
-      "views": 7822,
-      "likes": 153,
+      "views": 8251,
+      "likes": 160,
       "video": true
     },
     {
@@ -4486,6 +4538,6 @@
       "video": true
     }
   ],
-  "igFollowers": 56565,
+  "igFollowers": 56596,
   "fbFollowers": 50000
 }
