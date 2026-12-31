@@ -1,6 +1,45 @@
 {
   "stories": [
     {
+      "id": "kanpur-first-naya-saal-shubhkamnayein-20261231",
+      "headline": "कानपुर फर्स्ट की तरफ़ से आपको और आपके परिवार को नए साल की हार्दिक शुभकामनाएँ!",
+      "category": "कानपुर",
+      "body": "कानपुर फर्स्ट की तरफ़ से आपको और आपके परिवार को नए साल की हार्दिक शुभकामनाएँ!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhniYc2KvBV.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhniYc2KvBV/",
+      "date": "2026-12-31",
+      "hero": true,
+      "views": 364,
+      "likes": 2,
+      "video": true
+    },
+    {
+      "id": "naye-saal-badhai-apk-cyber-thagi-20261231",
+      "headline": "नए साल की बधाई के बहाने साइबर ठगी, APK फाइल से रहें सावधान",
+      "category": "क्राइम",
+      "body": "सावधान! Happy New Year के मैसेज के साथ भेजी जा रही APK फाइल के जरिए साइबर ठगी की शिकायतें सामने आई हैं। अनजान लिंक या APK फाइल पर भूलकर भी क्लिक न करें।\nसंदिग्ध APK इंस्टॉल होने पर तुरंत:\n▪️ मोबाइल डेटा और Wi-Fi बंद करें।\n▪️ दूसरे फोन से 1930 पर कॉल करें।\n▪️ बैंक को सूचना देकर लेनदेन रुकवाएं।\n▪️ cybercrime.gov.in पर शिकायत करें।\nनए साल की खुशियां मनाएं, लेकिन सतर्कता के साथ।\n@Uppolice @Cyberdost",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhnekddKUNu.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhnekddKUNu/",
+      "date": "2026-12-31",
+      "hero": false,
+      "views": 5732,
+      "likes": 110,
+      "video": true
+    },
+    {
+      "id": "e-rickshaw-chalak-14000-chalan-20261231",
+      "headline": "ई-रिक्शा चालक का ₹14,000 का चालान, जुर्माने की राशि पर उठे सवाल!",
+      "category": "कानपुर",
+      "body": "दिनभर मेहनत कर कुछ सौ रुपये कमाने वाला ई-रिक्शा चालक आखिर ₹14,000 का चालान कैसे भरेगा? यातायात नियमों का पालन ज़रूरी है, लेकिन जुर्माने की राशि और चालक की आर्थिक स्थिति पर भी विचार होना चाहिए। प्रशासन से अपेक्षा है कि नियमों का पालन कराने के साथ मानवीय संवेदनाओं का भी ख्याल रखा जाए।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhnQMStKvfo.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhnQMStKvfo/",
+      "date": "2026-12-31",
+      "hero": false,
+      "views": 6756,
+      "likes": 186,
+      "video": true
+    },
+    {
       "id": "gwaltoli-tel-karobari-bangle-dakaiti-20261231",
       "headline": "गार्ड को बनाया बंधक, कारोबारी को गन प्वाइंट पर लेकर लाखों की डकैती!",
       "category": "क्राइम",
@@ -8,9 +47,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dhm_cBpKoci.jpg",
       "sourceUrl": "https://www.instagram.com/reel/Dhm_cBpKoci/",
       "date": "2026-12-31",
-      "hero": true,
-      "views": 917,
-      "likes": 12,
+      "hero": false,
+      "views": 2358,
+      "likes": 34,
       "video": true
     },
     {
@@ -22,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhmTjPlKbzs/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 2071,
-      "likes": 69,
+      "views": 3712,
+      "likes": 111,
       "video": true
     },
     {
@@ -35,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhmR8AuqNg_/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 6477,
-      "likes": 62,
+      "views": 7372,
+      "likes": 68,
       "video": true
     },
     {
@@ -48,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhlTyeWKKVE/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 1030,
-      "likes": 32,
+      "views": 1148,
+      "likes": 35,
       "video": true
     },
     {
@@ -61,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhlF169q8JR/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 1115,
-      "likes": 62,
+      "views": 1182,
+      "likes": 63,
       "video": true
     },
     {
@@ -74,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhk9Twhqhy0/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 1905,
-      "likes": 31,
+      "views": 2008,
+      "likes": 32,
       "video": true
     },
     {
@@ -87,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhkq99-KAht/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 60700,
-      "likes": 1157,
+      "views": 74200,
+      "likes": 1399,
       "video": true
     },
     {
@@ -100,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhkqwU2Krm8/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 3487,
-      "likes": 40,
+      "views": 3606,
+      "likes": 43,
       "video": true
     },
     {
@@ -113,7 +152,7 @@
       "sourceUrl": "https://www.instagram.com/reel/DhkjGJSqXYj/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 1218,
+      "views": 1275,
       "likes": 24,
       "video": true
     },
@@ -4551,6 +4590,6 @@
       "video": true
     }
   ],
-  "igFollowers": 56601,
+  "igFollowers": 56582,
   "fbFollowers": 50000
 }
