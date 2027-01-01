@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "sisamau-solanki-parivar-kila-20270101",
+      "headline": "सीसामऊ: क्या इस बार सोलंकी परिवार का किला ढहेगा?",
+      "category": "राजनीति",
+      "body": "सीसामऊ में 15 साल से सोलंकी परिवार का किला—क्या 2027 में यह बचेगा या भाजपा सेंध लगाएगी?\n2.75 लाख वोटर, जातीय समीकरण और खुले नाले-सड़कों जैसे मुद्दों के बीच आपका अनुमान क्या है? कमेंट में बताइए!\nकानपुर की हर सीट के लिए फॉलो कीजिए Kanpur First।",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhpxxVtKAdN.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhpxxVtKAdN/",
+      "date": "2027-01-01",
+      "hero": true,
+      "views": 33500,
+      "likes": 813,
+      "video": true
+    },
+    {
       "id": "barra-bypass-hadsa-20270101",
       "headline": "रफ्तार और रॉन्ग साइड का खतरनाक मेल, बर्रा बाईपास पर बड़ा हादसा!",
       "category": "हादसा",
@@ -8,9 +21,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhpixioKoSA.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhpixioKoSA/",
       "date": "2027-01-01",
-      "hero": true,
-      "views": 1972,
-      "likes": 38,
+      "hero": false,
+      "views": 4471,
+      "likes": 85,
       "video": true
     },
     {
@@ -22,8 +35,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhpO91IqhD9/",
       "date": "2027-01-01",
       "hero": false,
-      "views": 9770,
-      "likes": 301,
+      "views": 13700,
+      "likes": 412,
       "video": true
     },
     {
@@ -35,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhpDYXlqZz7/",
       "date": "2027-01-01",
       "hero": false,
-      "views": 5223,
-      "likes": 107,
+      "views": 11500,
+      "likes": 185,
       "video": true
     },
     {
@@ -48,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dho3qpzqnfB/",
       "date": "2027-01-01",
       "hero": false,
-      "views": 57000,
-      "likes": 931,
+      "views": 108000,
+      "likes": 1551,
       "video": true
     },
     {
@@ -61,7 +74,7 @@
       "sourceUrl": "https://www.instagram.com/reel/DhniYc2KvBV/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 822,
+      "views": 937,
       "likes": 8,
       "video": true
     },
@@ -74,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhnekddKUNu/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 29500,
-      "likes": 425,
+      "views": 33000,
+      "likes": 446,
       "video": true
     },
     {
@@ -87,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhnQMStKvfo/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 15300,
-      "likes": 370,
+      "views": 16500,
+      "likes": 393,
       "video": true
     },
     {
@@ -100,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhm_cBpKoci/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 3075,
-      "likes": 47,
+      "views": 3249,
+      "likes": 48,
       "video": true
     },
     {
@@ -113,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhmTjPlKbzs/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 5435,
-      "likes": 146,
+      "views": 5580,
+      "likes": 147,
       "video": true
     },
     {
@@ -126,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhmR8AuqNg_/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 8751,
-      "likes": 81,
+      "views": 8984,
+      "likes": 82,
       "video": true
     },
     {
@@ -139,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhlTyeWKKVE/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 1332,
-      "likes": 36,
+      "views": 1435,
+      "likes": 38,
       "video": true
     },
     {
@@ -4642,6 +4655,6 @@
       "video": true
     }
   ],
-  "igFollowers": 56619,
+  "igFollowers": 56683,
   "fbFollowers": 51000
 }
