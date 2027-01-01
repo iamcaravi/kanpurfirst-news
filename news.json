@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "2027-pehla-meem-i-am-not-enjoying-20270101",
+      "headline": "2027 का पहला मीम आया सामने, भाई साहब बोले – I Am Not Enjoying!",
+      "category": "कानपुर",
+      "body": "साल 2027 का आगाज हो चुका है और हर तरफ जश्न का माहौल है। वहीं, नए साल के जश्न को सुरक्षित और व्यवस्थित बनाए रखने के लिए पुलिस प्रशासन की सख्ती से कुछ लोग नाराज भी नजर आ रहे हैं। इसी बीच एक शख्स का वीडियो सोशल मीडिया पर वायरल हो रहा है, जिसमें वह कहता नजर आ रहा है – “I Am Not Enjoying.” सोशल मीडिया पर इसे 2027 का पहला मीम बताया जा रहा है। लगता है भाई साहब की नए साल से कुछ ज्यादा ही उम्मीदें थीं!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-Dho3qpzqnfB.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/Dho3qpzqnfB/",
+      "date": "2027-01-01",
+      "hero": true,
+      "views": 3704,
+      "likes": 106,
+      "video": true
+    },
+    {
       "id": "kanpur-first-naya-saal-shubhkamnayein-20261231",
       "headline": "कानपुर फर्स्ट की तरफ़ से आपको और आपके परिवार को नए साल की हार्दिक शुभकामनाएँ!",
       "category": "कानपुर",
@@ -8,9 +21,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhniYc2KvBV.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhniYc2KvBV/",
       "date": "2026-12-31",
-      "hero": true,
-      "views": 364,
-      "likes": 2,
+      "hero": false,
+      "views": 709,
+      "likes": 6,
       "video": true
     },
     {
@@ -22,8 +35,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhnekddKUNu/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 5732,
-      "likes": 110,
+      "views": 26500,
+      "likes": 386,
       "video": true
     },
     {
@@ -35,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhnQMStKvfo/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 6756,
-      "likes": 186,
+      "views": 13300,
+      "likes": 316,
       "video": true
     },
     {
@@ -48,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhm_cBpKoci/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 2358,
-      "likes": 34,
+      "views": 2829,
+      "likes": 42,
       "video": true
     },
     {
@@ -61,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhmTjPlKbzs/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 3712,
-      "likes": 111,
+      "views": 5030,
+      "likes": 138,
       "video": true
     },
     {
@@ -74,8 +87,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhmR8AuqNg_/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 7372,
-      "likes": 68,
+      "views": 8397,
+      "likes": 76,
       "video": true
     },
     {
@@ -87,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhlTyeWKKVE/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 1148,
-      "likes": 35,
+      "views": 1267,
+      "likes": 36,
       "video": true
     },
     {
@@ -100,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhlF169q8JR/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 1182,
-      "likes": 63,
+      "views": 1228,
+      "likes": 65,
       "video": true
     },
     {
@@ -113,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhk9Twhqhy0/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 2008,
-      "likes": 32,
+      "views": 2101,
+      "likes": 34,
       "video": true
     },
     {
@@ -126,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhkq99-KAht/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 74200,
-      "likes": 1399,
+      "views": 81300,
+      "likes": 1512,
       "video": true
     },
     {
@@ -139,7 +152,7 @@
       "sourceUrl": "https://www.instagram.com/reel/DhkqwU2Krm8/",
       "date": "2026-12-30",
       "hero": false,
-      "views": 3606,
+      "views": 3730,
       "likes": 43,
       "video": true
     },
@@ -4590,6 +4603,6 @@
       "video": true
     }
   ],
-  "igFollowers": 56582,
+  "igFollowers": 56597,
   "fbFollowers": 50000
 }
