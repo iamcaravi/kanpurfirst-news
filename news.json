@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "arya-nagar-baazi-20270102",
+      "headline": "2027 में आर्य नगर की बाज़ी कौन मारेगा?",
+      "category": "राजनीति",
+      "body": "2027 से पहले ही कानपुर की आर्य नगर सीट पर सबसे बड़ा सियासी घमासान! 🔥\nअमित शाह के क़रीबी सलिल विश्नोई का बड़ा ऐलान, 2022 के रनर-अप सुरेश अवस्थी का 7,924 वाला पेंच, और सपा के अमिताभ बाजपेयी के लिए 2024 लोकसभा का +11,339 वाला बूस्टर! ऊपर से आधे ख़ामोश वोटर और जाम, सड़क व जलभराव का मुद्दा।\n2027 में आर्य नगर किसका — सलिल, सुरेश या अमिताभ? 👇 कमेंट में बताइए!",
+      "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhrbyLjKuws.jpg",
+      "sourceUrl": "https://www.instagram.com/reel/DhrbyLjKuws/",
+      "date": "2027-01-02",
+      "hero": true,
+      "views": 1157,
+      "likes": 35,
+      "video": true
+    },
+    {
       "id": "sisamau-solanki-parivar-kila-20270101",
       "headline": "सीसामऊ: क्या इस बार सोलंकी परिवार का किला ढहेगा?",
       "category": "राजनीति",
@@ -8,9 +21,9 @@
       "image": "https://raw.githubusercontent.com/iamcaravi/kanpurfirst-news/main/assets/ig-DhpxxVtKAdN.jpg",
       "sourceUrl": "https://www.instagram.com/reel/DhpxxVtKAdN/",
       "date": "2027-01-01",
-      "hero": true,
-      "views": 33500,
-      "likes": 813,
+      "hero": false,
+      "views": 123000,
+      "likes": 2692,
       "video": true
     },
     {
@@ -22,8 +35,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhpixioKoSA/",
       "date": "2027-01-01",
       "hero": false,
-      "views": 4471,
-      "likes": 85,
+      "views": 5925,
+      "likes": 107,
       "video": true
     },
     {
@@ -35,8 +48,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhpO91IqhD9/",
       "date": "2027-01-01",
       "hero": false,
-      "views": 13700,
-      "likes": 412,
+      "views": 17800,
+      "likes": 497,
       "video": true
     },
     {
@@ -48,8 +61,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhpDYXlqZz7/",
       "date": "2027-01-01",
       "hero": false,
-      "views": 11500,
-      "likes": 185,
+      "views": 16500,
+      "likes": 252,
       "video": true
     },
     {
@@ -61,8 +74,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dho3qpzqnfB/",
       "date": "2027-01-01",
       "hero": false,
-      "views": 108000,
-      "likes": 1551,
+      "views": 217000,
+      "likes": 2836,
       "video": true
     },
     {
@@ -74,7 +87,7 @@
       "sourceUrl": "https://www.instagram.com/reel/DhniYc2KvBV/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 937,
+      "views": 1132,
       "likes": 8,
       "video": true
     },
@@ -87,8 +100,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhnekddKUNu/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 33000,
-      "likes": 446,
+      "views": 33500,
+      "likes": 447,
       "video": true
     },
     {
@@ -100,8 +113,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhnQMStKvfo/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 16500,
-      "likes": 393,
+      "views": 17100,
+      "likes": 405,
       "video": true
     },
     {
@@ -113,8 +126,8 @@
       "sourceUrl": "https://www.instagram.com/reel/Dhm_cBpKoci/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 3249,
-      "likes": 48,
+      "views": 3447,
+      "likes": 49,
       "video": true
     },
     {
@@ -126,8 +139,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhmTjPlKbzs/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 5580,
-      "likes": 147,
+      "views": 5818,
+      "likes": 158,
       "video": true
     },
     {
@@ -139,8 +152,8 @@
       "sourceUrl": "https://www.instagram.com/reel/DhmR8AuqNg_/",
       "date": "2026-12-31",
       "hero": false,
-      "views": 8984,
-      "likes": 82,
+      "views": 9243,
+      "likes": 83,
       "video": true
     },
     {
@@ -4655,6 +4668,6 @@
       "video": true
     }
   ],
-  "igFollowers": 56683,
+  "igFollowers": 56837,
   "fbFollowers": 51000
 }
